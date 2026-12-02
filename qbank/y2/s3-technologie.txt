@@ -1,0 +1,361 @@
+# 2e année · S3 · Technologie de base
+
+@ l54e9b85b7e L'électro-physiothérapie
+? Combien de temps dure une application de froid local recommandée ?
++ Environ 15 minutes, indirecte (linge interposé), plusieurs fois par jour
+- 2 heures en continu
+- 1 minute
+- Directement sur la peau sans protection pendant 1 heure
+= Le linge évite les brûlures cutanées par le froid.
+? Laquelle de ces affections contre-indique la cryothérapie corps entier ?
++ La maladie de Raynaud
+- Une entorse récente
+- Une tendinite
+- Une contusion musculaire
+= Autres : angor, thrombose veineuse profonde, HTA, artériopathie, troubles de la sensibilité.
+? Quelle température est utilisée en thermothérapie chaude ?
++ Entre 45 et 55 °C
+- Entre 0 et 10 °C
+- Entre 80 et 100 °C
+- 37 °C exactement
+= Chaleur sèche (infrarouge) ou humide (compresses, paraffine).
+? Lequel est un effet de la chaleur ?
++ La vasodilatation et la relaxation musculaire
+- La vasoconstriction
+- L'augmentation du spasme musculaire
+- L'anesthésie complète
+= Elle a aussi un effet sédatif sur le système nerveux.
+? Quelle est la gamme de fréquence des ultrasons ?
++ De 20 kHz à plusieurs centaines de MHz
+- De 20 à 200 Hz
+- Moins de 1 Hz
+- Uniquement 50 Hz
+= Elle est trop élevée pour l'oreille humaine.
+? Quel mode d'ultrasons donne un effet surtout thermique ?
++ Le mode continu
+- Le mode pulsé
+- Le mode éteint
+- Le mode intermittent à 1 Hz
+= Le mode pulsé réduit l'apport énergétique et l'effet thermique.
+? Laquelle de ces situations est une contre-indication absolue aux ultrasons ?
++ Une tumeur ou un cancer dans la zone
+- Une tendinite chronique
+- Une contracture musculaire
+- Une cicatrice adhérente
+= Aussi : infection, hémorragie récente, yeux, gonades, grossesse (lombaire/abdomen), pacemaker.
+? Qu'est-ce que la sonophorèse (phonophorèse) ?
++ La diffusion d'un médicament à travers la peau grâce aux ultrasons
+- L'enregistrement de l'activité musculaire
+- Un courant continu
+- Une application de froid
+= On utilise un gel à base d'eau comme milieu de contact.
+
+@ l360af939b3 L'électrothérapie
+? Quelle gamme correspond aux courants de basse fréquence ?
++ De 0 à 1 000 Hz
+- De 1 000 à 100 000 Hz
+- Plus de 100 000 Hz
+- Uniquement 50 000 Hz
+= Moyenne fréquence : 1 000 à 100 000 Hz ; haute fréquence : au-delà.
+? Quel courant utilise l'ionisation ?
++ Un courant continu de faible intensité, avec électrodes imbibées
+- Un courant alternatif de haute fréquence
+- Des ultrasons
+- Des infrarouges
+= Elle traite névralgies, douleurs tendineuses et contractures.
+? Qu'est-ce que la TENS ?
++ Une neurostimulation électrique transcutanée antalgique
+- Une technique de massage
+- Une radiographie
+- Un étirement musculaire
+= Transcutaneous Electrical Nerve Stimulation, utilisée depuis les années 70.
+? Qu'est-ce que le biofeedback ?
++ L'enregistrement de l'activité musculaire qui permet au patient de s'auto-corriger
+- Un courant antalgique continu
+- Un ultrason pulsé
+- Un bain de paraffine
+= Indiqué pour contractures, céphalées de tension et rééducation motrice.
+? Qu'est-ce qui contre-indique les ondes électromagnétiques ?
++ Le port d'une prothèse métallique
+- Une tendinite
+- Une cicatrice
+- Un âge supérieur à 30 ans
+= Elles ont une action anti-inflammatoire et circulatoire.
+? Quel est le principe antalgique de l'électrothérapie ?
++ Court-circuiter la transmission du message douloureux vers le cerveau
+- Détruire le nerf
+- Augmenter l'inflammation
+- Immobiliser le muscle
+= Le générateur externe « shunte » la commande naturelle.
+? Combien de séances comprend habituellement une série d'électrothérapie ?
++ Environ 5 à 15 séances de 5 à 30 minutes
+- Une seule séance de 5 heures
+- 100 séances
+- 2 séances par an
+= Chaque série est renouvelable 3 fois.
+? Quelle précaution est obligatoire avec les radiations lumineuses (IR, UV) ?
++ Le port de lunettes de protection
+- Le jeûne
+- Le gel conducteur
+- Une anesthésie
+= Elles servent en préparation au massage, dans l'arthrose ou le zona.
+
+@ ldb0fc8d6eb Le renforcement musculaire en rééducation
+? Quelles sont les caractéristiques des fibres musculaires de type I ?
++ Contraction lente, peu fatigables, riches en mitochondries (fibres rouges)
+- Contraction rapide, très fatigables, riches en glycogène
+- Fibres blanches de grand diamètre
+- Sans vascularisation
+= Elles servent aux efforts prolongés peu puissants (posture).
+? Quand les fibres de type II sont-elles surtout sollicitées ?
++ Lors d'exercices brefs et intenses
+- Lors du maintien postural prolongé
+- Pendant le sommeil
+- Jamais en rééducation
+= Elles sont puissantes mais très fatigables.
+? Qu'est-ce qu'une contraction isométrique ?
++ Une contraction sans mouvement
+- Une contraction avec rapprochement des insertions
+- Une contraction freinant l'allongement
+- Une contraction à vitesse constante
+= Sa durée est limitée car le muscle n'est pas irrigué pendant la contraction.
+? Qu'est-ce qu'une contraction excentrique ?
++ Une contraction qui freine l'allongement du muscle soumis à une force
+- Un rapprochement des points d'insertion
+- Une contraction sans mouvement
+- Un étirement passif
+= Le concentrique rapproche les insertions.
+? Qu'est-ce qu'une contraction isocinétique ?
++ Un mouvement dynamique à vitesse constante contrôlée par une machine
+- Une contraction statique
+- Un étirement suivi d'une contraction
+- Un mouvement à charge croissante
+= Exemple de machine : le Cybex.
+? Qu'est-ce que la contraction pliométrique ?
++ Une contraction vigoureuse précédée d'un étirement maximal (réflexe myotatique)
+- Une contraction à vitesse constante
+- Une contraction isométrique prolongée
+- Un massage
+= Elle exploite le réflexe d'étirement (stretch).
+? Que provoque la rupture de l'aponévrose d'une loge musculaire ?
++ Une hernie musculaire
+- Une fracture
+- Une entorse
+- Une luxation
+= Les aponévroses inextensibles imposent l'axe de contraction.
+
+@ l66c72566bd Testing musculaire de l'avant-bras
+? Quel nerf innerve le fléchisseur ulnaire du carpe ?
++ Le nerf ulnaire (C8-D1)
+- Le nerf médian
+- Le nerf radial
+- Le nerf musculo-cutané
+= Son tendon se palpe au-dessus du pisiforme.
+? Que signifie la cotation 3 au testing ?
++ Mouvement complet contre la pesanteur
+- Aucune contraction
+- Contraction sans mouvement
+- Force normale contre forte résistance
+= Cotation 2 : amplitude complète sans pesanteur ; 4 : force inférieure à la normale.
+? Que signifie la cotation 1 ?
++ Une contraction décelable sans mouvement
+- Aucune contraction
+- Mouvement complet sans pesanteur
+- Force normale
+= La cotation 0 correspond à l'absence de contraction.
+? Quel mouvement teste le fléchisseur profond des doigts ?
++ La flexion de la phalange distale sur la moyenne
+- La flexion de la phalange moyenne sur la proximale
+- L'extension des doigts
+- L'abduction des doigts
+= On maintient les phalanges proximales et moyennes.
+? Dans quelle position teste-t-on le brachio-radial ?
++ Coude fléchi, avant-bras en demi-prono-supination
+- Avant-bras en supination complète
+- Avant-bras en pronation complète
+- Coude en extension totale
+= Il est innervé par le nerf radial (C5-C6).
+? Quels muscles assurent la supination testée au testing ?
++ Le supinateur et le biceps
+- Le rond pronateur et le carré pronateur
+- Le brachial et le triceps
+- Le long palmaire
+= La pronation est assurée par le rond et le carré pronateur (nerf médian).
+
+@ l78991036ec Testing musculaire de la main
+? Quel nerf innerve l'adducteur du pouce ?
++ Le nerf ulnaire
+- Le nerf médian
+- Le nerf radial
+- Le nerf axillaire
+= Son tendon se palpe à la partie inférieure de l'éminence thénar.
+? Quel nerf innerve le court abducteur du pouce ?
++ Le nerf médian
+- Le nerf ulnaire
+- Le nerf radial
+- Le nerf musculo-cutané
+= Il fait partie de l'éminence thénar.
+? Quel muscle creuse la paume en plissant la peau ?
++ Le court palmaire
+- L'opposant du pouce
+- Le long palmaire
+- L'abducteur du 5e doigt
+= Il est innervé par le nerf ulnaire.
+? Le court fléchisseur du pouce a quelle innervation ?
++ Double : médian et ulnaire
+- Uniquement radiale
+- Uniquement musculo-cutanée
+- Aucune
+= Il fléchit la phalange proximale du pouce.
+? Où place-t-on la résistance pour tester l'opposant du pouce ?
++ Sur toute la longueur du 1er métacarpien
+- Sur la phalange distale du 5e doigt
+- Sur le poignet
+- Sur le coude
+= On maintient la partie médiale du carpe.
+? Quelle est la cotation d'une force normale ?
++ 5
+- 3
+- 0
+- 2
+= La cotation 4 correspond à une force inférieure à la normale.
+
+@ l1d968af148 Fiche technique des muscles de l'abdomen
+? Où palpe-t-on le droit de l'abdomen au testing ?
++ De part et d'autre de la ligne blanche, entre l'ombilic et le processus xiphoïde
+- Au-dessus de l'épine iliaque antéro-supérieure
+- Sur la face postérieure du thorax
+- Sur la crête iliaque
+= On demande un enroulement progressif du tronc.
+? Comment augmente-t-on la difficulté du test du droit de l'abdomen ?
++ En changeant la position des bras : tendus en avant, croisés sur le thorax, puis mains à la nuque
+- En levant les jambes tendues
+- En ajoutant un poids sur les pieds
+- En tournant la tête
+= Mains à la nuque, la résistance du bras de levier est maximale.
+? Comment teste-t-on l'oblique externe ?
++ Flexion du tronc avec rotation, l'épaule se dirigeant vers l'hémi-bassin opposé
+- Extension du tronc
+- Élévation du bassin homolatérale
+- Toux seule
+= Il est innervé par les six derniers nerfs intercostaux.
+? Comment évalue-t-on le transverse de l'abdomen ?
++ Par la dépression de la paroi abdominale à l'expiration (rentrer le ventre)
+- Par la flexion du tronc
+- Par la rotation du bassin
+- Par l'extension de hanche
+= Cotation 0 : toux impossible avec saillie de l'abdomen.
+? Quelle épreuve teste le diaphragme ?
++ Faire renifler le sujet et observer la coupole et la base du thorax
+- Lui faire lever la tête
+- Lui faire tousser en flexion
+- Lui faire rentrer le ventre en position assise
+= Cotation 0 : la coupole remonte nettement.
+? Quelle est l'action unilatérale de l'oblique interne au testing ?
++ Élévation homolatérale du bassin et rotation controlatérale
+- Rotation homolatérale de l'épaule
+- Extension du rachis
+- Flexion de hanche
+= La palpation se fait au-dessus et en dedans de l'EIAS.
+
+@ l8813bb49b7 Fiche technique des muscles du membre inférieur
+? Pourquoi teste-t-on le psoas genou fléchi ?
++ Pour éviter la tension des ischio-jambiers
+- Pour activer le quadriceps
+- Pour faciliter la palpation du psoas
+- Pour bloquer le bassin
+= On maintient la région lombo-sacrée pour éviter l'effacement de la lordose.
+? Le psoas iliaque est-il facile à palper ?
++ Non, il est très profondément situé
+- Oui, sous la peau de la fesse
+- Oui, sur la face latérale de la cuisse
+- Oui, au creux poplité
+= Il est innervé par le plexus lombaire et le nerf fémoral.
+? Comment teste-t-on le sartorius ?
++ Faire glisser le talon sur la face médiale du tibia opposé (flexion, abduction, rotation latérale)
+- Extension de hanche en décubitus ventral
+- Adduction contre résistance
+- Flexion plantaire
+= Il est palpable sous l'épine iliaque antéro-supérieure.
+? Dans quel plan doit se faire l'abduction pour tester le moyen fessier ?
++ Strictement dans le plan de la table (sans flexion)
+- En flexion de hanche à 90°
+- En rotation externe maximale
+- En extension forcée
+= On maintient fortement la crête iliaque pour éviter son ascension.
+? Quel muscle teste-t-on par une abduction associée à une rotation médiale de la cuisse ?
++ Le tenseur du fascia lata
+- Le moyen fessier
+- Le piriforme
+- Le grand adducteur
+= Sa palpation est légèrement en arrière sous l'EIAS.
+? Quel test évalue le petit fessier ?
++ La rotation médiale de la cuisse sur le bassin
+- La rotation latérale
+- L'extension de hanche
+- La flexion du genou
+= Il est aussi abducteur et stabilisateur latéral du bassin.
+
+@ l29ae3f8bf4 Testing musculaire de la tête et du cou
+? Quelle innervation ont les muscles extenseurs de la tête et du cou ?
++ Les branches postérieures des nerfs cervicaux
+- Le nerf phrénique
+- Le plexus brachial
+- Les nerfs intercostaux
+= De C1 à T1.
+? Quelle innervation a le muscle carré des lombes ?
++ Le plexus lombaire (L1-L2)
+- Le nerf phrénique
+- Le nerf fémoral seul
+- Le nerf sciatique
+= Les érecteurs du rachis dépendent des branches postérieures des nerfs spinaux.
+? Quels nerfs innervent les muscles intercostaux ?
++ Les nerfs intercostaux (T1 à T11)
+- Le nerf phrénique
+- Le nerf vague
+- Le plexus cervical
+= Intercostaux externes inspirateurs, internes expirateurs.
+? Quel plexus innerve le muscle long de la tête ?
++ Le plexus cervical (C1-C3)
+- Le plexus brachial
+- Le plexus lombaire
+- Le plexus sacré
+= Le long du cou dépend aussi du plexus cervical.
+? Quelle est l'innervation du scalène antérieur selon le cours ?
++ Plexus cervical C5-C7
+- Plexus cervical C1-C2
+- Nerf phrénique seul
+- Nerf accessoire
+= Le scalène postérieur : C7-C8.
+
+@ l142fe2315f Testing musculaire du membre inférieur
+? Quel nerf innerve le tibial antérieur et les extenseurs des orteils ?
++ Le nerf fibulaire profond (L5)
+- Le nerf fibulaire superficiel
+- Le nerf tibial
+- Le nerf fémoral
+= Ce sont les muscles de la loge antérieure de la jambe.
+? Quel nerf innerve les muscles fibulaires (loge latérale) ?
++ Le nerf fibulaire superficiel (L5)
+- Le nerf fibulaire profond
+- Le nerf tibial
+- Le nerf obturateur
+= Long et court fibulaire.
+? Quel nerf innerve le triceps sural ?
++ Le nerf tibial (S1-S2)
+- Le nerf fibulaire commun
+- Le nerf fémoral
+- Le nerf glutéal inférieur
+= Le soléaire et les gastrocnémiens sont dans la loge postérieure superficielle.
+? Quels muscles sont dans le compartiment profond de la loge postérieure de jambe ?
++ Poplité, tibial postérieur, long fléchisseur des orteils et de l'hallux
+- Gastrocnémiens et soléaire
+- Tibial antérieur et extenseurs
+- Long et court fibulaire
+= Ils sont innervés par le nerf tibial.
+? Combien de muscles pelvi-trochantériens ?
++ Six
+- Deux
+- Quatre
+- Dix
+= Piriforme, jumeaux, obturateurs interne et externe, carré fémoral.
