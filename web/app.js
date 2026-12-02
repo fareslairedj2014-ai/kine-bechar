@@ -385,9 +385,10 @@ if(UPD){const U=UPD;
   (async()=>{try{const r=await fetchT(new URL("app/update.json",BASE).href+"?t="+Date.now(),8000);if(!r.ok)return;const j=await r.json();
     if(!j.version||j.version===APP_VERSION)return;
     let b=null;try{const l=await U.list();b=(l.bundles||[]).find(x=>x.version===j.version&&x.status!=="error")||null}catch(e){}
-    if(!b)b=await U.download({url:new URL(j.url,BASE).href,version:j.version});
+    if(!b)b=await U.download({url:new URL(j.url,BASE).href,version:j.version,checksum:j.checksum||""});
     await U.next({id:b.id});ready(b.id)}catch(e){}})()}
 
+$("#app-ver").textContent="Kiné Béchar · v"+APP_VERSION;
 netPill();$("#splash").hidden=true;route();
 if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee")rerender()});
 })();

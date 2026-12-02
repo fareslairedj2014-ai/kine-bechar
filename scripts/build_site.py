@@ -67,8 +67,11 @@ def main():
             for f in fs:
                 p = os.path.join(dp, f)
                 z.write(p, os.path.relpath(p, a.www))
+    # the Android updater refuses a bundle without its SHA-256 checksum
+    with open(os.path.join(appdir, bundle), 'rb') as fh:
+        checksum = hashlib.sha256(fh.read()).hexdigest()
     with open(os.path.join(appdir, 'update.json'), 'w') as fh:
-        json.dump({'version': version, 'url': 'app/' + bundle}, fh)
+        json.dump({'version': version, 'url': 'app/' + bundle, 'checksum': checksum}, fh)
     print('version', version)
     gh = os.environ.get('GITHUB_OUTPUT')
     if gh:
