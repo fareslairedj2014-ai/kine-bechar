@@ -1,0 +1,49 @@
+<div id="splash">Kiné Béchar…</div>
+<header class="top"><span class="topl"><span class="brand"><i aria-hidden="true"></i>Kiné Béchar</span><button class="yr" id="yr" type="button" aria-label="بدّل العام"></button></span><span class="pill" id="net">…</span></header>
+<main>
+<section id="v-annee" hidden>
+  <h1>واش من عام راك تقرا؟</h1>
+  <p class="mute">الدروس والمراجعة يتبدلو حسب العام. تقدر تبدّلو وقت ما تحب من الفوق.</p>
+  <div class="years" id="years"></div>
+</section>
+<section id="v-home" hidden>
+  <div class="hero"><div class="strips" aria-hidden="true"><span class="cy"></span><span class="pk"></span></div>
+    <h1>أهلا، واش نراجعو اليوم؟</h1>
+    <p class="mute">الدروس اللي تحمّلهم يتحلو بلا نت. المساعد يحتاج النت برك.</p></div>
+  <div id="home-install"></div>
+  <div class="stats" id="home-stats"></div>
+  <div id="home-new"></div>
+  <div id="home-cont"></div>
+  <div class="sect">Fiches جاهزة</div>
+  <div id="home-mods"></div>
+  <div class="card2" id="home-store"></div>
+  <p class="note" id="home-note">الدروس من دوسي kinésithérapie، promotion 2021/2024 Alger، والـ fiches من دروس INFSPM بشار.</p>
+</section>
+<section id="v-cours" hidden>
+  <h1>الدروس</h1>
+  <p class="mute" id="cours-sub"></p>
+  <div class="dlbar" id="cours-dl"></div>
+  <div class="search"><input id="q" type="search" placeholder="قلّب في الدروس… (scoliose، GREC، rotule)" autocomplete="off" aria-label="قلّب في الدروس"></div>
+  <div id="results" hidden></div>
+  <div id="cours-mods"></div>
+</section>
+<section id="v-lesson" hidden><div id="lesson"></div></section>
+<section id="v-rev" hidden><div id="rev"></div></section>
+<section id="v-books" hidden><div id="books"></div></section>
+<section id="v-agent" hidden>
+  <div class="aghead"><h1>Prof Kiné</h1><span class="pill" id="ag-st">…</span></div>
+  <div id="msgs"><div class="msg bot"><p>أنا مساعدك في la kiné. نجاوبك من الدروس اللي في الأبليكاسيون ونقولك من أنهي درس جبت الجواب.</p><p>أي حاجة نزيدها من عندي نعلّمها بـ ➕، وإذا شفت حاجة في الدرس تبان غالطة نقولك تحقق مع الأستاذ.</p></div></div>
+  <div class="sugg" id="sugg"></div>
+  <form class="composer" id="ag-form"><input id="ag-in" placeholder="اكتب سؤالك…" autocomplete="off" aria-label="سؤالك"><button id="ag-send">ابعث</button></form>
+</section>
+</main>
+<section id="v-pdf" hidden aria-label="قارئ الدرس"><div class="pbar"><button id="pdf-close" type="button" aria-label="رجوع">→</button><span class="pt" id="pdf-title" dir="auto"></span><span class="pg" id="pdf-pg" dir="ltr"></span><button id="pdf-zo" type="button" aria-label="صغّر">−</button><button id="pdf-zi" type="button" aria-label="كبّر">+</button></div><div id="pdf-body" dir="ltr"></div></section>
+<div class="prog" id="prog" hidden role="status"><div class="row"><b id="prog-t">يحمّل…</b><button type="button" id="prog-x">حبّس</button></div><div class="row mute"><span id="prog-n"></span><span id="prog-s" dir="ltr"></span></div><div class="bar"><i id="prog-b" style="width:0"></i></div></div>
+<div class="banner" id="upd" hidden><span id="upd-t">كاين نسخة جديدة من الأبليكاسيون</span><button type="button" id="upd-b">حدّث</button></div>
+<nav class="tabs" aria-label="القائمة">
+  <button data-v="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</button>
+  <button data-v="cours"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>الدروس</button>
+  <button data-v="rev"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/></svg>المراجعة</button>
+  <button data-v="books"><svg viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M14.5 5.2l3.8-1 3.2 15.6-3.8.9z"/></svg>المكتبة</button>
+  <button data-v="agent"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>المساعد</button>
+</nav>

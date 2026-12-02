@@ -1,0 +1,9 @@
+{
+  "appId": "dz.kinebechar.app",
+  "appName": "Kiné Béchar",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "CapacitorUpdater": { "autoUpdate": false, "resetWhenUpdate": true }
+  }
+}

@@ -1,0 +1,25 @@
+@font-face{font-family:"Readex Pro";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/readex-pro-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/readex-pro-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/readex-pro-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Readex Pro";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/readex-pro-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+body{padding-top:env(safe-area-inset-top)}
+#splash{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg);z-index:50;font-weight:700}
+#splash[hidden]{display:none}
+.banner{position:fixed;inset-inline:12px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 12px 10px 14px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.banner[hidden]{display:none}
+.banner button{min-height:40px;border:0;border-radius:10px;background:var(--cy);color:#fff;font-weight:700;padding:0 14px;cursor:pointer}
+.dlbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 12px}
+.dlbtn{min-height:40px;border-radius:10px;border:1.5px solid var(--cy);color:var(--cy);background:var(--bg);font-weight:700;padding:6px 12px;cursor:pointer;font-size:14px}
+.dlbtn.done{border-color:var(--line);color:var(--mute)}
+.dlbtn.del{border-color:var(--line);color:var(--mute);font-weight:500}
+.prog{position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:31;background:var(--bg);border:1.5px solid var(--cy);border-radius:14px;padding:10px 12px;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.prog[hidden]{display:none}
+.prog .row{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.prog .bar{margin:8px 0 0}
+.prog button{border:0;background:none;color:var(--pk);font-weight:700;cursor:pointer;min-height:32px}
+.off{color:var(--cy);font-weight:700}
+.newb{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--pk);border-radius:5px;padding:1px 6px;margin-inline-start:6px;vertical-align:middle}
+.card2{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:14px}
+.card2 b{font-size:15px}
+.card2 .btn{min-height:40px;margin-top:8px}
+details.modd .dlbar{padding:0 14px}

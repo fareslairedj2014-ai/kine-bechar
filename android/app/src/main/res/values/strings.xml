@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kiné Béchar</string>
+    <string name="title_activity_main">Kiné Béchar</string>
+    <string name="package_name">dz.kinebechar.app</string>
+    <string name="custom_url_scheme">dz.kinebechar.app</string>
+</resources>
