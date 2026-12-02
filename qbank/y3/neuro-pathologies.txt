@@ -1,0 +1,505 @@
+# 3e année · Neuro-pathologies
+
+@ ld2d6cc861f Sémiologie neurologique
+? Quels nerfs crâniens sont purement sensoriels ?
++ Olfactif (I), optique (II) et auditif (VIII)
+- Facial (VII) et trijumeau (V)
+- Hypoglosse (XII) et spinal (XI)
+- Oculomoteur (III) et pathétique (IV)
+= Les nerfs mixtes sont V, VII, IX et X.
+? Comment appelle-t-on la perte de l'odorat ?
++ L'anosmie
+- L'amaurose
+- L'aphasie
+- La diplopie
+= L'hyposmie est une diminution ; la parosmie une perversion de l'odorat.
+? Quel est le méningiome le plus fréquent responsable de troubles olfactifs ?
++ Le méningiome olfactif (tumeur frontale)
+- Le méningiome spinal
+- Le neurinome de l'acoustique
+- Le gliome du cervelet
+= Les traumatismes de la base du crâne peuvent aussi arracher le nerf olfactif.
+? Que traduit une hémianopsie latérale homonyme ?
++ Une lésion rétrochiasmatique controlatérale
+- Une lésion de la cornée
+- Une lésion du chiasma
+- Une lésion du nerf facial
+= Une lésion rétrochiasmatique droite donne une HLH gauche.
+? Que traduit une hémianopsie bitemporale ?
++ Une lésion de la région chiasmatique
+- Une lésion occipitale unilatérale
+- Une cataracte
+- Une lésion du nerf III
+= Typiquement une tumeur de la région hypophysaire.
+? Quels signes associe une paralysie complète du nerf III ?
++ Ptosis, strabisme externe, diplopie et mydriase
+- Paralysie faciale et surdité
+- Perte du goût et de l'odorat
+- Paralysie de la langue
+= Le droit externe (VI) et le grand oblique (IV) restent fonctionnels.
+? Qu'est-ce qu'un scotome ?
++ Une lacune du champ visuel
+- Une paralysie oculaire
+- Une perte de l'audition
+- Une douleur faciale
+= Un scotome central traduit une atteinte des fibres maculaires (nerf optique).
+
+@ l7850778e77 Hémiplégie
+? Comment définit-on l'hémiplégie ?
++ La perte plus ou moins complète de la motricité volontaire d'une moitié du corps
+- La paralysie des deux membres inférieurs
+- La paralysie des quatre membres
+- Une perte de la sensibilité isolée
+= Par lésion unilatérale de la voie pyramidale.
+? Quelle est la cause la plus fréquente de l'hémiplégie ?
++ L'accident vasculaire cérébral (AVC)
+- La sclérose en plaques
+- Le traumatisme du genou
+- La poliomyélite
+= L'AVC est la 1re cause de handicap acquis de l'adulte.
+? Quel est le risque de récidive après un premier AVC ?
++ Entre 30 et 43 % à 5 ans
+- 0 %
+- 1 %
+- 100 % en 1 an
+= D'où l'importance de la prévention secondaire.
+? Où naît le faisceau pyramidal ?
++ Dans les cellules de Betz de l'aire 4 (frontale ascendante)
+- Dans le cervelet
+- Dans la moelle lombaire
+- Dans le thalamus
+= Il traverse la capsule interne et croise au bulbe.
+? Pourquoi l'hémiplégie est-elle habituellement controlatérale à la lésion cérébrale ?
++ Parce que la majorité des fibres pyramidales croisent à la partie inférieure du bulbe
+- Parce que le cervelet inverse les commandes
+- Parce que la moelle est croisée au niveau lombaire
+- Ce n'est jamais le cas
+= Une lésion en aval de la décussation donne une atteinte homolatérale.
+? Quelle artère irrigue la portion centrale de la face externe de l'hémisphère autour de la scissure de Sylvius ?
++ L'artère cérébrale moyenne
+- L'artère cérébrale antérieure
+- L'artère cérébrale postérieure
+- L'artère basilaire
+= La cérébrale postérieure irrigue le lobe occipital.
+? Quel faisceau gagne les noyaux moteurs des nerfs crâniens ?
++ Le faisceau géniculé
+- Le faisceau spino-thalamique
+- Le faisceau de Goll
+- Le faisceau rubro-spinal
+= Il naît du genou de la capsule interne.
+
+@ l01b506df85 Paraplégie
+? Comment définit-on la paraplégie ?
++ La paralysie des deux membres inférieurs, avec ou sans atteinte du tronc
+- La paralysie d'une moitié du corps
+- La paralysie des quatre membres
+- La paralysie d'un seul membre
+= La tétraplégie touche les quatre membres et le tronc.
+? Quelle proportion des paraplégies est d'origine traumatique ?
++ Environ 80 %
+- 5 %
+- 30 %
+- 100 %
+= Elles touchent surtout l'homme jeune.
+? Où se termine la moelle épinière ?
++ Au bord supérieur de L2
+- Au sacrum
+- En C7
+- Au coccyx
+= Les dernières racines forment la queue de cheval.
+? Quelle artère assure en grande partie la vascularisation de la moelle dorso-lombaire ?
++ L'artère d'Adamkiewicz
+- L'artère carotide
+- L'artère fémorale
+- L'artère basilaire
+= Son atteinte empêche le passage à l'automatisme médullaire.
+? Comment se présente la phase initiale d'une paraplégie traumatique ?
++ Choc spinal : paralysie flasque, abolition de la sensibilité et des réflexes, vessie rétentionniste
+- Spasticité immédiate
+- Hyperréflexie dès la première heure
+- Paralysie d'un seul membre
+= L'automatisme médullaire (spastique) apparaît après 6 à 12 semaines.
+? Qu'est-ce que l'« autoaggravation » de la lésion médullaire ?
++ L'extension de la lésion par ischémie et neurotoxicité (glutamate) après le traumatisme
+- La guérison spontanée
+- Une infection urinaire
+- Une fracture secondaire
+= Mort cellulaire secondaire par apoptose.
+? Quelle est une cause non traumatique de compression médullaire ?
++ Le mal de Pott ou un méningiome
+- L'entorse de cheville
+- La migraine
+- L'asthme
+= Causes sans compression : myélite, SEP, malformations vasculaires.
+
+@ l0593d7675c Tétraplégie
+? Qu'est-ce qu'une tétraplégie ?
++ Une paralysie des deux membres supérieurs et inférieurs
+- Une paralysie des deux membres inférieurs seulement
+- Une paralysie d'un hémicorps
+- Une paralysie faciale
+= L'atteinte médullaire se situe entre C1 et T1.
+? Quelles lésions vertébrales cervicales sont les plus graves ?
++ Les lésions de C1 et C2
+- Les lésions de C7
+- Les lésions de T1
+- Les lésions lombaires
+= Plus l'atteinte est haute, plus les séquelles sont sévères.
+? Qu'est-ce qu'une tétraplégie incomplète ?
++ Une persistance de sensibilité ou de motricité sous la lésion
+- Une absence totale de sensibilité et de motricité sous la lésion
+- Une paralysie temporaire de 1 heure
+- Une paralysie d'un seul bras
+= La forme complète n'a aucune sensibilité ni motricité sous la lésion.
+? Pourquoi peut-il exister un décalage entre niveau vertébral et niveau neurologique ?
++ Parce que la moelle est plus courte que le canal rachidien
+- Parce que les vertèbres sont mobiles
+- Parce que les nerfs sont croisés
+- Il n'y a jamais de décalage
+= Le niveau neurologique correspond aux dermatomes et myotomes atteints.
+? Qu'explique le syndrome sous-lésionnel avec moelle intacte sous la lésion ?
++ L'apparition de spasticité et d'automatismes vésicaux
+- Une récupération motrice volontaire complète
+- Une hypotonie définitive
+- Une absence de réflexes pour toujours
+= Les circuits réflexes ne sont plus contrôlés par le cerveau.
+? Quelle est une cause non traumatique de tétraplégie ?
++ Une spondylodiscite ou un syndrome de Guillain-Barré
+- Une entorse de cheville
+- Une épicondylite
+- Une gonarthrose
+= La majorité des tétraplégies restent traumatiques.
+
+@ lee38973579 Syndrome pyramidal
+? Quels sont les deux types de signes du syndrome pyramidal ?
++ Signes déficitaires et signes de spasticité
+- Signes sensitifs et signes visuels
+- Tremblement et rigidité
+- Ataxie et dysmétrie
+= La paralysie est d'abord flasque puis spasmodique.
+? Quel signe affirme l'origine pyramidale d'une paralysie ?
++ Le signe de Babinski
+- Le signe de Lasègue
+- Le signe de Hoover
+- Le signe du rabot
+= Extension du gros orteil à la stimulation plantaire.
+? Sur quels muscles prédomine la spasticité pyramidale au membre supérieur ?
++ Sur les fléchisseurs
+- Sur les extenseurs
+- Sur les abducteurs de hanche
+- Sur les muscles faciaux
+= Au membre inférieur, elle prédomine sur les extenseurs.
+? Quelle attitude du membre inférieur donne la spasticité pyramidale ?
++ Extension, adduction, rotation interne de la cuisse et pied varus-équin
+- Flexion de hanche et pied talus
+- Abduction et rotation externe
+- Flexion du genou et pied plat
+= Au membre supérieur : coude fléchi, poignet en pronation, doigts fléchis.
+? Comment est la contracture pyramidale ?
++ Élastique : le membre revient à sa position lorsqu'on le lâche
+- Plastique, en tuyau de plomb
+- Absente
+- Intermittente en roue dentée
+= La rigidité extrapyramidale, elle, est plastique.
+? Quel est l'effet du système pyramidal sur la motricité automatique et réflexe ?
++ Un contrôle essentiellement inhibiteur
+- Un contrôle excitateur
+- Aucun contrôle
+- Un contrôle uniquement sensitif
+= Sa lésion libère les réflexes (hyperréflexie, spasticité).
+
+@ l7b2fdb4514 Syndrome extra-pyramidal et maladie de Parkinson
+? Quels sont les trois signes majeurs du syndrome parkinsonien ?
++ Tremblement de repos, hypertonie (rigidité) et akinésie
+- Paralysie flasque, Babinski et hyperréflexie
+- Ataxie, dysmétrie et nystagmus
+- Fièvre, céphalée et raideur de nuque
+= La maladie de Parkinson atteint généralement après 50 ans.
+? Quelle lésion est à l'origine du syndrome parkinsonien ?
++ La dégénérescence du locus niger avec déplétion en dopamine dans le striatum
+- Une lésion du cervelet
+- Une section de la moelle
+- Une lésion du nerf facial
+= Système dopaminergique nigro-strié.
+? Quel médicament confirme le diagnostic par l'amélioration des symptômes ?
++ La L-Dopa
+- L'insuline
+- La pénicilline
+- La morphine
+= Un échappement thérapeutique survient souvent après quelques années.
+? Quelle proportion des plus de 60 ans est atteinte de maladie de Parkinson ?
++ Environ 2 %
+- 50 %
+- 0,001 %
+- 20 %
+= C'est la 2e cause de handicap après les AVC.
+? Quel traitement peut faire disparaître la plupart des signes chez des patients en échappement ?
++ La stimulation cérébrale profonde
+- L'amputation
+- Le plâtre
+- La cryothérapie
+= Certains patients jeunes ont repris une activité professionnelle.
+? Quelles structures forment le striatum ?
++ Le noyau caudé et le putamen
+- Le thalamus et l'hypothalamus
+- Le cervelet et le bulbe
+- L'hippocampe et l'amygdale
+= Le pallidum et le thalamus font aussi partie des noyaux gris.
+
+@ l382190369e Syndrome cérébelleux
+? Les oscillations du cérébelleux debout sont-elles aggravées par la fermeture des yeux ?
++ Non
+- Oui, toujours
+- Oui, seulement chez l'enfant
+- Le cérébelleux ne peut pas se tenir debout
+= C'est une différence avec l'ataxie proprioceptive.
+? Quel signe s'observe au cou-de-pied du cérébelleux debout ?
++ La danse des tendons (jambier antérieur)
+- Un signe de Babinski
+- Un clonus permanent
+- Un œdème
+= Il élargit son polygone de sustentation.
+? Comment est la marche cérébelleuse ?
++ Élargie, festonnée, comme celle d'un homme ivre
+- À petits pas traînants
+- En fauchant
+- En steppage
+= Les bras sont écartés du tronc.
+? Qu'est-ce que la dysmétrie ?
++ Un mouvement qui dépasse son but tout en gardant sa direction
+- Un tremblement de repos
+- Une paralysie
+- Une perte de sensibilité
+= Recherchée par l'épreuve doigt-nez ou talon-genou.
+? Qu'est-ce que l'asynergie ?
++ Un trouble de l'association des mouvements élémentaires
+- Une absence de réflexe
+- Une contracture élastique
+- Une hypertonie plastique
+= Le cérébelleux qui se penche en arrière tombe faute de flexion compensatrice des jambes.
+? Quelle partie du cervelet a des connexions essentiellement vestibulaires ?
++ L'archéocérébellum (lobe flocculo-nodulaire)
+- Le néocérébellum
+- Le paléocérébellum
+- Le noyau dentelé seul
+= Le néocérébellum coordonne les mouvements volontaires.
+? Qu'est-ce que la dyschronométrie ?
++ Un retard à l'initiation et à l'arrêt du mouvement
+- Une erreur de direction
+- Une perte de mémoire
+- Une paralysie des yeux
+= C'est un trouble de la coordination dans le temps.
+
+@ l28080be8d4 Troubles des fonctions supérieures
+? Quelle structure est nécessaire à une conscience normale ?
++ La formation réticulaire activatrice ascendante, le thalamus et leurs connexions corticales
+- Le cervelet seul
+- La moelle lombaire
+- Le nerf optique
+= Le premier contact permet d'évaluer l'état de conscience.
+? Quelle est la différence entre confusion mentale et démence ?
++ La confusion est aiguë et réversible, la démence est définitive
+- Elles sont identiques
+- La démence est toujours réversible
+- La confusion est toujours définitive
+= La confusion associe baisse de vigilance et désorientation.
+? Quelle est la différence entre syncope et lipothymie ?
++ La syncope est une perte de conscience complète, la lipothymie une perte incomplète
+- La lipothymie est plus grave que la syncope
+- Elles sont identiques
+- La syncope dure toujours plus d'une heure
+= La syncope est souvent d'origine cardio-vasculaire.
+? Quels sont les trois éléments du score de Glasgow ?
++ Ouverture des yeux, réponse verbale et réponse motrice
+- Pouls, tension et température
+- Pupilles, réflexes et tonus
+- Force, sensibilité et équilibre
+= Score de 3 à 15.
+? À partir de quel score de Glasgow parle-t-on de coma profond ?
++ 8 ou moins
+- 15
+- 12
+- 14
+= Le score maximal est 15.
+? Quelle respiration périodique traduit une lésion de l'encéphale ?
++ La respiration de Cheyne-Stokes
+- La respiration apneustique
+- L'hyperpnée régulière
+- La respiration ataxique
+= L'apneustique traduit une atteinte protubérantielle.
+? Qu'est-ce qu'une crise de « petit mal » (absence) ?
++ Une suspension brève de la conscience de 5 à 10 secondes avec reprise immédiate
+- Une crise tonico-clonique avec morsure de langue
+- Une syncope cardiaque
+- Un coma prolongé
+= Le grand mal est tonico-clonique avec amnésie postcritique.
+
+@ le8c880aa56 Syndrome neurogène périphérique
+? Quels sont les meilleurs signes cliniques du syndrome neurogène périphérique ?
++ L'amyotrophie et l'abolition des réflexes ostéo-tendineux
+- Le signe de Babinski
+- La spasticité
+- La rigidité plastique
+= Il n'y a pas de signe d'atteinte centrale.
+? Que sont les fasciculations ?
++ Des contractions brèves et localisées d'une partie d'un muscle, sans déplacer le membre
+- Des crampes douloureuses prolongées
+- Des tremblements de repos
+- Une spasticité
+= Quasi pathognomoniques d'une atteinte de la corne antérieure.
+? Comment se cote une force musculaire de 3 ?
++ Mouvement possible contre la pesanteur
+- Mouvement possible contre résistance
+- Trace de contraction
+- Aucune contraction
+= 5 force normale ; 0 aucune contraction.
+? Quel déficit traduit l'atteinte des grosses fibres myélinisées ?
++ Le déficit du tact et de la sensibilité profonde (position, vibrations)
+- Le déficit thermo-algique uniquement
+- Le déficit moteur pur
+- La perte de l'odorat
+= Les petites fibres transmettent la sensibilité thermo-algique.
+? Quelle est la vitesse de conduction nerveuse motrice normale moyenne ?
++ Environ 45 m/s
+- 4 m/s
+- 450 m/s
+- 1 m/s
+= Elle diminue surtout dans les processus démyélinisants.
+? Quel tracé EMG caractérise le syndrome neurogène ?
++ Un tracé appauvri en unités motrices, avec accélération à l'effort
+- Un tracé normal interférentiel
+- Un tracé plat absolu toujours
+- Un tracé enrichi riche et polyphasique myogène
+= C'est la sommation temporelle compensatrice.
+? Quelle démarche s'observe dans un déficit moteur distal des membres inférieurs ?
++ Le steppage
+- La marche festonnée
+- La marche à petits pas
+- La marche en fauchant
+= Le déficit est hypotonique, le plus souvent distal.
+
+@ l9a34a73367 Traumatismes crânio-encéphaliques
+? Quelle est la première cause de mortalité entre 15 et 25 ans ?
++ Les traumatismes crâniens
+- Le cancer
+- Les maladies cardiaques
+- Le diabète
+= Les accidents de la voie publique en sont la cause principale (60 %).
+? Pourquoi tout traumatisé crânien doit-il être considéré comme un traumatisé du rachis ?
++ Parce qu'une lésion du rachis cervical associée est possible
+- Parce que le rachis est toujours fracturé
+- Pour faire une radiographie systématique du genou
+- Ce n'est pas nécessaire
+= Un TC isolé ne donne jamais de choc hypovolémique chez l'adulte.
+? Quel signe d'urgence évoque un engagement cérébral ?
++ Une mydriase bilatérale
+- Une bosse sérosanguine
+- Une céphalée légère
+- Une plaie simple du scalp
+= L'examen des pupilles est systématique.
+? Quelle artère est atteinte dans l'hématome extradural ?
++ L'artère méningée moyenne
+- L'artère carotide interne
+- L'artère vertébrale
+- Les veines corticales
+= Le saignement se fait entre l'os et la dure-mère.
+? Quel est le signe typique de l'hématome extradural ?
++ L'intervalle libre entre la perte de connaissance initiale et la dégradation secondaire
+- Une perte de connaissance définitive immédiate
+- Une absence de tout symptôme
+- Une fièvre élevée
+= Au scanner : lentille biconvexe hyperdense.
+? Entre quelles structures saigne l'hématome sous-dural aigu ?
++ Entre la dure-mère et l'arachnoïde
+- Entre l'os et la dure-mère
+- Dans le ventricule
+- Sous la peau du crâne
+= Il provient des veines corticales et progresse très rapidement.
+? Que signifie une rhinorrhée de LCR après un traumatisme crânien ?
++ Une fracture de la base du crâne
+- Un rhume
+- Une fracture de la mandibule
+- Une sinusite
+= L'otorrhée de LCR évoque une fracture du rocher.
+
+@ lcbfffcb103 Sclérose en plaques
+? Qu'est-ce que la sclérose en plaques ?
++ Une maladie inflammatoire démyélinisante de la substance blanche du SNC
+- Une maladie du muscle
+- Une infection bactérienne de la moelle
+- Une maladie des nerfs périphériques uniquement
+= Ses atteintes sont diffuses dans le temps et dans l'espace.
+? Quel est le profil épidémiologique typique de la SEP ?
++ Adulte jeune (≈30 ans), prédominance féminine (2/1)
+- Enfant de moins de 5 ans
+- Homme de plus de 80 ans
+- Aucune prédominance
+= C'est la 1re cause de handicap non traumatique de l'adulte jeune.
+? Comment définit-on une poussée de SEP ?
++ Un symptôme nouveau ou aggravé durant plus de 24 h, à au moins 30 jours d'une autre
+- Un symptôme de moins d'une heure
+- Une fièvre isolée
+- Un épisode chaque jour
+= L'évolution est le plus souvent rémittente.
+? Quel est un signe de début très fréquent de la SEP ?
++ La névrite optique
+- La surdité brutale
+- La fracture spontanée
+- La paralysie faciale bilatérale
+= Douleur à la mobilisation du globe oculaire, fond d'œil normal dans 75 % des cas.
+? Que montre souvent l'étude du LCR dans la SEP ?
++ Des bandes oligoclonales d'IgG
+- Du sang frais
+- Des bactéries
+- Un liquide purulent
+= L'IRM montre des hypersignaux T2 périventriculaires.
+? Quel anticorps caractérise la neuromyélite optique de Devic ?
++ L'anticorps anti-aquaporine 4
+- L'anticorps anti-nucléaire
+- Le facteur rhumatoïde
+- L'anticorps anti-TPO
+= C'est un diagnostic différentiel de la SEP.
+? La SEP est-elle une maladie héréditaire ?
++ Non, il existe une prédisposition génétique (HLA DR2)
+- Oui, transmise à tous les enfants
+- Oui, liée au chromosome X
+- Elle est contagieuse
+= Facteurs favorisants : infections (EBV), déficit en vitamine D, tabac.
+
+@ l32244ca2f9 Infirmité motrice cérébrale
+? Comment définit-on l'infirmité motrice cérébrale ?
++ Un trouble du mouvement et de la posture dû à une lésion non évolutive du cerveau immature (avant 2 ans)
+- Une maladie évolutive du muscle
+- Une lésion de la moelle adulte
+- Une maladie génétique des os
+= En anglais : cerebral palsy.
+? Quelle est aujourd'hui la cause la plus fréquente de l'IMC ?
++ Les complications de la prématurité
+- Les incompatibilités fœto-maternelles
+- Les fractures du crâne
+- La rougeole
+= Environ 20 % des prématurés auront une IMC.
+? Quelle est la prévalence estimée de l'IMC ?
++ Environ 2 pour 1000 naissances
+- 1 pour 10
+- 1 pour 1 million
+- 50 %
+= La prématurité concerne 6 à 7 % des naissances.
+? Qu'est-ce qu'une diplégie dans l'IMC ?
++ Station assise et préhension acquises mais membres inférieurs hypertoniques
+- Atteinte d'un seul hémicorps
+- Atteinte des quatre membres sans tenue de tête
+- Mouvements anormaux incontrôlables
+= La quadriplégie touche aussi les membres supérieurs.
+? Quelle forme d'IMC se traduit par des mouvements anormaux incontrôlables ?
++ La forme athétosique
+- La forme ataxique
+- La diplégie spastique
+- L'hémiplégie
+= La forme ataxique correspond à une atteinte cérébelleuse.
+? Dans quel sens se fait la maturation motrice normale de l'enfant ?
++ De haut en bas (tête et tronc, puis membres supérieurs, puis inférieurs)
+- De bas en haut
+- Au hasard
+- Uniquement les pieds d'abord
+= Tenue assise vers 6 mois, marche vers 1 an.
