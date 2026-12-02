@@ -1,0 +1,315 @@
+# 2e année · S4 · Méthodologie du mémoire professionnel
+
+@ l2d75ee53ed Place du mémoire professionnel dans la formation paramédicale
+? Quel est le but essentiel d'un mémoire ?
++ Produire de la connaissance par une démonstration rigoureuse
+- Résumer un livre
+- Copier un rapport de stage
+- Raconter ses vacances
+= Il apporte une réponse argumentée à une problématique précise.
+? Qui valide le sujet, la problématique, le plan et la bibliographie du mémoire ?
++ Le tuteur universitaire et le tuteur professionnel
+- L'étudiant seul
+- Les camarades de promotion
+- Le patient
+= Ils sont décidés en concertation.
+? Combien de temps dure environ la présentation orale de la soutenance ?
++ Environ 20 minutes
+- 2 minutes
+- 2 heures
+- Une journée entière
+= Elle s'appuie sur un fichier PowerPoint, puis le jury pose ses questions.
+? Que vaut-il mieux proposer à la soutenance plutôt qu'un simple résumé ?
++ Une mise en perspective de la problématique ou les prolongements des résultats
+- La lecture intégrale du mémoire
+- Une liste de remerciements
+- Aucun support
+= Le jury expose ensuite ses remarques.
+? Quels sont les critères de rigueur d'un mémoire ?
++ Rigueur, vérifiabilité des sources et objectivité
+- Longueur maximale et opinions personnelles
+- Absence de sources
+- Style littéraire uniquement
+= Pendant le mémoire, l'étudiant devient un chercheur.
+? Quelle est la différence entre un mémoire de stage et un rapport de stage ?
++ Le mémoire de stage démontre une capacité d'analyse et soulève une problématique
+- Il n'y a aucune différence
+- Le rapport est plus long et plus analytique
+- Le mémoire ne parle jamais du stage
+= Il ne se limite pas à décrire les activités.
+? Sur quoi repose la recherche scientifique ?
++ L'usage systématique de méthodes et l'examen d'hypothèses
+- L'intuition seule
+- Les rumeurs
+- L'opinion du chercheur sans vérification
+= Elle vise à produire ou vérifier des connaissances.
+? Quelles sont les trois étapes de création d'un mémoire ?
++ Avant la rédaction, rédaction du corps, travail post-rédaction
+- Lecture, oubli, impression
+- Titre, couverture, reliure
+- Soutenance, rédaction, choix du sujet
+= La problématique doit rester simple et cohérente.
+
+@ l417157137a Choix du thème et du type d’étude
+? Quelles sont les caractéristiques d'un bon sujet de mémoire ?
++ Intérêt personnel, exigence académique et objectif professionnel
+- Sujet très vaste sans limite
+- Sujet sans littérature disponible
+- Sujet impossible à réaliser dans les délais
+= Il doit aussi être faisable et original.
+? Quelle question vérifie la faisabilité d'un sujet ?
++ Existe-t-il une littérature suffisante et accessible ?
+- Le sujet est-il le plus long possible ?
+- Le sujet plaît-il à un ami ?
+- Le sujet a-t-il déjà une conclusion connue ?
+= On vérifie aussi que la méthode est maîtrisable et le délai raisonnable.
+? Quel type de recherche ne permet pas d'établir une relation causale mais seulement une relation entre variables ?
++ La recherche transversale
+- La recherche expérimentale
+- La recherche en laboratoire contrôlée
+- Aucun type
+= Exemple : l'étude de Blaxter sur 9 000 personnes.
+? Quel type de recherche permet de déterminer une causalité ?
++ La recherche expérimentale
+- La recherche descriptive
+- La recherche documentaire
+- La recherche d'inventaire
+= Le chercheur manipule une variable et observe son effet.
+? Quelle méthode n'utilise que des données déjà collectées par d'autres ?
++ La recherche documentaire
+- La recherche expérimentale
+- La recherche longitudinale
+- La recherche en laboratoire
+= Articles, livres, archives, rapports.
+? Quel type de recherche vise à mieux comprendre un problème encore mal connu ?
++ La recherche exploratoire
+- La recherche fondamentale
+- La recherche d'inventaire
+- La recherche quantitative stricte
+= Souvent sous forme documentaire ou d'étude de cas.
+? Quelle recherche répond à la question « pourquoi » de façon interprétative ?
++ La recherche qualitative
+- La recherche quantitative
+- La recherche d'inventaire
+- La recherche transversale
+= Par exemple par entretiens approfondis.
+? Quel est l'inconvénient d'une enquête quantitative à réponses prédéterminées ?
++ Elle limite les réponses et peut faire manquer des informations
+- Elle est impossible à analyser
+- Elle ne donne aucun chiffre
+- Elle demande des entretiens longs
+= Son avantage : une analyse statistique facile.
+? Qu'est-ce qu'une recherche longitudinale ?
++ Plusieurs mesures du même phénomène sur une longue période
+- Une seule mesure à un instant donné
+- Une recherche uniquement documentaire
+- Une recherche sans mesure
+= Les mesures doivent être faites de la même manière.
+? Quelle différence entre recherche fondamentale et recherche appliquée ?
++ La fondamentale vise l'acquisition de connaissances ; l'appliquée vise des recommandations pratiques
+- Elles sont identiques
+- La fondamentale ne se fait jamais à l'université
+- L'appliquée n'a aucun but pratique
+= La distinction n'est pas toujours stricte.
+? Pourquoi exclure les facteurs externes en recherche de laboratoire ?
++ Pour garantir la validité des résultats
+- Pour rendre l'étude plus longue
+- Pour augmenter les biais
+- Pour éviter de mesurer
+= Le chercheur crée lui-même une situation contrôlée.
+
+@ l9268fd4c98 Les types de questions de recherche
+? Qu'est-ce qui détermine le type de recherche et la méthodologie à adopter ?
++ Le type de question de recherche choisi
+- La couleur de la couverture
+- Le nombre de pages
+- Le nom du tuteur
+= Les catégories de questions peuvent se combiner.
+? « Quelles sont les différences entre x et y ? » est une question…
++ Comparative
+- Descriptive
+- Prédictive
+- Déductive
+= Elle explore différences et ressemblances.
+? Quel type de question cherche la cause d'un problème, souvent avec « pourquoi » ?
++ La question explicative
+- La question descriptive
+- La question comparative
+- La question définissante
+= Elle peut aussi commencer par « quel » ou « comment ».
+? Quel type de question porte sur le présent et sert souvent de point de départ ?
++ La question descriptive
+- La question prédictive
+- La question de conseil
+- La question déductive
+= Elle décrit une situation, un concept ou une personne.
+? Comment sont formulées les questions d'encadrement ou de résolution de problème ?
++ « Comment peut-on… ? »
+- « Est-ce que x est vrai ? » uniquement
+- « Qui est x ? »
+- « Quand x est-il né ? »
+= Elles demandent souvent d'abord des sous-questions explicatives.
+? Quel est le risque d'une question d'encadrement pour le chercheur ?
++ Donner des conseils de résolution, ce qui n'est pas son rôle
+- Ne produire aucune donnée
+- Devenir trop descriptif
+- Ne pas avoir d'hypothèse
+= Son rôle est de transmettre les résultats à ceux qui peuvent les exploiter.
+? Quelle est la caractéristique des questions déductives ?
++ Questions fermées (oui/non) qui mesurent une conséquence et font émerger une hypothèse
+- Questions ouvertes sans hypothèse
+- Questions sur le passé uniquement
+- Questions de définition
+= Des expériences permettent d'y répondre.
+
+@ l5b4b7b6687 Problématique et types de questions de recherche
+? Quel type de question ne doit jamais être une question centrale de recherche ?
++ La question évaluative (normative)
+- La question explicative
+- La question descriptive
+- La question comparative
+= Elle porte un jugement de valeur.
+? Comment appelle-t-on parfois les questions évaluatives ?
++ Les questions éthiques
+- Les questions fermées
+- Les questions statistiques
+- Les questions historiques
+= Elles déterminent si une chose est souhaitable, bonne ou normale.
+? À quoi servent les questions définissantes ?
++ À caractériser et classer un phénomène dans un cadre plus large
+- À prédire l'avenir
+- À comparer deux pays
+- À mesurer une conséquence
+= Exemple : « Comment caractériser x ? »
+? À quoi servent les questions prédictives ?
++ À identifier une conséquence attendue dans le futur
+- À décrire le présent
+- À définir un concept
+- À juger une valeur
+= Exemple : impact d'un nouveau plan sur une population.
+? Quand inclure au moins une question de conseil dans un mémoire ?
++ Quand la recherche vise à faire des recommandations (plan d'action)
+- Jamais
+- Uniquement en introduction
+- Quand on n'a pas de données
+= Le plan d'action est souvent séparé, destiné à un client particulier.
+
+@ l27fd12ab87 Recherches documentaire et littéraire
+? En quoi consiste une recherche documentaire ou littéraire ?
++ Collecter des données à partir d'un savoir déjà disponible
+- Mener une expérience en laboratoire
+- Faire un sondage de masse
+- Observer des patients en stage
+= On ne réalise pas d'étude qualitative ou quantitative propre.
+? Pourquoi faire une recherche documentaire avant l'étude empirique ?
++ Pour maîtriser le sujet, affiner la problématique et formuler de meilleures hypothèses
+- Pour éviter d'avoir une problématique
+- Pour copier un autre mémoire
+- Ce n'est pas utile
+= Elle prépare aussi les entretiens.
+? Sur quels documents s'appuie la recherche documentaire ?
++ Documents officiels ou universitaires : thèses, revues spécialisées, statistiques, lois
+- Uniquement des romans
+- Des conversations orales
+- Des réseaux sociaux personnels
+= Elle informe sur les travaux déjà faits sur le sujet.
+? Sur quels ouvrages s'appuie la recherche littéraire (revue de littérature) ?
++ Livres, articles de presse, encyclopédies, monographies, archives
+- Uniquement des brevets
+- Uniquement des décrets
+- Des radiographies
+= Les deux méthodes ont le même objectif : collecter des données disponibles.
+? Quels sont les trois grands types de ressources pour la recherche documentaire ?
++ Bibliothèques, ressources bibliographiques et Internet
+- Télévision, radio et cinéma
+- Amis, famille et voisins
+- Patients, médecins et infirmiers
+= Exemples de catalogues : SUDOC, WorldCat, BnF.
+? Quelle expression a remplacé le mot « bibliographie » depuis les années 1970 pour la recherche d'information ?
++ La recherche documentaire
+- La revue de presse
+- L'enquête de terrain
+- L'étude expérimentale
+= Elle a une connotation plus moderne et informatique.
+
+@ l7ddf486a81 Introduction de votre mémoire
+? Pourquoi l'introduction du mémoire doit-elle être particulièrement soignée ?
++ Certains lecteurs ne lisent que l'introduction et la conclusion
+- Parce qu'elle n'est jamais lue
+- Parce qu'elle remplace les résultats
+- Parce qu'elle contient les annexes
+= Elle doit permettre de comprendre le mémoire globalement.
+? Quelle longueur maximale pour l'introduction d'un mémoire ?
++ Deux pages
+- Vingt pages
+- Une ligne
+- La moitié du mémoire
+= Elle se place après le résumé et le sommaire.
+? Par quoi commence l'introduction d'un mémoire ?
++ Par une accroche (citation, statistique, événement, observation)
+- Par la conclusion
+- Par la bibliographie
+- Par l'annonce du plan
+= L'accroche mène à la présentation du sujet.
+? Par quoi se termine l'introduction d'un mémoire ?
++ Par l'annonce du plan
+- Par l'accroche
+- Par les remerciements
+- Par les annexes
+= Juste après l'objectif principal.
+? Que contient le cadre théorique de l'introduction ?
++ Les théories, concepts clés et idées préexistantes liés au sujet
+- Les résultats statistiques de l'étude
+- Les remerciements
+- La liste des abréviations
+= Il précise aussi les définitions retenues.
+? Quelles parties de l'introduction sont facultatives ?
++ Le contexte actuel et les motivations personnelles
+- La problématique
+- L'annonce du plan
+- La présentation du sujet
+= La problématique et la méthodologie sont indispensables.
+? Quel est l'un des buts de l'introduction ?
++ Prouver la pertinence scientifique et pratique de l'étude
+- Présenter les résultats finaux
+- Discuter les limites de l'étude
+- Lister toutes les références
+= Elle doit aussi donner envie de lire.
+
+@ l0394def3d4 Problématique, comment trouver la sienne
+? Quel est l'élément le plus important d'un mémoire ?
++ La problématique
+- La page de garde
+- Le sommaire
+- La bibliographie
+= C'est « l'art de poser des problèmes pertinents ».
+? Pourquoi la problématique est-elle nécessaire ?
++ Elle mène à la question centrale et donne un cadre et un angle d'attaque
+- Elle remplace la méthodologie
+- Elle sert seulement de titre
+- Elle n'a aucune utilité
+= Le développement répond à la question issue de la problématique.
+? Quelle est la première étape pour trouver sa problématique ?
++ Identifier le domaine d'un problème général
+- Rédiger la conclusion
+- Choisir la police d'écriture
+- Faire les entretiens
+= Ensuite on se renseigne, puis on rédige.
+? Sous quelle forme est rédigée la problématique ?
++ Sous forme affirmative (une phrase ou un court paragraphe)
+- Toujours sous forme de question fermée
+- Sous forme de tableau
+- Sous forme d'hypothèse chiffrée
+= La question centrale, elle, est rédigée sous forme de question.
+? Quelle est la relation entre problématique et question centrale de recherche ?
++ La question centrale découle de la problématique
+- Ce sont exactement la même chose
+- La problématique découle de la conclusion
+- Elles n'ont aucun lien
+= La question centrale se décompose en sous-questions et/ou hypothèses.
+? Quelles questions aident à se renseigner sur le contexte du problème ?
++ Qui a le problème ? Quand et où est-il apparu ? Quelle en est la cause ?
+- Quelle est ma couleur préférée ?
+- Combien de pages vais-je écrire ?
+- Quel est le prix du papier ?
+= On étudie aussi l'arrière-plan, la spécificité et la pertinence.

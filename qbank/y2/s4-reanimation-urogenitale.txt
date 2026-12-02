@@ -1,0 +1,173 @@
+# 2e année · S4 · Réanimation et kinésithérapie uro-génitale
+
+@ l3c39c8b9cc Rééducation en réanimation
+? Quand la rééducation intervient-elle en réanimation ?
++ Dès l'admission du malade dans le service
+- Seulement après la sortie de l'hôpital
+- Uniquement chez le patient conscient
+- Après un an
+= Elle fait partie intégrante de la réanimation.
+? Comment le kiné prévient-il les escarres chez un malade sous ventilateur qu'on ne peut retourner systématiquement ?
++ En étant présent lors de la toilette pour inspecter et soulager les points d'appui
+- En le laissant dans la même position 48 h
+- En le mettant assis en permanence
+- Il n'y a pas de risque d'escarres
+= Avec surveillance des matelas et des électrodes cutanées.
+? Quelle articulation est souvent négligée chez le malade sous respirateur ?
++ L'épaule
+- La cheville
+- Le genou
+- Le poignet
+= Le respirateur gêne l'accès à cette articulation.
+? Que faire devant une douleur du mollet ou un œdème suspect en réanimation ?
++ Interrompre les mobilisations et demander un avis (risque de phlébite)
+- Masser fortement le mollet
+- Augmenter la mobilisation
+- Ignorer ce signe
+= Les membres inférieurs sont mis en déclive en fin de mobilisation.
+? Que ne faut-il jamais faire devant un patient inconscient ?
++ Prononcer des jugements définitifs ou des réflexions sur son état
+- Lui parler doucement
+- Le stimuler
+- Lui expliquer les soins
+= Certains patients se souviennent de la phase aiguë.
+? Comment doivent être les séances de kiné chez le malade ventilé ?
++ Multiquotidiennes et de courte durée
+- Une seule séance longue par semaine
+- Uniquement la nuit
+- Très intenses et prolongées
+= À cause de la fatigabilité du malade.
+? Quand ne faut-il jamais faire de rééducation respiratoire ?
++ Chez un patient « gavé » (alimentation par sonde gastrique en cours)
+- Chez un patient à jeun
+- Le matin
+- Après la toilette
+= Risque de régurgitation et d'inhalation.
+? Comment se fait le sevrage progressif du respirateur ?
++ Périodes de respiration libre fractionnées le jour, assistance maintenue la nuit
+- Arrêt brutal et définitif
+- Respiration libre uniquement la nuit
+- Sans surveillance de la dyspnée
+= Avec exercices respiratoires contrôlés de plus en plus longs.
+? Quel est le but des vibrations thoraciques ?
++ Diminuer l'adhérence des sécrétions bronchiques en modifiant leur viscosité
+- Évacuer seules toutes les sécrétions
+- Augmenter la fréquence cardiaque
+- Fracturer les côtes
+= Elles doivent être associées au flux expiratoire.
+? Chez qui utilise-t-on les vibrations pointées (2e et 3e doigts) ?
++ Chez le nourrisson
+- Chez l'adulte obèse
+- Chez le sportif
+- Chez le patient debout
+= Elles localisent l'action sur une région précise.
+? Quand les pressions thoraciques sont-elles contre-indiquées ?
++ En cas de fragilité osseuse (ostéoporose, brûlés, enfant)
+- Chez l'adulte jeune en bonne santé
+- En cas d'encombrement
+- Après une toux efficace
+= Elles augmentent l'efficacité des vibrations.
+? Comment provoque-t-on la toux chez l'adulte ?
++ Par une brève pression latérale sur la trachée juste au-dessus de la fourchette sternale
+- Par une pression sur le sternum
+- Par une pression sur l'abdomen seul
+- En bouchant le nez
+= Chez l'enfant, la pression est appliquée sur la face antérieure de la trachée.
+? Dans quel cas indique-t-on la toux passive ?
++ Quand le réflexe de toux est aboli ou que la glotte ne se ferme pas
+- Chez tout patient qui tousse bien
+- Chez le patient debout uniquement
+- Jamais
+= Une main remplace la glotte, l'autre presse l'abdomen.
+? Quel est l'inconvénient de l'accélération active du flux expiratoire ?
++ Elle exige la collaboration du patient et est déconseillée en cas de risque de collapsus
+- Elle n'a aucun effet
+- Elle augmente l'adhérence des sécrétions
+- Elle se fait glotte fermée
+= On expire bouche ouverte, comme pour se réchauffer les doigts.
+
+@ ldc61de3568 Rééducation périnéale
+? Quels sont les trois plans musculaires du périnée ?
++ Superficiel, moyen et profond
+- Antérieur, latéral et postérieur
+- Interne, externe et médian
+- Cervical, dorsal et lombaire
+= Le plan profond constitue le diaphragme pelvien.
+? Quels muscles forment le diaphragme pelvien ?
++ Les releveurs de l'anus et le muscle coccygien
+- Le transverse superficiel et l'ischio-caverneux
+- Le grand fessier et le piriforme
+- Le psoas et l'iliaque
+= Le coccygien est un muscle accessoire.
+? Quel plexus innerve le périnée et les organes génitaux externes ?
++ Le plexus pudendal (S2, S3, S4)
+- Le plexus brachial
+- Le plexus cervical
+- Le plexus lombaire (L1-L2)
+= Le releveur de l'anus est innervé surtout par S3 (et S4).
+? Comment s'appelle le muscle lisse de la vessie ?
++ Le détrusor
+- Le trigone
+- Le sphincter strié
+- Le crémaster
+= Sa contraction permet la miction.
+? Qu'est-ce que la compliance vésicale ?
++ La capacité de stocker un grand volume à basse pression
+- La force de contraction du détrusor
+- La vitesse du jet urinaire
+- La sensibilité de l'urètre
+= La pression reste inférieure à 15 cmH2O pour 300 ml.
+? Quel système contrôle la phase mictionnelle ?
++ Le parasympathique (S2-S3-S4) par le nerf pelvien
+- Le sympathique T10-L2 seul
+- Le nerf facial
+- Le nerf phrénique
+= Il provoque la contraction du détrusor et le relâchement du sphincter strié.
+? Quel est le rôle du système sympathique (T10-L2) dans la vessie ?
++ Relâcher le détrusor et fermer le col vésical pendant le remplissage
+- Provoquer la miction
+- Contracter le détrusor
+- Innerver le sphincter strié
+= Il agit par le plexus hypogastrique inférieur.
+? Quel nerf innerve le sphincter strié pour la continence active ?
++ Le nerf pudendal
+- Le nerf pelvien
+- Le nerf obturateur
+- Le nerf sciatique
+= C'est l'innervation somatique, volontaire.
+? Qu'est-ce que l'incontinence urinaire d'effort ?
++ Une perte d'urine lors d'une hausse de pression abdominale (toux, rire, saut)
+- Une envie urgente impossible à retenir
+- Une fuite d'une vessie toujours pleine
+- Une absence totale de contrôle
+= La pression abdominale dépasse la capacité de fermeture du sphincter.
+? Qu'est-ce que l'incontinence par impériosité ?
++ Une envie urgente d'uriner due à un spasme vésical, sans pouvoir se retenir
+- Une fuite à la toux
+- Une fuite sans besoin d'une vessie pleine
+- Une incontinence liée à l'immobilité
+= La perte d'urine est habituellement faible.
+? Qu'est-ce que l'incontinence par regorgement ?
++ Des fuites d'une vessie qui reste pleine, sans besoin d'uriner
+- Une fuite à l'effort de toux
+- Une envie impérieuse
+- Une incontinence mixte
+= Le trop-plein déborde.
+? Quel type d'incontinence anale survient sans perception du besoin ?
++ L'incontinence passive (lésion du sphincter interne ou atteinte neurologique)
+- L'incontinence active d'urgence
+- L'incontinence d'effort
+- L'incontinence par regorgement
+= L'incontinence active est liée au sphincter externe.
+? Combien de temps doit durer l'incontinence anale pour retenir le diagnostic ?
++ Au moins trois mois
+- Une journée
+- Une semaine
+- Un an minimum
+= Elle peut concerner les gaz et/ou les selles.
+? Quelle est la double finalité de la rééducation périnéale ?
++ Curative et préventive, pour prévenir ou corriger l'incontinence
+- Uniquement esthétique
+- Uniquement diagnostique
+- Renforcer les abdominaux seuls
+= Elle réapprend à utiliser correctement les muscles du périnée.
