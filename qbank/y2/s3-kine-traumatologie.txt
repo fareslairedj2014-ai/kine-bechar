@@ -1,0 +1,707 @@
+# 2e année · S3 · Kinésithérapie en traumatologie
+
+@ l61978ab198 Rééducation après fracture de la clavicule
+? En combien de temps consolide habituellement une fracture de la clavicule ?
++ 30 à 45 jours
+- 10 à 15 jours
+- 3 à 4 mois
+- 6 mois
+= Souvent avec un cal hypertrophique palpable, sans gêne fonctionnelle.
+? Quelle durée de bandage en huit pour une fracture de la clavicule non déplacée ?
++ 4 semaines
+- 1 semaine
+- 6 semaines
+- 3 mois
+= Pour une fracture déplacée sans lésion ligamentaire : 6 semaines.
+? Avant consolidation d'une fracture de la clavicule, quelle limite d'élévation faut-il respecter ?
++ Ne pas dépasser 90° d'élévation (flexion et abduction)
+- Ne pas dépasser 30°
+- Aucune limite
+- Ne pas dépasser 150°
+= On évite ainsi les contraintes excessives au foyer.
+? Quels muscles ne faut-il pas renforcer avant consolidation d'une fracture de la clavicule ?
++ Les élévateurs de la clavicule (trapèze supérieur, SCM) et le faisceau supérieur du grand pectoral
+- Les rhomboïdes et le trapèze moyen
+- Les muscles de la main
+- Les fléchisseurs du coude
+= Ils entraînent des contraintes en cisaillement du foyer de fracture.
+? Que doit-on surveiller avec les anneaux claviculaires ?
++ La compression du creux axillaire (phlyctène, œdème, paresthésies)
+- La fonction rénale
+- La flexion du genou
+- La vision
+= Il faut vérifier le confort et l'efficacité des anneaux à chaque séance.
+? Lors de la mobilisation gléno-humérale en phase non consolidée, on associe :
++ Un contre-appui acromial vers la rétroposition et l'abaissement de la clavicule
+- Une traction de la clavicule vers le haut
+- Une antéposition forcée du moignon de l'épaule
+- Une mobilisation sterno-claviculaire en force
+= Les mobilisations en antéposition et l'enroulement du moignon sont évités.
+? Quels muscles sollicite-t-on en phase non consolidée ?
++ Les abaisseurs et rétropulseurs du moignon de l'épaule (rhomboïdes, trapèze moyen et inférieur)
+- Le trapèze supérieur contre résistance
+- Le SCM en isométrique
+- Le grand pectoral faisceau supérieur
+= Le travail du membre supérieur se fait sans résistance en schémas fonctionnels.
+? Après J45, dans quel ordre augmente-t-on les contraintes ?
++ D'abord en traction (extension, RL, abduction horizontale) puis en compression
+- D'abord en compression puis en traction
+- Toutes en même temps dès J45
+- Uniquement en compression
+= La compression correspond à l'élévation > 90°, la rotation médiale et l'adduction horizontale.
+? Quand peut-on autoriser le port de charges lourdes après une fracture de la clavicule ?
++ Pas avant J60
+- Dès J10
+- Dès J21
+- Jamais
+= Le patient doit aussi faire une cryothérapie après les séances.
+? Quand se fait le sevrage de l'écharpe antalgique après ostéosynthèse de la clavicule ?
++ Entre J10 et J15
+- À J2
+- À J45
+- À J90
+= En fonction des douleurs, avec un petit coussin d'abduction pour limiter le risque de capsulite.
+
+@ l359226dbf9 Rééducation après fracture de l'omoplate
+? En combien de temps consolide une fracture de la scapula ?
++ 30 à 45 jours
+- 7 jours
+- 3 mois
+- 6 mois
+= Les fractures du corps consolident le plus souvent sans séquelle.
+? Quel est le traitement d'une fracture du corps de l'omoplate ?
++ Traitement fonctionnel : écharpe et coussin d'abduction pendant 15 jours
+- Plâtre thoraco-brachial 3 mois
+- Ostéosynthèse systématique
+- Traction continue
+= Les fractures déplacées de la glène ou du col peuvent nécessiter une attelle ou une chirurgie.
+? À partir de quand débute-t-on les mobilisations de la scapula sur le gril thoracique ?
++ Dès J15
+- Dès J1
+- À J60
+- Après 3 mois
+= Mobilisations passives puis actives aidées.
+? Quelle complication faut-il surveiller pendant la rééducation d'une fracture de l'omoplate ?
++ Les signes précurseurs d'une capsulite ou d'un SDRC de type 1
+- Une paralysie faciale
+- Une entorse de cheville
+- Une rupture du tendon d'Achille
+= On surveille aussi les signes de phlébite du membre supérieur.
+? Dans une fracture de l'acromion, que faut-il proscrire avant J30 ?
++ Le travail du deltoïde, du trapèze, le port de charge et l'impaction sous-acromiale
+- La mobilisation des doigts
+- La cryothérapie
+- Le massage de la nuque
+= On ne dépasse pas non plus 80° d'abduction avant J30.
+? Dans une fracture de la glène ou du col, que faut-il proscrire avant J45 ?
++ Toute compression dans l'axe de la glène et toute mobilisation spécifique forcée
+- Le travail fonctionnel
+- La récupération des amplitudes
+- Le recentrage actif
+= On privilégie le travail fonctionnel précoce et le recentrage actif.
+? Pourquoi garnir le creux axillaire d'un pansement chez le patient en écharpe ?
++ Pour éviter la macération et les lésions cutanées
+- Pour immobiliser la fracture
+- Pour réduire la fracture
+- Pour améliorer la ventilation
+= Il faut aussi bien nettoyer et sécher le creux axillaire.
+? Quel travail musculaire privilégie-t-on avant J30 dans les fractures des angles de l'omoplate ?
++ Un travail en poutre composite
+- Un renforcement analytique du dentelé antérieur contre forte résistance
+- Un travail excentrique de l'infra-épineux
+- Le port de charges lourdes
+= Les muscles s'insérant sur la zone fracturée ne sont pas renforcés avant J30.
+
+@ l8d6fcab09d Rééducation après les luxations de l'épaule
+? Quand débute en règle générale la rééducation après luxation de l'épaule traitée orthopédiquement ?
++ Vers J21
+- À J1
+- À J90
+- Après 6 mois
+= La consolidation est obtenue à J45 ; la contention est sevrée le jour puis la nuit.
+? Que signifie PSAM ?
++ Position de stabilité articulaire maximale
+- Prévention des séquelles articulaires musculaires
+- Programme de soins actifs et mobilisations
+- Position spontanée antalgique du membre
+= Décrite par Chanussot et Danowski, elle s'apprend en rééducation.
+? Quel geste combiné est à risque de luxation antérieure ?
++ Extension, abduction et rotation latérale combinées
+- Flexion, adduction et rotation médiale
+- Abduction pure à 30°
+- Rotation médiale coude au corps
+= Il faut limiter ces gestes à risque.
+? Au-delà de 90° d'élévation, qu'est-ce qui protège l'épaule de la luxation antérieure ?
++ Les facteurs positionnels et neuromusculaires
+- Les rotateurs médiaux superficiels
+- Le deltoïde seul
+- Le ligament coraco-acromial
+= Les rotateurs médiaux superficiels ne jouent plus leur rôle de sangle antérieure.
+? Après une intervention de Bankart, quelle rotation latérale ne faut-il pas dépasser entre J21 et J45 ?
++ 20°
+- 60°
+- 90°
+- Aucune limite
+= Il faut aussi éviter les mobilisations spécifiques vers le bas et l'avant.
+? En phase 1 sous Dujarier (J2 à J21), quelle règle respecter ?
++ Élévation inférieure à 90° et ne pas dépasser la rotation neutre
+- Rotation latérale maximale
+- Renforcement contre forte résistance
+- Abduction à 150°
+= On ne cherche pas à gagner d'amplitude gléno-humérale.
+? Comment doit être sollicité le sub-scapulaire entre J21 et J45 après Bankart ?
++ En course moyenne et sans résistance
+- En course externe contre forte résistance
+- En étirement maximal
+- Il ne doit jamais être sollicité
+= Le sub-scapulaire est réparé, il faut rester prudent.
+? Après une intervention de Latarjet, que faut-il éviter ?
++ La flexion du coude et de l'épaule contre résistance (mise en tension du biceps et coraco-brachial)
+- La mobilisation des doigts
+- La cryothérapie
+- Le massage cicatriciel
+= La butée coracoïdienne porte l'insertion du biceps et du coraco-brachial.
+? Que vise la phase consolidée (après J45) ?
++ Récupérer les fins d'amplitude et équilibrer les rotateurs agonistes/antagonistes
+- Immobiliser strictement l'épaule
+- Éviter toute rotation latérale définitivement
+- Uniquement masser la nuque
+= On progresse du secteur de stabilité maximale vers les positions à risque.
+
+@ l2a954a6d89 Rééducation des luxations récidivantes de l'épaule
+? À quel âge la luxation récidivante de l'épaule est-elle fréquente ?
++ Avant 30 ans
+- Après 70 ans
+- Chez le nourrisson
+- Uniquement après 50 ans
+= Sa fréquence diminue avec l'âge.
+? Quel mouvement provoque classiquement la récidive d'une luxation antérieure ?
++ Le mouvement de l'armer (abduction + rotation externe)
+- La rotation interne coude au corps
+- L'adduction horizontale
+- La flexion du coude
+= Puis des gestes de plus en plus mineurs, voire pendant le sommeil.
+? Pourquoi l'immobilisation n'est-elle pas utile dans la luxation récidivante ?
++ Parce que les lésions ligamentaires sont déjà acquises
+- Parce que la luxation se réduit toujours seule
+- Parce que l'épaule est toujours raide
+- Parce qu'elle augmente la douleur
+= On peut proposer une rééducation de renforcement ; la chirurgie est réservée aux échecs ou aux récidives répétées.
+? Quelle intervention est la plus utilisée au monde pour stabiliser l'épaule instable ?
++ L'intervention de Latarjet
+- L'intervention de Bankart
+- La prothèse totale
+- L'acromioplastie
+= Elle stabilise et renforce la sangle musculaire antérieure.
+? Après Latarjet, combien de temps la rotation externe est-elle interdite ?
++ 6 semaines
+- 1 semaine
+- 3 mois
+- 1 an
+= L'épaule est immobilisée en adduction-rotation interne pendant 3 semaines.
+? Comment se fait l'exercice pendulaire de Codman ?
++ Patient penché en avant, le mouvement du tronc donne le ballant au membre supérieur
+- Patient couché, mobilisation forcée en rotation externe
+- Patient assis, poids de 5 kg à la main
+- Debout, bras tendu au-dessus de la tête
+= On évite la rotation externe pendant l'exercice.
+? Quel muscle scapulo-thoracique est fréquemment déficitaire dans l'instabilité de l'épaule ?
++ Le grand dentelé
+- Le trapèze supérieur
+- Le sterno-cléido-mastoïdien
+- Le grand rond
+= Il doit être renforcé avec les fixateurs de l'omoplate.
+? Quand débute-t-on le geste de l'armer après Latarjet ?
++ À partir de la 6e semaine
+- Dès le 2e jour
+- À la 2e semaine
+- Jamais
+= Les résistances sont introduites à la 4e semaine, le biceps et la RE après la 5e.
+? Quelle est la progression du renforcement après stabilisation de l'épaule ?
++ De la position la plus stable (coude au corps) vers la plus instable (armer)
+- De l'armer vers le coude au corps
+- Uniquement en position d'armer
+- Aucune progression nécessaire
+= La rééducation proprioceptive constitue le dernier volet.
+
+@ l2fecccfb3e Rééducation après rupture de la coiffe des rotateurs
+? Quel est le rôle des muscles de la coiffe des rotateurs ?
++ Stabiliser la tête humérale et éviter son ascension contre l'acromion
+- Assurer la flexion du coude
+- Élever la clavicule
+- Faire la pronation de l'avant-bras
+= Ils recentrent la tête humérale dans la glène.
+? Quel est le traitement des ruptures traumatiques de la coiffe ?
++ Chirurgical
+- Uniquement médical
+- Abstention
+- Infiltrations seules
+= Les ruptures dégénératives associent d'abord traitement médical et kinésithérapie 3 à 6 mois.
+? Pendant la phase 1 après réinsertion du supra-épineux, quelles positions sont interdites ?
++ La position main-dos et l'adduction horizontale
+- L'abduction dans l'orthèse
+- L'extension des doigts
+- La rotation du cou
+= Elles mettent en tension le tendon suturé.
+? Dans l'orthèse d'abduction, comment doit être placée la main ?
++ Plus haute que le coude, soutenue par son bord ulnaire
+- Plus basse que le coude
+- En pronation forcée
+- Libre et pendante
+= On vérifie aussi l'absence de paresthésie dans le territoire du nerf ulnaire.
+? Quel est l'objectif à J45 après réinsertion du supra-épineux ?
++ Maintenir le bras en isométrique au-dessus de 110° d'élévation
+- Soulever 10 kg bras tendu
+- Avoir une rotation latérale complète forcée
+- Reprendre le sport de lancer
+= Le tendon est sollicité progressivement en course interne puis moyenne.
+? Pendant le travail des abaisseurs en balnéothérapie avec une planche, au retour du mouvement :
++ Le grand pectoral et le grand dorsal travaillent en excentrique
+- Le supra-épineux travaille en concentrique maximal
+- Aucun muscle ne travaille
+- Le deltoïde travaille en excentrique seul
+= À l'aller, les abaisseurs enfoncent la planche en concentrique.
+? Quand peut-on reprendre la conduite automobile après réparation de la coiffe ?
++ Pas avant le 3e mois
+- Dès J8
+- Dès J21
+- Après 2 ans
+= Les activités sportives ne reprennent pas avant le 6e mois.
+? Quelle voie de passage utiliser dans l'élévation du bras en phase 3 ?
++ La rotation latérale
+- La rotation médiale
+- L'adduction horizontale
+- L'extension
+= Elle évite le conflit sous-acromial.
+? Combien de temps dure en général la rééducation après réparation de la coiffe ?
++ 3 à 6 mois
+- 1 semaine
+- 3 semaines
+- 2 ans
+= Elle débute dès le lendemain de l'intervention.
+
+@ ld7cd2fbd38 Rééducation après fracture de l'extrémité supérieure de l'humérus
+? Selon Codman, combien de segments fondamentaux compte l'extrémité supérieure de l'humérus ?
++ 4 : tête, trochiter, trochin, métaphyse
+- 2 : tête et diaphyse
+- 3 : tête, col, diaphyse
+- 6
+= Base de la classification des fractures en fragments.
+? Dans une fracture articulaire du col anatomique, quelles mobilisations faut-il proscrire avant J45 ?
++ Les mobilisations spécifiques de la tête humérale
+- Les mobilisations des doigts
+- Les mobilisations du rachis cervical
+- La cryothérapie
+= Mobilisations passives les 21 premiers jours puis actives aidées prudentes jusqu'à J45.
+? Dans une fracture du col chirurgical, que faut-il éviter avant J45 ?
++ Les rotations analytiques et les tractions dans l'axe de l'humérus
+- Les gestes fonctionnels
+- Le massage de la nuque
+- Les mouvements du poignet
+= Le port de charge est évité avant J60.
+? Après une fracture du tubercule majeur, comment travaille-t-on le supra-épineux de J1 à J30 ?
++ Sans résistance, en course interne
+- Contre forte résistance en course externe
+- En étirement maximal
+- Il n'est jamais travaillé
+= Puis en course moyenne de J30 à J45.
+? Quand débute le sevrage de la contention après fracture engrenée du col chirurgical traitée fonctionnellement ?
++ À partir de J21, d'abord le jour à domicile puis à l'extérieur puis la nuit
+- Dès J1
+- À J90
+- Jamais
+= Un travail musculaire sans pesanteur est fait avant J21.
+? Pourquoi surveiller l'hydratation, la nutrition et le sommeil chez ces patients ?
++ Parce qu'il s'agit souvent de personnes âgées
+- Parce que la fracture est toujours ouverte
+- Parce qu'ils sont toujours opérés
+- Parce qu'ils sont nourrissons
+= On évalue aussi le risque de chute et on met en place une prévention.
+? Quelle est la séquelle fonctionnelle fréquente des fractures de l'extrémité supérieure de l'humérus ?
++ La douleur et la raideur de l'épaule
+- La paralysie radiale
+- L'instabilité du genou
+- La pseudarthrose systématique
+= Le traitement est le plus souvent orthopédique.
+
+@ l4a68d05af4 Rééducation des fractures de la diaphyse humérale
+? En moyenne, en combien de temps consolide une fracture de la diaphyse humérale ?
++ Environ 60 jours (45 à 90 jours)
+- 15 jours
+- 6 mois
+- 1 an
+= On parle de retard de consolidation après 3 mois et de pseudarthrose après 6 mois.
+? Quelles contraintes sont néfastes pour la consolidation de la diaphyse humérale ?
++ La torsion, le cisaillement et la flexion
+- Les contraintes axiales dosées
+- La cocontraction isométrique
+- Le travail en poutre composite
+= Les contraintes axiales (compression-décompression dosées) sont favorables.
+? Quelle technique est formellement proscrite avant consolidation de la diaphyse humérale ?
++ Le travail analytique des rotations et les bras de levier longs
+- La cryothérapie
+- Le travail des muscles de la main
+- Les cocontractions isométriques
+= On proscrit aussi la prono-supination coude tendu contre résistance.
+? Quel est l'intérêt de la cocontraction isométrique des muscles du bras ?
++ Le placage des masses musculaires contre l'humérus, favorable à la consolidation
+- L'étirement du nerf radial
+- Le gain de rotation analytique
+- La mise en torsion du foyer
+= Effets mécaniques, circulatoires et neuromusculaires favorables.
+? Que faut-il vérifier systématiquement après ostéosynthèse de la diaphyse humérale ?
++ L'intégrité du nerf radial
+- Le réflexe rotulien
+- La mobilité de la cheville
+- La vision
+= Atteinte du nerf radial dans 10 à 15 % des cas.
+? En cas d'atteinte du nerf radial, que réalise-t-on ?
++ Une orthèse statique maintenant le poignet et les doigts en position de fonction
+- Un étirement forcé des extenseurs
+- Une immobilisation du coude en extension 3 mois
+- Aucune prise en charge
+= On ajoute électrostimulation, mobilisation des doigts et surveillance d'un SDRC type 2.
+? Quand remplace-t-on le Dujarier par une écharpe simple ?
++ Quand le cal est englué, vers J45, après contrôle radiologique
+- Dès J2
+- À J10
+- Après 6 mois
+= Le Dujarier est gardé en dehors des séances jusque-là.
+? Quelle durée peut avoir la rééducation en cas de lésion du nerf radial associée ?
++ 6 à 12 mois
+- 2 semaines
+- 1 mois
+- Elle n'est pas nécessaire
+= Sans lésion nerveuse, la rééducation dure 3 à 4 mois.
+
+@ l1b5e4457f6 Rééducation des traumatismes du coude
+? Quel est le risque majeur après un traumatisme du coude ?
++ La raideur, surtout en flexion-extension
+- L'instabilité chronique systématique
+- La paralysie faciale
+- La pseudarthrose de la clavicule
+= La raideur en prono-supination est plus rare.
+? Comment doit être conduite la rééducation du coude ?
++ Douce, précoce, jamais brutale ni douloureuse
+- Brutale pour gagner rapidement
+- Uniquement après 6 mois
+- Par mobilisations forcées sous anesthésie
+= Le coude ne pardonne pas une rééducation mal conduite.
+? Quelle complication donne un obstacle osseux à la mobilisation après traumatisme du coude ?
++ L'ostéome du brachial antérieur
+- La capsulite d'épaule
+- L'entorse du poignet
+- La tendinite d'Achille
+= On peut aussi trouver un cal hypertrophique ou le comblement fibreux des fossettes.
+? Quel secteur privilégie-t-on souvent en premier lors du gain articulaire du coude ?
++ L'extension
+- La flexion forcée
+- La pronation
+- Le valgus
+= Il est difficile de gagner simultanément en flexion et en extension.
+? Quelle technique est déconseillée sur une fracture sus- et inter-condylienne ostéosynthésée ?
++ Toute mobilisation vers le valgus ou le varus
+- La cryothérapie
+- La mobilisation de la main
+- La ventilation dirigée
+= On évite aussi les résistances distales et le porte-à-faux en bord de table.
+? Quel muscle faut-il réveiller rapidement après une voie d'abord postérieure du coude ?
++ Le triceps brachial
+- Le biceps brachial
+- Le rond pronateur
+- Le deltoïde
+= On insiste sur les extenseurs du coude et le verrouillage proche de l'extension.
+? Quelle technique est la technique de choix entre J3 et J45 après fracture du coude ?
++ La balnéothérapie
+- L'immobilisation stricte
+- Le massage transverse profond sur le foyer
+- La traction forcée
+= Elle facilite la mobilisation douce.
+? Pourquoi prescrit-on des AINS après fracture du coude ?
++ Pour prévenir les ossifications périarticulaires
+- Pour accélérer la consolidation
+- Pour remplacer la rééducation
+- Pour traiter le nerf ulnaire
+= La mobilisation précoce prévient aussi les raideurs.
+? Quand se fait la reprise sportive après fracture ostéosynthésée du coude ?
++ Vers le 6e mois
+- À J21
+- À J45
+- Après 2 ans
+= Les résistances franches sont introduites à partir de J60.
+
+@ lae34f35f3b Rééducation des luxations du coude
+? Quelle proportion des luxations convergentes du coude sont postérieures ou postéro-latérales ?
++ 95 %
+- 50 %
+- 20 %
+- 5 %
+= Elles surviennent le plus souvent après une chute sur le membre supérieur.
+? Quelle est la difficulté principale de la rééducation après luxation du coude ?
++ L'association d'une raideur en flexion-extension et d'une laxité frontale
+- L'absence totale de douleur
+- La paralysie radiale constante
+- La pseudarthrose de l'humérus
+= Plus le gain articulaire est évident, plus le coude se déstabilise.
+? Dans quel sens se fait la progression articulaire après luxation du coude ?
++ De la flexion-pronation vers l'extension-supination
+- De l'extension-supination vers la flexion-pronation
+- Directement en extension-supination complète
+- Uniquement en varus
+= Le coude est plus stable à 90° et en pronation.
+? Quelle position est la position d'instabilité postéro-latérale du coude ?
++ L'extension-supination
+- La flexion-pronation
+- La flexion à 90°
+- La pronation neutre
+= Elle est récupérée en dernier.
+? Avec une attelle articulée à butée, quel secteur est autorisé pendant 45 jours ?
++ -30° / 150°
+- 0° / 180°
+- -90° / 90°
+- Aucun mouvement
+= L'avant-bras est maintenu en pronation.
+? Entre J3 et J45, comment travaille-t-on la supination ?
++ Seulement coude fléchi à 90°
+- Coude en extension complète
+- En force contre résistance
+- Elle n'est jamais travaillée
+= On ne cherche pas la supination dans le secteur 0°/80°.
+? Quels muscles sont sollicités avant les supinateurs ?
++ Les pronateurs
+- Les rotateurs de hanche
+- Les fléchisseurs plantaires
+- Aucun
+= Travail en poutre composite des fléchisseurs-extenseurs puis des épicondyliens.
+? À partir de quand introduit-on le renforcement dynamique concentrique et excentrique ?
++ À partir de J60
+- Dès J3
+- À J10
+- Après 1 an
+= La consolidation des luxations est obtenue au bout de 45 jours.
+
+@ lce93cdf928 Rééducation des fractures des deux os de l'avant-bras
+? En combien de temps consolident les fractures des deux os de l'avant-bras bien traitées ?
++ 3 mois
+- 3 semaines
+- 6 semaines
+- 1 an
+= Les pseudarthroses représentent 3 à 5 % des cas.
+? Quel cal vicieux diminue la courbure pronatrice du radius ?
++ Le cal vicieux en angulation
+- Le cal hypertrophique indolore
+- Le cal en raccourcissement < 4 mm
+- Aucun cal ne la modifie
+= Le décalage radial persistant limite aussi beaucoup la prono-supination.
+? Dans quelle situation la synostose radio-ulnaire est-elle favorisée ?
++ Quand les traits radial et ulnaire siègent au même niveau
+- Quand la fracture est en bois vert
+- Quand le plâtre est bien fait
+- Quand la membrane interosseuse est intacte
+= Aussi en cas de grand déplacement ou de dépériostage excessif.
+? Pourquoi les fractures itératives sont-elles fréquentes chez l'enfant ?
++ Parce que l'immobilisation plâtrée a été supprimée trop tôt
+- Parce que l'enfant a des os plus épais
+- Parce qu'il n'a pas de périoste
+- Parce qu'il est toujours opéré
+= Les corticales sont fines et élastiques, le périoste épais.
+? Dans quelle position est le plâtre BABP d'une fracture des deux os de l'avant-bras ?
++ Coude à 90°, poignet à 20° d'extension, pronation indifférente
+- Coude en extension, poignet en flexion
+- Coude à 30°, supination maximale
+- Coude à 150°, pronation forcée
+= La réduction se fait sous anesthésie et contrôle radioscopique.
+? Que faut-il proscrire avant consolidation d'une fracture diaphysaire des deux os ?
++ La prono-supination contre résistance
+- La mobilisation des doigts
+- La cryothérapie
+- La mobilisation de l'épaule
+= On évite aussi les contraintes en compression, en flexion et en varus-valgus.
+? Dans une fracture de Monteggia, quelle traction musculaire risque de reluxer la tête radiale vers l'avant ?
++ La traction du biceps
+- La traction du triceps
+- La traction du deltoïde
+- La traction du carré pronateur
+= Dans le type II, il faut être prudent en extension-valgus-supination.
+? Comment traite-t-on habituellement une fracture de Galeazzi ?
++ Plaque vissée du radius et immobilisation en position de réduction
+- Simple écharpe 8 jours
+- Résection de la tête radiale
+- Traction au zénith
+= Un brochage radio-ulnaire inférieur temporaire est parfois associé.
+
+@ l273aa80c7b Rééducation des traumatismes de l'extrémité inférieure des deux os de l'avant-bras
+? Quelles sont les deux complications les plus fréquentes des fractures du radius distal ?
++ L'algodystrophie et le cal vicieux
+- La pseudarthrose et l'ostéite
+- La lésion de l'artère radiale et la luxation du coude
+- La paralysie radiale et la synostose
+= Le déplacement secondaire est aussi fréquent, dépisté à 48 h et 8 jours.
+? Comment prévient-on les phénomènes compressifs sous plâtre ?
++ Surélévation de la main et plâtre systématiquement fendu
+- Plâtre très serré
+- Bras pendant le long du corps
+- Chaleur sur le plâtre
+= L'œdème sous plâtre peut conduire au syndrome de Volkmann.
+? En combien de temps guérit habituellement le syndrome algoneurodystrophique ?
++ 6 à 18 mois
+- 1 semaine
+- 3 semaines
+- Jamais
+= Douleur, troubles vasomoteurs et trophiques, déminéralisation mouchetée.
+? Quelle lésion du nerf médian au poignet atteint quels muscles ?
++ Le court abducteur et l'opposant du pouce
+- Le long extenseur du pouce
+- Le premier interosseux dorsal
+- Le cubital antérieur
+= Avec des troubles de sensibilité dans le territoire du médian.
+? Entre J30 et J45, comment récupère-t-on les amplitudes du poignet ?
++ Sans forcer sur l'extension et les inclinaisons, par mobilisations spécifiques à bras de levier courts
+- Par postures forcées en extension
+- Par appui complet sur la main
+- Par prises de force
+= Aucun appui sur le membre supérieur n'est autorisé à cette phase.
+? En cas de suspicion de syndrome algoneurodystrophique, que doit faire le kinésithérapeute ?
++ Diminuer le temps de rééducation et proscrire toute douleur
+- Intensifier les mobilisations passives douloureuses
+- Arrêter la balnéothérapie
+- Faire un travail analytique contre forte résistance
+= On privilégie balnéothérapie, techniques à distance, relaxation et exercices fonctionnels.
+? Sur combien de temps se fait le sevrage de l'attelle après fracture du radius distal ?
++ Environ 15 jours
+- 1 jour
+- 3 mois
+- 1 an
+= Entre J30 et J45.
+
+@ l6b88394243 Kinésithérapie des fractures du scaphoïde carpien
+? Quelle part des fractures du carpe représente la fracture du scaphoïde ?
++ 80 %
+- 10 %
+- 30 %
+- 50 %
+= Elle met en jeu le poignet et la colonne du pouce.
+? Quel est le mécanisme habituel de la fracture du scaphoïde ?
++ Chute sur la main, poignet en extension et inclinaison radiale
+- Chute sur le dos de la main en flexion
+- Torsion de l'avant-bras
+- Choc direct sur l'olécrane
+= Le mécanisme est presque toujours indirect.
+? Pourquoi les fractures du pôle proximal du scaphoïde consolident-elles mal ?
++ Le tiers proximal est pauvrement vascularisé
+- Le pôle proximal n'a pas de cartilage
+- Elles sont toujours ouvertes
+- Elles touchent l'enfant
+= Risque majeur de pseudarthrose et de nécrose avasculaire.
+? Quel est le délai minimal de consolidation d'une fracture du scaphoïde ?
++ 3 mois
+- 3 semaines
+- 6 semaines
+- 15 jours
+= La vascularisation explique les défauts de consolidation.
+? Après vissage du scaphoïde, quelle mobilisation combinée est interdite ?
++ Extension + inclinaison radiale
+- Flexion + inclinaison ulnaire
+- Flexion isolée de 30°
+- Mobilisation des doigts
+= La flexion avec inclinaison radiale est aussi à éviter.
+? Quelle contrainte faut-il proscrire avant consolidation du scaphoïde ?
++ La compression axiale (sauf contractions en poutre composite)
+- La cryothérapie
+- Le travail de la sensibilité
+- La mobilisation de l'épaule
+= Les prises de force ne sont pas recherchées.
+? Pourquoi travaille-t-on en cocontraction des fléchisseurs et extenseurs du poignet ?
++ Pour éviter des contraintes en cisaillement sur le scaphoïde
+- Pour étirer le scaphoïde
+- Pour provoquer une compression maximale
+- Pour mobiliser le foyer
+= Des tensions tendineuses asymétriques pourraient cisailler le foyer.
+? Quand se fait la reprise sportive après fracture du scaphoïde ?
++ Vers le 4e mois
+- À J10
+- À J30
+- Après 2 ans
+= Les postures du poignet débutent à partir du 3e mois.
+
+@ l62218b6b39 Rééducation des lésions tendineuses de la main
+? Combien de tendons fléchisseurs pour un doigt long ?
++ Deux : fléchisseur profond (perforant) et superficiel (perforé)
+- Un seul
+- Trois
+- Aucun
+= Le pouce n'a qu'un seul tendon fléchisseur.
+? Quand la suture tendineuse est-elle la plus fragile ?
++ Entre le 5e et le 15e jour environ
+- Le jour de l'intervention seulement
+- Après 3 mois
+- Elle n'est jamais fragile
+= La cicatrisation passe par une étape de fragilisation.
+? En quoi consiste la méthode de Kleinert ?
++ Extension active et retour passif en flexion par un élastique
+- Flexion active contre résistance
+- Immobilisation stricte 6 semaines
+- Mobilisation passive par le patient seul
+= La méthode de Duran repose sur la mobilisation passive en flexion et extension.
+? Quelle est la zone la plus délicate pour les lésions des fléchisseurs ?
++ La zone 2
+- La zone 1
+- La zone 5
+- La zone 6
+= Les tendons coulissent dans un canal ostéo-fibreux étroit, avec risque d'adhérence.
+? Pendant la phase 1 après suture des fléchisseurs, qu'est-il interdit de faire ?
++ La flexion active et l'extension passive au-delà de l'attelle
+- La lutte contre l'œdème
+- La mobilisation passive type Duran
+- Le travail de la cicatrice après ablation des fils
+= Il ne faut pas non plus immobiliser complètement le doigt.
+? Quelle est la règle d'or après suture des tendons extenseurs ?
++ La mobilisation précoce
+- L'immobilisation stricte 3 mois
+- La flexion passive forcée
+- Le port de charges
+= Elle lutte contre l'œdème, la raideur et les adhérences.
+? Après suture d'un extenseur, que faut-il éviter à la suppression de l'attelle ?
++ Récupérer trop vite la flexion au détriment de l'extension
+- Mobiliser l'épaule
+- Lutter contre l'œdème
+- Travailler la cicatrice
+= Pas de flexion passive dans les 15 jours qui suivent l'ablation de l'attelle.
+
+@ l8a23c0b9d8 Rééducation après syndrome de Volkmann
+? Quelle déformation définitive caractérise le syndrome de Volkmann installé ?
++ Une main en griffe par rétraction ischémique des longs fléchisseurs
+- Une main tombante
+- Un pouce adductus isolé
+- Une main en baïonnette
+= C'est un syndrome des loges de l'avant-bras.
+? Après combien de temps d'ischémie les dégâts musculaires sont-ils irréversibles ?
++ Après 8 heures
+- Après 30 minutes
+- Après 3 jours seulement
+- Jamais
+= Inflammation à 4 heures, dégénérescence cellulaire au-delà.
+? Quel nerf est le premier touché dans le syndrome de Volkmann ?
++ Le nerf médian
+- Le nerf radial
+- Le nerf ulnaire
+- Le nerf axillaire
+= Le nerf radial est rarement atteint.
+? Quelle est la triade d'alarme du syndrome de Volkmann ?
++ Douleur, œdème, cyanose
+- Fièvre, toux, dyspnée
+- Rougeur, chaleur, pouls absent
+- Paralysie, anesthésie, gangrène
+= Le pouls est souvent présent : sa présence n'élimine pas le diagnostic.
+? Quel est le rôle préventif du kinésithérapeute ?
++ Mobiliser les articulations sus- et sous-jacentes et surveiller le membre sous plâtre
+- Serrer le plâtre
+- Masser fortement les fibres rétractées
+- Attendre la consolidation sans rien faire
+= Il faut avertir le médecin dès les premiers symptômes.
+? Après chirurgie d'un Volkmann, quel massage faut-il éviter ?
++ Le massage des fibres rétractées, qui peut augmenter la fibrose
+- Le massage circulatoire du bras
+- Le massage de l'épaule
+- Le massage sous l'eau
+= On mobilise progressivement les muscles parésiés.
