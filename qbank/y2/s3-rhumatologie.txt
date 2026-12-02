@@ -1,0 +1,519 @@
+# 2e année · S3 · Rhumatologie
+
+@ la8a433afee Généralités en rhumatologie
+? Quelles sont les caractéristiques d'une douleur mécanique ?
++ Elle cède au repos, ne réveille pas la nuit et est maximale en fin de journée
+- Elle est nocturne et matinale avec dérouillage prolongé
+- Elle est uniquement nocturne pure
+- Elle est permanente et pulsatile
+= La douleur inflammatoire, elle, prédomine la nuit et le matin avec un dérouillage.
+? Une douleur nocturne pure doit faire penser à :
++ Une tumeur osseuse
+- Une arthrose
+- Une entorse
+- Une tendinite mécanique
+= Elle se rencontre au cours de certaines tumeurs osseuses.
+? Quelle est la différence entre raideur et ankylose ?
++ L'ankylose est une perte (diminution ou abolition) de la mobilité articulaire
+- La raideur est toujours définitive
+- L'ankylose est un simple blocage passager
+- Il n'y a aucune différence
+= La raideur est un blocage, douloureux ou non.
+? Combien de courbures sagittales a un rachis normal ?
++ Trois : lordose cervicale, cyphose dorsale, lordose lombaire
+- Aucune
+- Une seule cyphose
+- Deux scolioses
+= Dans le plan frontal, le rachis normal n'a pas de courbure.
+? Quelle manœuvre recherche une douleur par étirement radiculaire ?
++ La manœuvre de Lasègue
+- Le signe de Berger
+- Le test de Schober
+- Le signe de Laugier
+= Elle met en tension la racine sciatique.
+? À quelle famille appartient la goutte ?
++ Aux arthropathies microcristallines (métaboliques)
+- Aux lésions mécaniques dégénératives
+- Aux arthropathies nerveuses
+- Aux infections articulaires
+= Trouble du métabolisme de l'acide urique ; la chondrocalcinose en fait aussi partie.
+? Quels cristaux caractérisent la chondrocalcinose ?
++ Le pyrophosphate de calcium dihydraté
+- L'urate de sodium
+- L'oxalate de calcium
+- Le cholestérol
+= Les cristaux d'urate caractérisent la goutte.
+? Quel est le but de la kinésithérapie en rhumatologie ?
++ Redonner une fonction articulaire et musculaire satisfaisante et prévenir raideurs et déformations
+- Guérir la cause de la maladie
+- Remplacer tout traitement médical
+- Immobiliser les articulations
+= Mobilisations, postures, attelles anti-déformation.
+? Quel est le rôle de l'ergothérapie en rhumatologie ?
++ Réentraîner ou adapter le patient aux gestes de la vie usuelle pour son indépendance
+- Prescrire les anti-inflammatoires
+- Réaliser les infiltrations
+- Poser des prothèses
+= Travail en atelier : menuiserie, modelage, tissage, peinture.
+
+@ l85445da9a8 Polyarthrite rhumatoïde
+? Quel est le sex-ratio de la polyarthrite rhumatoïde ?
++ 4 femmes pour 1 homme
+- 1 femme pour 4 hommes
+- 9 hommes pour 1 femme
+- Autant de femmes que d'hommes
+= Pic de fréquence entre 35 et 55 ans.
+? Quel antigène HLA est associé à la PR ?
++ HLA DR4
+- HLA B27
+- HLA A1
+- HLA B51
+= Retrouvé chez 70 % des patients ; HLA B27 est lié à la spondylarthrite.
+? Quelles articulations sont touchées en premier dans la PR ?
++ Les articulations distales : poignets, MCP, IPP (2e et 3e doigts)
+- Les hanches et les épaules
+- Le rachis cervical uniquement
+- Les sacro-iliaques
+= Aux membres inférieurs : MTP, médio-tarsiennes, chevilles.
+? Où siègent typiquement les nodules rhumatoïdes ?
++ À la face postérieure du coude (rétro-olécranien), le long de la crête ulnaire
+- Dans la paume de la main uniquement
+- Au niveau des sacro-iliaques
+- Sur le cuir chevelu
+= Ils sont fermes, non douloureux, non adhérents à la peau.
+? Qu'est-ce qu'une déformation en col de cygne ?
++ Flexion MCP, hyperextension IPP, flexion IPD
+- Hyperextension MCP, flexion IPP, hyperextension IPD
+- Flexion isolée de l'IPD
+- Déviation ulnaire des doigts
+= La boutonnière est l'inverse : flexion de l'IPP et hyperextension de l'IPD.
+? Quelle déformation des doigts est caractéristique de la PR au niveau des MCP ?
++ Le coup de vent ulnaire (cubital)
+- Le coup de vent radial
+- La griffe ulnaire
+- Le doigt à ressaut
+= Il s'associe souvent à des subluxations des MCP.
+? Qu'est-ce que le « dos de chameau » de la main rhumatoïde ?
++ Tuméfaction radio-carpienne dorsale, creusement interosseux et tuméfaction des MCP
+- Une déviation radiale du poignet
+- Une atrophie thénarienne isolée
+- Un kyste du dos du poignet
+= Le creusement est dû à l'amyotrophie des interosseux.
+? Quel est le premier signe radiologique de la PR ?
++ La déminéralisation épiphysaire
+- L'ankylose osseuse
+- Le syndesmophyte
+- L'ostéophyte
+= Puis pincement de l'interligne, érosions, géodes, et au stade final télescopage.
+? Pourquoi la radiographie peut-elle être normale au début de la PR ?
++ Les signes radiologiques sont en retard sur les signes cliniques
+- Parce que la PR ne touche pas l'os
+- Parce que la radiographie ne voit pas les mains
+- Parce que la PR guérit en 1 mois
+= Ils manquent rarement au-delà d'un an d'évolution.
+? Pendant une poussée sévère au lit, dans quelle position place-t-on genoux et chevilles ?
++ Genoux en extension, chevilles à 90°
+- Genoux fléchis, chevilles en équin
+- Genoux en flexion maximale
+- Peu importe
+= On ajoute des contractions statiques et on évite les immobilisations prolongées.
+? Quand faut-il débuter le traitement de fond de la PR ?
++ Dès que le diagnostic est certain
+- Après 10 ans d'évolution
+- Uniquement au stade de déformation
+- Jamais
+= Les objectifs sont de soulager, ralentir l'évolution et maintenir la fonction.
+
+@ l40f52de81d Spondylarthrite ankylosante
+? Qu'est-ce qu'une enthèse ?
++ La zone d'insertion d'un tendon, ligament ou capsule sur l'os
+- Une bourse séreuse
+- Une articulation synoviale
+- Un cartilage de croissance
+= La SPA est une polyenthésite.
+? Quelles articulations sont la cible privilégiée de la spondylarthrite ankylosante ?
++ Les articulations sacro-iliaques
+- Les métacarpo-phalangiennes
+- Les interphalangiennes distales
+- Les temporo-mandibulaires
+= L'atteinte est surtout axiale (bassin, rachis, paroi thoracique).
+? Quel antigène est présent chez environ 90 % des malades atteints de SPA ?
++ HLA B27
+- HLA DR4
+- HLA A2
+- HLA DR3
+= On peut toutefois avoir le B27 sans SPA, et une SPA sans B27.
+? Qui touche principalement la SPA ?
++ L'homme jeune (90 % d'hommes), début entre 15 et 50 ans
+- La femme de plus de 60 ans
+- L'enfant de moins de 5 ans
+- Le nourrisson
+= Sa fréquence est de 0,1 à 0,2 %.
+? Quel rythme douloureux évoque une SPA ?
++ Inflammatoire : réveil vers 3-4 h du matin, raideur matinale de plus de 30 minutes
+- Mécanique : douleur en fin de journée uniquement
+- Douleur seulement à l'effort intense
+- Aucune douleur
+= On note un dérouillage matinal parfois de plusieurs heures.
+? Que mesure le test de Schober ?
++ La mobilité du rachis lombaire en flexion
+- L'expansion thoracique
+- La distance menton-sternum
+- La force du quadriceps
+= Repère sur L5 et 10 cm au-dessus ; en flexion, l'écart normal atteint environ 15 cm.
+? Quelle atteinte oculaire est fréquente dans la SPA ?
++ L'uvéite antérieure (environ 25 %)
+- Le glaucome
+- La cataracte
+- Le décollement de rétine
+= Elle donne un œil rouge douloureux.
+? Quel aspect radiologique tardif réalise une « colonne bambou » ?
++ Des syndesmophytes sur de nombreux étages
+- Des ostéophytes en bec de perroquet
+- Une scoliose
+- Des géodes sous-chondrales
+= Il s'agit de l'ossification des ligaments unissant les corps vertébraux.
+? Que montre le signe de Romanus ?
++ Une érosion des angles vertébraux donnant des vertèbres carrées
+- Un tassement vertébral
+- Un spondylolisthésis
+- Une hernie discale
+= C'est une spondylite antérieure.
+? Quel critère de New York correspond à l'expansion thoracique ?
++ Une expansion ≤ 2,5 cm au 4e espace intercostal
+- Une expansion ≥ 10 cm
+- Une expansion nulle obligatoire
+- L'expansion n'est pas un critère
+= L'atteinte respiratoire est restrictive, liée à la rigidité de la paroi thoracique.
+? Quelle complication cardiaque peut menacer le pronostic vital dans la SPA ?
++ L'insuffisance aortique
+- La péricardite constrictive
+- L'infarctus systématique
+- La myocardite virale
+= Elle touche environ 2 % des cas.
+
+@ l26b0a3a86a Syndrome du canal carpien
+? Quel nerf est comprimé dans le syndrome du canal carpien ?
++ Le nerf médian
+- Le nerf ulnaire
+- Le nerf radial
+- Le nerf musculo-cutané
+= Il est comprimé dans un tunnel ostéo-fibreux inextensible.
+? Qu'est-ce qui forme la paroi antérieure du canal carpien ?
++ Le ligament annulaire antérieur du carpe
+- La gouttière des os du carpe
+- Le muscle carré pronateur
+- L'aponévrose palmaire superficielle
+= En arrière se trouve la gouttière des os du carpe.
+? Quel doigt est toujours épargné par les acroparesthésies du canal carpien ?
++ Le 5e doigt
+- Le pouce
+- L'index
+- Le majeur
+= Elles touchent les 3 premiers doigts et la moitié externe de l'annulaire.
+? Quel est l'horaire typique des acroparesthésies du canal carpien ?
++ Nocturne, dans la seconde moitié de la nuit, cédant au lever
+- Uniquement à l'effort
+- Permanent jour et nuit
+- Uniquement l'après-midi
+= Secouer ou frictionner les mains soulage.
+? Chez qui le syndrome du canal carpien idiopathique est-il le plus fréquent ?
++ La femme d'âge moyen, autour de la ménopause
+- L'homme jeune sportif
+- L'enfant
+- Le nourrisson
+= 70 à 90 % des cas, souvent bilatéral.
+? En quoi consiste le signe de Tinel au canal carpien ?
++ La percussion du ligament annulaire provoque une décharge électrique vers les doigts
+- La flexion forcée du poignet pendant 60 secondes
+- Le gonflement d'un brassard à tension
+- L'injection d'un corticoïde
+= La manœuvre de Phalen utilise l'hyperflexion maintenue du poignet.
+? Quels muscles sont déficitaires dans le canal carpien sévère ?
++ L'opposant et le court abducteur du pouce, avec amyotrophie thénarienne
+- Les interosseux et l'adducteur du pouce
+- Les extenseurs du poignet
+- Le fléchisseur ulnaire du carpe
+= Les troubles moteurs sont un indice de sévérité.
+? Quand le traitement chirurgical est-il indiqué ?
++ En cas d'échec du traitement médical ou de signes neurologiques déficitaires
+- Dès le premier épisode de fourmillements
+- Jamais
+- Uniquement chez l'enfant
+= Il consiste à sectionner le ligament annulaire antérieur du carpe.
+? Quel examen confirme le diagnostic dans les formes frustes ?
++ L'électromyogramme avec vitesses de conduction
+- La radiographie du poignet
+- La prise de sang
+- L'échographie cardiaque
+= Le bilan biologique et radiologique est normal dans la forme idiopathique.
+
+@ l3825302ee3 La goutte
+? Quel seuil d'uricémie définit l'hyperuricémie dans le cours ?
++ Plus de 70 mg/l
+- Plus de 10 mg/l
+- Plus de 200 mg/l
+- Moins de 50 mg/l
+= L'hyperuricémie est nécessaire mais non suffisante pour faire une goutte.
+? Qui touche principalement la goutte ?
++ L'homme (90 %) entre 30 et 50 ans
+- La femme jeune
+- L'enfant
+- Le sujet de plus de 90 ans uniquement
+= 50 % des malades sont obèses, 85 % ont une profession sédentaire.
+? Quelle est l'articulation de prédilection de l'accès de goutte aigu ?
++ La 1re métatarso-phalangienne (gros orteil)
+- La hanche
+- L'épaule
+- La sacro-iliaque
+= L'accès survient brutalement en pleine nuit.
+? Qu'est-ce qu'un tophus ?
++ Un dépôt sous-cutané d'urate, nodule indolore au contenu crayeux
+- Un kyste synovial
+- Un nodule rhumatoïde
+- Une calcification du tendon d'Achille
+= Sièges : pavillon de l'oreille, coude, genou, doigts, pieds.
+? Quel est le traitement de référence de l'accès de goutte aigu ?
++ La colchicine
+- Les antibiotiques
+- La chirurgie
+- Les corticoïdes à vie
+= Les AINS sont utilisés en cas d'inefficacité ou d'intolérance.
+? Quels aliments sont interdits dans le traitement de fond de la goutte ?
++ Les aliments très riches en purines (abats, sardines, anchois)
+- Les légumes verts
+- Le pain
+- L'eau
+= On restreint aussi viande, volaille, fruits de mer, légumineuses.
+? Quel aspect radiologique donnent les tophus intra-osseux ?
++ Des géodes donnant un aspect encoché « en hallebarde »
+- Des syndesmophytes
+- Des stries de Looser-Milkman
+- Une vertèbre en galette
+= Elles touchent les épiphyses des os tubulaires des mains et des pieds.
+
+@ l37bb957dd1 Ostéoporose
+? Comment définit-on l'ostéoporose ?
++ Une masse osseuse basse avec altération microarchitecturale, entraînant une fragilité et un risque de fracture
+- Un défaut de minéralisation du tissu ostéoïde
+- Une inflammation de la synoviale
+- Une infection osseuse
+= Le défaut de minéralisation de l'ostéoïde correspond à l'ostéomalacie.
+? Quelle proportion des femmes de plus de 50 ans est touchée par l'ostéoporose post-ménopausique ?
++ 30 %
+- 1 %
+- 5 %
+- 90 %
+= Et 70 % des femmes après 80 ans.
+? Quelle est la complication la plus grave de l'ostéoporose ?
++ La fracture du col du fémur (15 % de mortalité à 6 mois)
+- La fracture du poignet
+- La fracture d'une côte
+- La fracture d'un orteil
+= La fracture vertébrale est l'événement le plus fréquent.
+? À quel âge est atteint le pic de masse osseuse ?
++ Entre 20 et 30 ans
+- Vers 5 ans
+- Vers 50 ans
+- Vers 70 ans
+= Il est déterminé surtout par la génétique (75-80 %), mais aussi l'activité physique et l'alimentation.
+? Après la ménopause, à quel rythme s'accélère la perte osseuse ?
++ 3 à 5 % par an pendant 5 à 10 ans
+- 0,1 % par an
+- 20 % par an
+- Elle s'arrête
+= Elle touche surtout l'os trabéculaire, sensible aux œstrogènes.
+? Lequel de ces éléments est un facteur de risque d'ostéoporose ?
++ La corticothérapie prolongée
+- L'obésité modérée
+- L'activité sportive régulière
+- Un apport calcique suffisant
+= Autres : âge, ménopause précoce, faible IMC, tabac, alcool, sédentarité.
+? Quel critère radiologique distingue une fracture vertébrale ostéoporotique ?
++ Le respect du mur postérieur sans ostéolyse
+- La destruction du pédicule
+- L'atteinte des parties molles
+- L'ostéolyse du corps vertébral
+= Ces signes orientent vers une cause tumorale.
+? Quel aspect radiologique peut donner une vertèbre ostéoporotique dont le spongieux a disparu ?
++ Une « vertèbre de verre »
+- Une « vertèbre ivoire »
+- Une « colonne bambou »
+- Un « bec de perroquet »
+= Les tassements donnent des vertèbres cunéiformes, biconcaves ou en galette.
+
+@ l4632964f62 Ostéomalacie
+? Comment définit-on l'ostéomalacie ?
++ Une accumulation de tissu ostéoïde non calcifié par défaut de minéralisation
+- Une perte de masse osseuse avec os normalement minéralisé
+- Une tumeur osseuse bénigne
+- Une infection de l'os
+= Chez l'enfant, on parle de rachitisme.
+? Quelle vitamine est essentielle pour éviter l'ostéomalacie ?
++ La vitamine D
+- La vitamine C
+- La vitamine B12
+- La vitamine A
+= Le calcitriol favorise l'absorption intestinale du calcium.
+? Quel signe musculaire évoque une ostéomalacie ?
++ Une myopathie proximale : difficulté à monter les escaliers ou se lever d'une chaise
+- Une paralysie faciale
+- Une main en griffe
+- Une fasciculation de la langue
+= La démarche dandinante caractérise les formes sévères.
+? Quel signe radiologique est caractéristique de l'ostéomalacie ?
++ Les stries de Looser-Milkman
+- Les syndesmophytes
+- Les tophus
+- Les ostéophytes
+= Stries radiotransparentes perpendiculaires à la corticale (bassin, fémur, côtes).
+? Comment apparaît la trame osseuse dans l'ostéomalacie, contrairement à l'ostéoporose ?
++ Floue, « sale », comme un cliché raté
+- Nette, avec contours très contrastés
+- Strictement normale
+- Avec condensation en ivoire
+= Dans l'ostéoporose, les contours osseux sont nets.
+? Une carence isolée en calcium chez l'adulte entraîne-t-elle à elle seule une ostéomalacie ?
++ Non, elle donne plutôt une hyperparathyroïdie secondaire
+- Oui, toujours
+- Oui, en 48 heures
+- Seulement chez l'homme
+= Une hypophosphorémie peut, à elle seule, provoquer une ostéomalacie.
+
+@ l1c3455a8bf La maladie de Paget
+? Qu'est-ce que la maladie de Paget ?
++ Une ostéopathie chronique avec remodelage osseux excessif et anarchique
+- Un défaut de minéralisation de l'ostéoïde
+- Une arthrite inflammatoire des sacro-iliaques
+- Une infection osseuse aiguë
+= Elle donne des os à la fois denses et fragiles.
+? Quelle est l'anomalie initiale de la maladie de Paget ?
++ Une accélération de la résorption osseuse par les ostéoclastes
+- Un défaut de vitamine D
+- Une carence en calcium
+- Un dépôt d'urates
+= Les ostéoclastes pagétiques sont environ 5 fois plus grands que la normale.
+? Quel examen biologique reflète le mieux l'activité de la maladie de Paget ?
++ Les phosphatases alcalines
+- La VS
+- L'uricémie
+- La calcémie, toujours élevée
+= Le bilan phosphocalcique est normal et il n'y a pas de syndrome inflammatoire.
+? Quelle déformation du tibia est classique dans la maladie de Paget ?
++ Le tibia « en lame de sabre »
+- Le tibia en baïonnette
+- Le tibia en col de cygne
+- Le tibia en motte de beurre
+= Le fémur est en crosse à convexité antéro-externe.
+? Quel aspect vertébral peut donner la maladie de Paget ?
++ Une vertèbre « ivoire » ou « en cadre »
+- Une vertèbre de verre
+- Une colonne bambou
+- Une vertèbre carrée
+= Condensation et hypertrophie de la vertèbre.
+? Quelle complication grave mais rare menace l'os pagétique ?
++ La dégénérescence sarcomateuse
+- La goutte
+- La spondylarthrite
+- L'ostéomalacie
+= De très mauvais pronostic ; l'atteinte du rocher peut aussi donner une surdité.
+
+@ l0e3c8c6c66 Syndrome douloureux régional complexe
+? Quels sont les 4 signes cardinaux de l'algodystrophie (SDRC) ?
++ Douleur, œdème, troubles vasomoteurs, enraidissement articulaire
+- Fièvre, toux, dyspnée, cyanose
+- Paralysie, anesthésie, aréflexie, amyotrophie
+- Rougeur, prurit, desquamation, alopécie
+= Avec apparition retardée d'une déminéralisation épiphysaire.
+? Quelle proportion des algodystrophies est secondaire ?
++ Environ 2/3, surtout après un traumatisme
+- Aucune
+- 5 %
+- 100 %
+= Causes : fracture, entorse, chirurgie, infarctus, hémiplégie, médicaments.
+? Comment se présente la phase « chaude » de l'algodystrophie ?
++ Douleur, œdème chaud et rouge, aspect pseudo-inflammatoire
+- Peau froide, fine, cyanosée
+- Absence totale de douleur
+- Ankylose définitive
+= La phase froide suit avec troubles trophiques et érythrocyanose.
+? Quel examen montre précocement une hyperfixation dans le SDRC ?
++ La scintigraphie osseuse
+- La radiographie standard
+- La prise de sang
+- L'électrocardiogramme
+= Les signes radiologiques sont tardifs et inconstants.
+? Quel aspect radiologique peut-on voir dans l'algodystrophie ?
++ Une déminéralisation homogène ou mouchetée
+- Des syndesmophytes
+- Une vertèbre ivoire
+- Des stries de Looser
+= La VS et la biologie sont normales.
+? Quelle règle guide la kinésithérapie dans l'algodystrophie ?
++ La règle de la non-douleur : douce et progressive
+- Mobilisation forcée pour gagner vite
+- Immobilisation complète du segment
+- Renforcement maximal dès le début
+= On ne l'entreprend qu'une fois la douleur suffisamment calmée.
+? Quelle est la durée moyenne de guérison d'une algodystrophie traitée ?
++ 3 à 6 mois en moyenne
+- 48 heures
+- 10 ans
+- Elle ne guérit jamais
+= Une ostéoporose radiologique peut persister longtemps.
+
+@ laf74b804dc Pathologie de la coiffe des rotateurs
+? Quels sont les 4 muscles de la coiffe des rotateurs ?
++ Sus-épineux, sous-épineux, sous-scapulaire, petit rond
+- Deltoïde, trapèze, grand dorsal, grand rond
+- Biceps, triceps, coraco-brachial, brachial
+- Grand pectoral, petit pectoral, dentelé, rhomboïde
+= On y rattache le tendon du long biceps.
+? Quelle est l'action principale du sous-scapulaire ?
++ Rotation interne
+- Rotation externe
+- Abduction pure
+- Élévation de la clavicule
+= Il s'étend de la fosse sous-scapulaire au trochin.
+? Quel nerf innerve le petit rond ?
++ Le nerf circonflexe (axillaire)
+- Le nerf sus-scapulaire
+- Le nerf radial
+- Le nerf thoracique long
+= Le sus-épineux est innervé par le nerf sus-scapulaire.
+? Qu'est-ce que le conflit sous-acromial (impingement) ?
++ Le frottement excessif de la coiffe contre la voûte acromio-coracoïdienne
+- Une luxation postérieure de l'épaule
+- Une fracture de la clavicule
+- Une arthrose acromio-claviculaire isolée
+= Il entraîne une tendinite d'aggravation progressive jusqu'à la rupture.
+? Quel type d'acromion selon Bigliani est le plus vulnérant ?
++ Le type III, en crochet
+- Le type I, plat
+- Le type II, courbé
+- Ils sont tous équivalents
+= Un ostéophyte sous-acromial favorise aussi le conflit.
+? La bourse séreuse sous-acromio-deltoïdienne communique-t-elle avec l'articulation gléno-humérale ?
++ Non, jamais normalement
+- Oui, toujours
+- Seulement chez l'enfant
+- Seulement en abduction
+= Une communication signe une rupture transfixiante de la coiffe.
+? Qu'est-ce que l'arc douloureux de la coiffe ?
++ Une douleur à l'élévation entre 60° et 120° qui se calme au-delà
+- Une douleur uniquement au repos
+- Une douleur en rotation interne coude au corps
+- Une douleur à la flexion du coude
+= La douleur est calmée par le repos coude au corps.
+? Quel est le stade 4 de l'évolution du conflit de coiffe ?
++ La rupture complète de la coiffe
+- L'inflammation aiguë
+- L'inflammation chronique
+- La rupture partielle
+= Stade 1 aigu, 2 chronique, 3 rupture partielle, 4 rupture complète.
+? Après quel âge la pathologie de la coiffe est-elle particulièrement fréquente ?
++ Au-delà de 40 ans
+- Avant 10 ans
+- Uniquement chez l'adolescent
+- Uniquement après 90 ans
+= Elle touche aussi l'adulte jeune sportif.
