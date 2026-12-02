@@ -107,7 +107,7 @@ const dlBtn=(ls,label)=>{const all=ls.flatMap(c=>c.p);if(!all.length||!HAS_CACHE
 const GROUPS={};const grp=(key,ls)=>{GROUPS[key]=ls;return key};
 
 /* ---------- search (offline): fiche sections + every lesson title ---------- */
-const STOP=new Set("le la les de du des et en un une au aux est que qui pour par sur dans avec ou ce ces se sa son ses il elle on ne pas plus واش شنو كيفاش هو هي في على من اللي تاع ما يا علاش وين بين".split(" "));
+const STOP=new Set("le la les de du des et en un une au aux est que qui pour par sur dans avec ou ce ces se sa son ses il elle on ne pas plus واش شنو كيفاش هو هي في على من اللي تاع ما يا علاش وين بين ماذا كيف هل لماذا أين متى هذا هذه ذلك التي الذي عن إلى أو ثم لي اشرح أعطني ما هو هي".split(" "));
 const norm=s=>String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const flat=s=>s.k==="p"?s.v:s.k==="ul"?s.v.join(" · "):s.v.c.join(" | ")+" · "+s.v.r.map(r=>r.join(" | ")).join(" · ");
 const IDX=[];

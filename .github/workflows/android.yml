@@ -64,4 +64,4 @@ jobs:
           files: kine-bechar.apk
           make_latest: true
           body: |
-            حمّل kine-bechar.apk وسطّبو. التحديثات من بعد يوصلو وحدهم للأبليكاسيون.
+            حمّل kine-bechar.apk وثبّته. تصل التحديثات بعد ذلك إلى التطبيق تلقائيًا.

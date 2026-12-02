@@ -10,12 +10,12 @@ const ORIGINS = [
 const DEFAULT_MODELS = "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite";
 const YEARS = { 1: "1re année", 2: "2e année", 3: "3e année" };
 const LANG = {
-  ar: "Réponds en darija algérienne écrite en lettres arabes ; garde les termes techniques en français (entre parenthèses si besoin).",
+  ar: "Réponds en arabe standard moderne (العربية الفصحى), simple et clair, jamais en darija ; garde les termes techniques en français (entre parenthèses si besoin).",
   fr: "Réponds en français simple.",
   en: "Answer in simple English and keep the French technical terms in brackets.",
 };
 const SRC = { ar: "المصدر: درس", fr: "Source : cours", en: "Source: lesson" };
-const WARN = { ar: "⚠️ تحقق مع الأستاذ", fr: "⚠️ À vérifier avec le prof", en: "⚠️ Check with your teacher" };
+const WARN = { ar: "⚠️ تحقّق مع الأستاذ", fr: "⚠️ À vérifier avec le prof", en: "⚠️ Check with your teacher" };
 
 const LIMIT = { perIp: 30, windowMs: 10 * 60 * 1000, msgs: 12, msgChars: 2000, ctx: 10, ctxChars: 1600 };
 const hits = new Map(); // best-effort per-isolate rate limit
