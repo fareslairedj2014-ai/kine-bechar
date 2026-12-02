@@ -1,0 +1,459 @@
+# 2e année · S4 · Kinésithérapie en traumatologie
+
+@ le9be06d5ff Rééducation des fractures du bassin
+? Quelles fractures du bassin sont instables ?
++ Celles qui interrompent la continuité de l'anneau pelvien
+- L'arrachement des épines iliaques
+- La fracture isolée de l'aile iliaque
+- La fracture du cadre obturateur seule
+= Doubles fractures de l'arc antérieur, fractures verticales d'un hémi-bassin, disjonction pubienne.
+? Pendant la période d'immobilisation totale d'une fracture du bassin, que peut-on faire ?
++ Exercices respiratoires, massage circulatoire, mobilisation des pieds et genoux sans résistance
+- Mobilisation active de la hanche contre résistance
+- Verticalisation immédiate
+- Marche avec appui total
+= On fait aussi des contractions isométriques sauf des muscles insérés sur la lésion.
+? Quelles sont les fractures du bassin les plus fréquentes ?
++ Les fractures du cotyle, surtout de la paroi postérieure
+- Les fractures du coccyx
+- Les fractures du pubis isolées
+- Les fractures de l'épine iliaque
+= Leur complication majeure est la coxarthrose secondaire précoce.
+? Quel nerf peut être lésé dans une fracture du cotyle ?
++ Le nerf sciatique (souvent le contingent fibulaire)
+- Le nerf radial
+- Le nerf médian
+- Le nerf facial
+= La luxation postérieure associée de la tête fémorale est possible.
+? Quand la verticalisation commence-t-elle habituellement après fracture du bassin ?
++ Après environ deux mois
+- Le premier jour
+- Après 1 an
+- Jamais
+= Puis rééducation très progressive de la marche.
+? Dans une fracture simple du cotyle sans déplacement, quelle position est interdite les premiers jours ?
++ La position assise
+- Le décubitus dorsal
+- La position déclive des pieds
+- La position couchée en légère abduction
+= Elle est autorisée après la première semaine.
+
+@ le4207bb79b Rééducation après luxation traumatique de la hanche
+? Quelle est la variété la plus fréquente de luxation de hanche selon Bigelow ?
++ La luxation postérieure iliaque (50 %)
+- La luxation obturatrice
+- La luxation pubienne
+- La luxation ischiatique
+= Ischiatique 25 %, obturatrice 15 %, pubienne 10 %.
+? Combien de temps dure la phase alitée sous traction après luxation de hanche ?
++ Environ 3 semaines
+- 3 jours
+- 3 mois
+- 1 an
+= Puis appui sous deux cannes jusqu'à 6 semaines.
+? Quelle limite de flexion de hanche respecter pendant la phase alitée ?
++ Inférieure à 60°
+- Supérieure à 120°
+- Aucune limite
+- Exactement 90°
+= Le patient ne doit ni fléchir la hanche ni se pencher en avant.
+? Que faut-il prévenir au niveau du pied pendant la phase alitée ?
++ L'équin du pied
+- Le pied creux
+- L'hallux valgus
+- Le pied plat
+= Contractions alternées des releveurs et extenseurs de cheville.
+? Quelle fréquence de stimulation électrique pour les fibres lentes ?
++ 10 à 30 Hz
+- 200 Hz
+- 1000 Hz
+- 1 Hz
+= Elle est associée au travail actif.
+? Pourquoi la réduction d'une luxation de hanche est-elle une extrême urgence ?
++ Pour réduire au minimum le risque d'ostéonécrose de la tête fémorale
+- Pour éviter une fracture du radius
+- Pour préserver l'épaule
+- Parce que la luxation se réduit seule
+= Les lésions nerveuses et vasculaires confortent aussi l'urgence.
+
+@ l4481e0fd33 Rééducation des fractures de l'extrémité supérieure du fémur
+? Quelle est la présentation classique d'une fracture de hanche ?
++ Rotation externe et raccourcissement du membre, douleur inguinale, appui impossible
+- Rotation interne et allongement
+- Membre normal sans douleur
+- Abduction irréductible
+= Les fractures engrenées peuvent n'avoir aucune déformation.
+? Quel est le risque de nécrose d'un Garden IV ?
++ Environ 70 %
+- 0 %
+- 5 %
+- 100 % certain
+= Garden III : environ 50 % ; Garden II : environ 20 %.
+? Pourquoi le Garden II a-t-il un risque de nécrose de 20 % malgré l'absence de déplacement ?
++ L'hématome intra-articulaire crée une tension
+- Parce que la capsule est rompue
+- Parce que l'artère est toujours coupée
+- Parce que le col est absent
+= Le risque de rupture de l'artère est faible.
+? Quelle attitude vicieuse surveiller chez le patient en traction préopératoire ?
++ La rotation externe
+- La rotation interne
+- L'hyperextension du genou
+- L'équin
+= On prévient aussi les escarres et les complications respiratoires.
+? Quel est l'objectif du traitement des fractures de hanche du sujet âgé ?
++ Retrouver la fonction et l'autonomie préfracturaires au plus vite
+- Immobiliser 6 mois
+- Éviter toute marche
+- Garder le patient alité
+= Le traitement doit permettre une mobilisation et un appui précoces.
+? Quelle intervention est proposée pour les fractures cervicales vraies avec gros délabrement ?
++ La prothèse céphalique (Moore)
+- L'enclouage de Ender
+- Le plâtre pelvi-pédieux
+- La traction définitive
+= L'enclouage de Ender concerne les fractures trochantériennes.
+
+@ l032c207f91 Rééducation des fractures de la diaphyse fémorale
+? Comment définit-on la diaphyse fémorale pour ces fractures ?
++ De 3 travers de doigt sous le petit trochanter à 6 travers de doigt au-dessus de l'interligne du genou
+- Du col fémoral au grand trochanter
+- Des condyles au plateau tibial
+- De la tête fémorale au petit trochanter
+= Soit environ 4 cm sous le petit trochanter et 8 cm au-dessus de l'interligne fémoro-tibiale.
+? Quel est le siège le plus fréquent du trait de fracture diaphysaire fémorale ?
++ Le tiers moyen (60 %)
+- Le tiers supérieur (90 %)
+- Le tiers inférieur (80 %)
+- Le col
+= Tiers supérieur et inférieur : 20 % chacun.
+? Quelles sont les complications générales redoutées d'une fracture de la diaphyse fémorale ?
++ L'état de choc et l'embolie graisseuse
+- L'hypertension artérielle
+- La paralysie faciale
+- La luxation de l'épaule
+= Le saignement peut être important chez le polyfracturé.
+? En combien de temps consolide une fracture fermée de la diaphyse fémorale bien traitée ?
++ 90 à 100 jours
+- 15 jours
+- 30 jours
+- 1 an
+= La reprise de la marche se fait vers le 4e mois (plus tôt avec l'enclouage).
+? Quelles attitudes vicieuses faut-il prévenir par l'installation au lit après chirurgie ?
++ Le flessum du genou et la rotation latérale du membre inférieur
+- L'hyperextension du coude
+- La rotation interne de l'épaule
+- Le genu recurvatum seul
+= On lutte aussi contre la sidération quadricipitale.
+? Quel principe respecter pour le travail musculaire avant consolidation ?
++ Pas de résistance distale ; préférer le travail en poutre composite (chaînes parallèles)
+- Résistance maximale au niveau du pied
+- Travail dynamique lourd contre résistance dès J1
+- Aucune contraction musculaire
+= Les prises mobilisatrices enveloppent la zone fracturaire.
+? Quel muscle est toujours long à récupérer après fracture du fémur ?
++ Le quadriceps
+- Le deltoïde
+- Le biceps brachial
+- Le diaphragme
+= On insiste sur le verrouillage actif du genou en décharge puis en charge.
+
+@ l94b47f2a20 Rééducation après fractures du genou
+? Quelles régions osseuses regroupent les fractures du genou ?
++ L'extrémité distale du fémur et l'extrémité proximale du tibia
+- Le col fémoral et le bassin
+- La malléole et le talus
+- La diaphyse tibiale seule
+= Elles sont souvent comminutives et ouvertes, par AVP.
+? Pourquoi une fracture articulaire de l'extrémité inférieure du fémur doit-elle être opérée ?
++ Sinon arthrose et raideur du genou
+- Parce qu'elle ne consolide jamais
+- Parce que le plâtre est interdit chez l'adulte
+- Pour éviter une luxation de hanche
+= Le but est de rétablir l'anatomie articulaire la plus parfaite.
+? Dans la fracture supra-condylienne, pourquoi le fragment distal bascule-t-il en arrière ?
++ Par la traction des muscles jumeaux (gastrocnémiens)
+- Par la traction du quadriceps
+- Par la pesanteur seule
+- Par la traction du deltoïde
+= C'est un trait horizontal situé au-dessus des condyles.
+? Quelles sont les trois complications « qui ne pardonnent pas » des fractures de l'EIF ?
++ Ischémie (artère poplitée), infection et raideur
+- Œdème, douleur et fièvre
+- Hématome, cicatrice et crampe
+- Anémie, toux et vertige
+= Asepsie rigoureuse et rééducation précoce sont essentielles.
+? Après ostéosynthèse stable du genou, quelle mobilisation est interdite au début ?
++ Toute mobilisation vers le valgus
+- La mobilisation des orteils
+- La ventilation abdomino-diaphragmatique
+- La contraction isométrique du quadriceps
+= Pas d'appui, pas de porte-à-faux, prises mobilisatrices courtes.
+? Pourquoi supprimer le coussin dans le creux poplité ?
++ Pour éviter le flessum du genou
+- Pour augmenter la douleur
+- Pour favoriser l'équin
+- Pour bloquer la rotule
+= On utilise aussi un arceau pour éviter l'équin du pied.
+? Quand se fait l'ablation du plâtre en cas de traitement orthopédique d'une fracture du genou ?
++ Après 6 à 8 semaines
+- Après 3 jours
+- Après 6 mois
+- Après 1 an
+= Puis massage circulatoire, cryothérapie et mobilisation active aidée du genou.
+
+@ ld249197274 Rééducation après fractures de la rotule
+? Quel est le mécanisme le plus fréquent des fractures de rotule ?
++ Un choc direct sur la face antérieure du genou fléchi
+- Une torsion du pied
+- Une chute sur la main
+- Une hyperextension du coude
+= Le mécanisme indirect (extension contrariée) est plus rare.
+? Selon Duparc, qu'est-ce qu'une fracture de type III ?
++ Une fracture « en étoile »
+- Un trait transversal simple
+- Une fracture verticale latérale
+- Un arrachement de la pointe
+= Type I : transversal simple ; type II : avec comminution du fragment inférieur.
+? Quelle fracture de rotule relève du traitement orthopédique ?
++ La fracture non déplacée qui n'interrompt pas le système extenseur
+- La fracture transversale déplacée
+- La fracture comminutive déplacée
+- La fracture ouverte avec délabrement
+= Attelle amovible ; appui autorisé avec l'attelle en extension.
+? Quelle est la technique chirurgicale de choix pour les fractures transversales de rotule ?
++ Le haubanage
+- La prothèse totale
+- La traction transtibiale
+- Le clou centromédullaire
+= Le fixateur externe est réservé aux fractures ouvertes à risque septique.
+? Quels sont les principes de la rééducation après fracture de rotule ?
++ Précoce, progressive, prudente, indolore et prolongée
+- Brutale et douloureuse
+- Retardée après 6 mois
+- Limitée à la marche
+= Elle doit être adaptée à chaque cas.
+? Vers quel jour postopératoire commence la balnéothérapie après fracture de rotule ?
++ Vers le 10e jour, quand la cicatrice le permet
+- Le jour de l'opération
+- Après 1 an
+- Jamais
+= L'immersion sternale met l'articulation en apesanteur.
+? Comment termine-t-on chaque séance pendant la période de rééducation active ?
++ Par une cryothérapie, pour éviter la réaction inflammatoire
+- Par une course
+- Par un étirement brutal
+- Par une immobilisation plâtrée
+= Musculation du quadriceps isométrique puis isotonique.
+
+@ l99df929e3c Rééducation après fracture des deux os de la jambe
+? Quelle est la fracture la plus fréquente du membre inférieur ?
++ La fracture de jambe (tibia-péroné)
+- La fracture du col fémoral
+- La fracture de rotule
+- La fracture du calcanéus
+= Elle représente environ un quart des fractures de l'appareil locomoteur.
+? Pourquoi environ la moitié des fractures de jambe sont-elles ouvertes ?
++ Le tibia est situé juste sous la peau (crête et face antéro-médiale)
+- Le tibia est entouré de muscles épais
+- Le péroné protège le tibia
+- La peau de la jambe est très épaisse
+= Le risque d'infection est alors très important.
+? Quel nerf peut être lésé dans une fracture de jambe ?
++ Le nerf fibulaire commun
+- Le nerf médian
+- Le nerf ulnaire
+- Le nerf phrénique
+= Ces lésions nerveuses restent rares.
+? Quelle complication survient par compression dans les loges musculaires inextensibles ?
++ Le syndrome des loges
+- L'algodystrophie immédiate
+- La pseudarthrose
+- L'arthrose
+= Il survient plutôt après l'opération.
+? Quel est le traitement orthopédique d'une fracture de jambe non déplacée et stable ?
++ Plâtre cruro-pédieux 45 jours puis botte de marche 45 jours
+- Traction pendant 1 an
+- Simple bandage 3 jours
+- Corset plâtré
+= Il s'accompagne d'un traitement anticoagulant.
+? Quelle est la technique chirurgicale la plus utilisée pour les fractures de jambe ?
++ L'enclouage centromédullaire à foyer fermé
+- La prothèse totale du genou
+- L'arthrodèse de cheville
+- Le haubanage
+= Aucun plâtre n'est recommandé après, à cause du risque de syndrome des loges.
+? Quel est l'inconvénient de l'ostéosynthèse par plaque à foyer ouvert ?
++ Le dépériostage, exposant à la pseudarthrose et au retard de consolidation
+- Une réduction jamais anatomique
+- L'impossibilité de rééduquer
+- L'absence de risque septique
+= Elle impose aussi une seconde intervention pour retirer le matériel.
+? Combien de temps dure la rééducation après fracture de jambe ?
++ 3 à 6 mois
+- 1 semaine
+- 2 ans
+- 10 jours
+= Selon la survenue de complications.
+
+@ l1f457f715e Rééducation des entorses de cheville
+? Quel ligament est le plus souvent atteint dans l'entorse de cheville ?
++ Le ligament collatéral fibulaire (latéral externe)
+- Le ligament croisé antérieur
+- Le ligament deltoïdien seul
+- Le ligament rond
+= Le mécanisme est presque toujours un varus ou varus-équin.
+? Quel est le risque d'une entorse grave mal traitée ?
++ Une cheville douloureuse et/ou instable chronique
+- Une fracture du fémur
+- Une luxation de hanche
+- Une scoliose
+= D'où l'importance d'un diagnostic lésionnel exact.
+? Dans l'entorse bénigne, comment appliquer la cryothérapie ?
++ 3 à 4 fois par jour avec un linge humide entre le froid et la peau
+- En continu 24 h sur la peau nue
+- Une fois par mois
+- Uniquement à la chaleur
+= Avec bandage compressif 48 heures et position déclive.
+? À partir de quand peut-on faire un massage transversal profond dans l'entorse bénigne ?
++ À partir de J2 ou J3
+- Dès la première heure
+- Après 6 mois
+- Jamais
+= Dans l'entorse moyenne, on l'applique après J30 sur les points douloureux.
+? Combien de temps l'orthèse semi-rigide est-elle gardée dans l'entorse de gravité moyenne ?
++ 30 jours, jour et nuit
+- 3 jours
+- 1 an
+- Seulement la nuit pendant 1 semaine
+= Décharge partielle avec deux cannes tant que le patient a mal.
+? Quels muscles faut-il solliciter après entorse latérale de cheville ?
++ Les éverseurs (fibulaires)
+- Les inverseurs exclusivement
+- Les fléchisseurs des doigts de la main
+- Le deltoïde
+= En analytique puis en excentrique, avec rééducation neuromusculaire.
+? Quelle position faut-il éviter avant la cicatrisation (J45) dans l'entorse moyenne ?
++ Tout placement articulaire en varus
+- La position déclive
+- L'éversion
+- La contraction isométrique de la cuisse
+= Le varus remet en tension le ligament lésé.
+? Comment progresse la rééducation neuromusculaire de la cheville ?
++ Bipodal puis unipodal, sol ferme puis souple, puis yeux fermés
+- Unipodal yeux fermés dès le premier jour
+- Seulement en décharge complète
+- Course sur sol instable en premier
+= Puis course, sauts et changements de direction.
+
+@ l781ce50b76 Rééducation des traumatismes de la colonne vertébrale
+? Quelle loi décrit les fractures dorsales ?
++ La loi « du tout ou rien »
+- La loi de Wolff
+- La loi de Starling
+- La loi de Laplace
+= Soit tassement du corps sans atteinte médullaire, soit atteinte de l'arc postérieur (chirurgie).
+? Quelle est la méthode de choix pour les fractures vertébrales bénignes ?
++ La méthode de Magnus (lever précoce)
+- La méthode de Böhler
+- La méthode de Nicoll
+- La laminectomie
+= Courte période de décubitus puis rééducation.
+? Quand utilise-t-on une méthode avec réduction pour une fracture du rachis ?
++ Quand le tassement dépasse le tiers de la hauteur du corps vertébral
+- Quand le tassement est minime
+- Jamais
+- Uniquement chez l'enfant
+= Exemple : méthode de Böhler.
+? En quoi consiste la méthode de Böhler ?
++ Corset plâtré en hyperlordose gardé trois mois
+- Lever immédiat sans corset
+- Traction cervicale
+- Repos 1 an au lit
+= Elle s'utilise surtout pour les fractures lombaires.
+? Combien dure en moyenne le décubitus dans la méthode de Magnus ?
++ Environ 8 jours
+- 8 heures
+- 8 mois
+- 3 ans
+= Sur plan dur avec coussin maintenant l'hyperlordose.
+? Dès quand commence le travail isométrique des abdominaux, fessiers et spinaux (Magnus) ?
++ Dès le 4e jour, en extension dorso-lombaire
+- Après 1 an
+- Le jour même en flexion
+- Jamais
+= La verticalisation est progressive et monolithique.
+? Quel mouvement du rachis est abordé en dernier lors de la reprise de la mobilité ?
++ La flexion antérieure
+- La rotation
+- L'inclinaison
+- L'autograndissement
+= Après consolidation : rotations, inclinaisons puis flexion en fin de période.
+? Quel est l'intérêt de la méthode de Klapp ?
++ La quadrupédie libère la colonne des forces de tassement et renforce le tronc
+- Elle immobilise le rachis
+- Elle étire le nerf sciatique
+- Elle remplace le corset
+= L'exercice de base est la « promenade » à quatre pattes.
+
+@ l4bf4d8b06a La rééducation des lésions traumatiques du membre inférieur
+? Quelles sont les quatre phases chronologiques de la rééducation des fractures du membre inférieur ?
++ Phase alitée (nursing), marche sans appui, marche avec appui, réadaptation
+- Marche, course, saut, repos
+- Plâtre, chirurgie, repos, sport
+- Bilan, massage, électrothérapie, sortie
+= La réadaptation est la phase de réentraînement à l'effort.
+? À qui est réservée la phase de marche sans appui ?
++ Aux sujets valides porteurs d'une fracture unilatérale
+- À tous les polyfracturés bilatéraux
+- Aux patients en coma
+- Aux enfants de moins de 2 ans
+= Les autres passent par la phase du fauteuil roulant.
+? Pourquoi le premier lever doit-il être progressif ?
++ Pour éviter l'hypotension orthostatique
+- Pour augmenter la douleur
+- Pour provoquer un œdème
+- Pour fatiguer le patient
+= On place aussi une bande élastique des orteils à la racine de la cuisse.
+? Pourquoi poser le pied au sol sans appui pendant la marche unipodale ?
++ Pour entretenir la proprioception et prévenir le flessum
+- Pour charger le foyer de fracture
+- Pour travailler la course
+- Pour étirer le nerf sciatique
+= La marche se fait entre barres parallèles ou avec cannes.
+? Quelle règle s'applique à la rééducation de la hanche et du bassin ?
++ Interdire toute mobilisation passive forcée et privilégier l'actif
+- Mobiliser en force dès J1
+- Faire mal pour progresser
+- Rééducation brève de quelques jours
+= Elle doit être précoce, indolore et prolongée.
+? Comment prévenir la rotation externe du membre inférieur chez l'alité ?
++ Une serviette roulée à la face externe du membre ou une attelle
+- Un coussin sous le genou
+- Laisser le pied tomber en dehors
+- Une traction en rotation externe
+= On corrige toutes les positions vicieuses.
+? Quels muscles préparer pour la marche avec béquilles pendant la phase alitée ?
++ Triceps brachial, pectoraux, grand dorsal et stabilisateurs du poignet
+- Masséters et temporaux
+- Muscles oculomoteurs
+- Muscles du périnée
+= Ce sont les muscles du béquillage.
+? Qu'est-ce que la « marche pendulaire unilatérale passive » ?
++ Le corps se balance autour de l'axe des épaules avec appui sur le membre sain seulement
+- Une marche avec appui total sur le membre fracturé
+- Une course sur tapis
+- Une marche à quatre pattes
+= Le membre traumatisé reste passif.
+? Qui autorise la remise en charge et quand en général ?
++ Le médecin (avis + radio), en général après environ 3 mois
+- Le patient lui-même, dès J2
+- Le kinésithérapeute seul, le premier jour
+- Personne, elle est spontanée
+= Elle débute sur plan incliné, en bipodal puis en unipodal ; la douleur est un signal d'alarme.
+? Quelles sont les principales localisations des escarres chez l'alité ?
++ Talon, ischions, sacrum, occiput
+- Paume de la main et front
+- Plante du pied uniquement
+- Lobe de l'oreille
+= Prévention : changements de position, talon dans le vide, soulagement des appuis.
