@@ -269,3 +269,211 @@
 - Un faible bras de levier
 - Une mauvaise protection
 = L'avantage : bonne protection et grand bras de levier d'abduction.
+
+@ l0b814c1b4e Biomécanique du genou
+? Quelle est la valeur du valgus physiologique du genou ?
++ Un angle de 170 à 175° ouvert en dehors
+- 90°
+- 180° exactement
+- 150° ouvert en dedans
+= Il est plus marqué chez la femme au bassin plus large.
+? Quels centres articulaires sont alignés sur l'axe mécanique du membre inférieur ?
++ Hanche, genou et cheville
+- Hanche, grand trochanter et malléole
+- Épine iliaque, patella et talon
+- Sacrum, genou et hallux
+= À la cuisse, l'axe mécanique forme environ 6° avec l'axe du fémur.
+? Quand la rotation axiale du genou est-elle possible ?
++ Genou fléchi
+- Genou en extension complète
+- Jamais
+- Uniquement en hyperextension
+= En extension complète, les ligaments latéraux tendus bloquent la latéralité.
+? Quelle est l'amplitude de flexion active du genou hanche fléchie ?
++ Environ 140°
+- 90°
+- 60°
+- 180°
+= Hanche en extension, elle n'est que de 120° (ischio-jambiers moins efficaces).
+? Qu'est-ce que l'hyperextension du genou de 5 à 10° ?
++ Une extension passive possible au-delà de la position de référence
+- Un genu récurvatum pathologique toujours
+- Une flexion
+- Une rotation
+= Exagérée, elle réalise un genu récurvatum.
+? Comment sont les surfaces articulaires du genou ?
++ Non congruentes et non concordantes
+- Parfaitement congruentes
+- Sphériques
+- Planes
+= C'est paradoxal pour une articulation aussi sollicitée en charge.
+? Quel est le rôle du genou dans le plan sagittal ?
++ Rapprocher le centre de gravité du sol par la flexion (s'asseoir, s'accroupir)
+- Assurer la pronation du pied
+- Assurer l'abduction de la hanche
+- Supporter la tête
+= Dans le plan transversal, il oriente le tronc par rotation.
+
+@ l511a122b16 Biomécanique du pied
+? Combien de phalanges compte le pied ?
++ 14
+- 10
+- 5
+- 19
+= Elles ressemblent à celles des doigts, mais plus courtes.
+? Quelle articulation est appelée articulation de Lisfranc ?
++ L'articulation tarso-métatarsienne
+- L'articulation médio-tarsienne
+- L'articulation sous-astragalienne
+- L'articulation talo-crurale
+= La médio-tarsienne est l'articulation de Chopart.
+? Quels sont les deux rôles statiques du pied ?
++ La plasticité (adaptation au sol) et la fixité (stabilisation)
+- La flexion et l'extension
+- La propulsion et l'arrêt
+- La rotation et la translation
+= Ces deux mécanismes sont indissociables.
+? Quelle est l'amplitude totale d'abduction-adduction propre au pied ?
++ 35 à 45°
+- 5°
+- 90°
+- 180°
+= Elle est plus ample si la rotation de la jambe ou de la hanche s'y ajoute.
+? Qu'est-ce que l'inversion du pied ?
++ Adduction + supination + légère extension
+- Abduction + pronation + flexion
+- Flexion dorsale pure
+- Rotation externe de la jambe
+= L'éversion associe abduction, pronation et flexion.
+? Les mouvements du pied peuvent-ils se faire isolément dans un seul plan ?
++ Non, un mouvement dans un plan entraîne obligatoirement les deux autres
+- Oui, toujours
+- Oui, en charge uniquement
+- Oui, seulement chez l'enfant
+= D'où les mouvements combinés d'inversion et d'éversion.
+? Quel est le principal ligament de la sous-astragalienne ?
++ Le ligament astragalo-calcanéen interosseux
+- Le ligament deltoïde
+- Le ligament en Y de Chopart
+- Le ligament calcanéo-cuboïdien plantaire
+= Il est composé de deux faisceaux.
+
+@ l1eecb97293 Biomécanique de la tibio-tarsienne
+? Quelle est l'amplitude de la flexion dorsale de cheville ?
++ 20 à 30°
+- 45 à 60°
+- 5°
+- 90°
+= L'extension (flexion plantaire) est plus ample : 30 à 50°.
+? Qu'est-ce qui limite la flexion dorsale de cheville en premier ?
++ La résistance tonique du triceps sural
+- Le tibial antérieur
+- Le ligament deltoïde antérieur
+- La malléole latérale
+= Une rétraction du triceps limite précocement la flexion (pied équin).
+? Quel facteur osseux limite la flexion dorsale ?
++ La butée du col du talus contre la marge antérieure du tibia
+- La butée des tubercules postérieurs du talus
+- Le calcanéus contre la fibula
+- Le naviculaire contre le talus
+= La butée des tubercules postérieurs limite l'extension.
+? Combien de degrés de liberté a la talo-crurale ?
++ Un seul, la flexion-extension
+- Deux
+- Trois
+- Aucun
+= Elle s'intègre au « cardan » de l'arrière-pied qui totalise 3 degrés.
+? D'où proviennent les degrés supplémentaires en flexion extrême de cheville ?
++ Des articulations du tarse, avec aplatissement de la voûte
+- De la hanche
+- Du genou
+- Des orteils seulement
+= En extension extrême, la voûte se creuse.
+
+@ l059589a223 Biomécanique de la marche
+? Quelle part du cycle de marche représente la phase d'appui ?
++ 60 %
+- 40 %
+- 10 %
+- 90 %
+= La phase oscillante représente 40 %.
+? Comment définit-on le pas (stride) ?
++ La distance entre deux contacts successifs du même pied
+- La distance entre les deux pieds
+- La durée du double appui
+- La distance parcourue en 1 seconde
+= Le demi-pas (step) va d'un pied au pied controlatéral.
+? Quelles sont les trois sous-phases de l'appui ?
++ Double appui de réception, appui unipodal, double appui de propulsion
+- Oscillation initiale, moyenne et terminale
+- Flexion, extension, rotation
+- Attaque, propulsion, oscillation
+= L'appui unipodal va de 10 à 50 % du cycle.
+? Au contact initial, comment attaque le pied ?
++ Par le talon, pied en flexion dorsale
+- Par la pointe, pied en flexion plantaire
+- Par le bord externe en éversion
+- À plat
+= Le choc est amorti par la flexion de hanche et de genou.
+? Dans le plan horizontal, comment bougent les ceintures pendant la marche ?
++ La ceinture scapulaire tourne en sens inverse du bassin
+- Elles tournent dans le même sens
+- Elles restent fixes
+- Seul le bassin bouge
+= C'est le balancement contrarié des ceintures.
+? Pendant l'appui unipodal, de quel côté s'incline le bassin ?
++ Du côté oscillant
+- Du côté portant
+- Il ne s'incline pas
+- En avant uniquement
+= L'épaule s'incline du côté portant.
+? Comment décrit-on la marche ?
++ Une succession contrôlée de chutes
+- Un mouvement purement réflexe inné
+- Une activité non cyclique
+- Une translation sans rotation segmentaire
+= C'est une activité apprise, devenue automatique.
+
+@ lada5b502a9 Biomécanique du rachis
+? Combien de vertèbres libres comporte la colonne mobile ?
++ 24
+- 33
+- 17
+- 12
+= 7 cervicales, 12 thoraciques, 5 lombaires.
+? À quel âge la lordose lombaire se dessine-t-elle correctement ?
++ Vers 3 ans
+- À la naissance
+- Vers 13 mois
+- Vers 20 ans
+= Vers 13 mois, le rachis est pratiquement rectiligne.
+? Quel est le rôle du pilier antérieur du rachis ?
++ Un rôle de support statique
+- Un rôle dynamique
+- Un rôle de protection de la moelle
+- Aucun rôle
+= Le pilier postérieur a un rôle dynamique.
+? À quel type de levier est assimilée chaque vertèbre ?
++ Un levier du 1er genre (inter-appui), l'articulation inter-apophysaire étant le point d'appui
+- Un levier du 2e genre
+- Un levier du 3e genre
+- Ce n'est pas un levier
+= Cela permet l'amortissement passif (disque) et actif (muscles).
+? Quels sont les deux composants du disque intervertébral ?
++ L'anneau fibreux et le nucleus pulposus
+- Le ligament jaune et le ligament interépineux
+- Le corps vertébral et la lame
+- Le pédicule et l'apophyse
+= Le nucleus se comporte comme une bille entre deux plans.
+? Quel ligament limite la flexion et se fixe sur le bord des lames ?
++ Le ligament jaune
+- Le ligament longitudinal antérieur
+- Le ligament longitudinal postérieur
+- Le ligament transverse
+= Les ligaments interépineux limitent aussi la flexion.
+? Jusqu'où s'étend le ligament longitudinal antérieur ?
++ De la base de l'occiput à la face antérieure de S2
+- De l'axis au coccyx
+- De C7 à la crête sacrée
+- De T1 à L5
+= Le longitudinal postérieur est dans le canal vertébral.
