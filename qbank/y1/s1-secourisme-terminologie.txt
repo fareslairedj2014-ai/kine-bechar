@@ -1,0 +1,137 @@
+# 1re année · Secourisme et terminologie médicale
+
+@ l6c960e3eab Secourisme
+? Quelles sont les trois règles du secouriste (P.A.S) ?
++ Protéger, Alerter, Secourir
+- Panser, Attendre, Soigner
+- Parler, Appeler, Sortir
+- Prévenir, Analyser, Sauver
+= Protéger est toujours le premier geste.
+? Quel est le premier geste du secouriste à l'arrivée sur un accident ?
++ Protéger pour éviter un suraccident, sans se précipiter sur la victime
+- Déplacer immédiatement la victime
+- Faire un massage cardiaque
+- Donner à boire à la victime
+= On évalue d'abord s'il y a un danger.
+? Quel est le numéro de la protection civile en Algérie ?
++ Le 14
+- Le 17
+- Le 3016
+- Le 112
+= SAMU : 3016 ; police secours : 17.
+? Que ne faut-il jamais faire lors de l'alerte téléphonique ?
++ Raccrocher le premier
+- Donner le lieu exact
+- Préciser le nombre de victimes
+- Décrire les circonstances
+= On envoie aussi quelqu'un au-devant des secours.
+? À quelle distance baliser un accident de la route ?
++ 150 à 200 m de part et d'autre
+- 5 m
+- 1 km
+- Ce n'est pas nécessaire
+= Pour éviter tout suraccident.
+? Que faire en premier chez un adulte conscient qui s'étouffe avec un corps étranger ?
++ 5 claques vigoureuses dans le dos entre les omoplates
+- 30 compressions thoraciques immédiates
+- Lui donner à boire
+- Le coucher sur le dos
+= Si inefficace : 5 compressions abdominales (Heimlich), en alternance.
+? Où placer le poing lors de la manœuvre de Heimlich ?
++ Au creux de l'estomac, au-dessus de l'ombilic et sous l'appendice xiphoïde
+- Sur le sternum
+- Sur le bas-ventre
+- Dans le dos
+= La poussée se fait vers le haut et l'arrière.
+? Quelle position pour une victime inconsciente qui respire ?
++ La position latérale de sécurité (PLS)
+- Assise
+- À plat ventre
+- Debout
+= Elle maintient les voies aériennes libres et évite les fausses routes.
+? Quel est le rapport compressions/insufflations en RCP adulte ?
++ 30/2
+- 15/1
+- 5/1
+- 2/30
+= Commencer directement par les compressions.
+? Où prendre le pouls chez une victime en urgence ?
++ Au pouls carotidien
+- Au pouls radial
+- Au pouls pédieux
+- Au pouls temporal
+= C'est le dernier à disparaître.
+? Que faut-il noter après la pose d'un garrot ?
++ L'heure exacte de la pose
+- La couleur du lien
+- Le nom du témoin
+- Rien
+= Le garrot ne doit jamais être desserré et doit rester visible.
+? Comment masser efficacement lors de la RCP ?
++ Bras tendus, en utilisant son propre poids
+- Avec la force des bras uniquement, coudes pliés
+- Avec un seul doigt
+- Sur un lit mou
+= Le patient est sur un plan dur.
+
+@ l8b9d9f0962 Terminologie médicale
+? De quoi est formée la majorité des termes médicaux ?
++ D'un radical et d'un préfixe ou d'un suffixe
+- Uniquement de chiffres
+- De mots anglais
+- D'un seul suffixe sans radical
+= Le radical désigne souvent un organe.
+? Que signifie le suffixe « -ectomie » ?
++ Ablation chirurgicale
+- Inflammation
+- Douleur
+- Examen visuel
+= Exemple : gastrectomie = ablation de l'estomac.
+? Que signifie le suffixe « -algie » ?
++ Douleur
+- Ablation
+- Inflammation
+- Examen
+= Exemple : gastralgie, cervicalgie.
+? Que signifie « hémicolectomie » ?
++ Ablation chirurgicale de la moitié du côlon
+- Inflammation du côlon
+- Examen du côlon
+- Saignement du côlon
+= Hémi = moitié ; col = côlon ; ectomie = ablation.
+? Quelle racine signifie « genou » ?
++ Gon-
+- Cox-
+- Cardi-
+- Cervic-
+= Exemple : gonalgie, gonarthrose.
+? Quelle racine signifie « hanche » ?
++ Cox-
+- Gon-
+- Péd-
+- Tars-
+= Exemple : coxite, coxarthrose.
+? Quelle est la différence entre « hémo- » et « hémi- » ?
++ Hémo = sang ; hémi = moitié
+- Hémo = moitié ; hémi = sang
+- Les deux signifient sang
+- Les deux signifient eau
+= Exemples : hémothérapie, hémiplégie.
+? Que signifie « hydr(o)- » ?
++ Eau
+- Sueur
+- Sang
+- Graisse
+= « Hidr(o)- » signifie sueur.
+? Qu'est-ce que l'« unité opérante » d'un terme médical ?
++ La dernière unité de sens, qui classe le mot (maladie, traitement, examen)
+- Le premier préfixe
+- La racine grecque uniquement
+- Le nombre de syllabes
+= Gastr/algie (maladie), gastr/ectomie (traitement), gastro/scopie (examen).
+? Que désigne le pyrosis ?
++ Une sensation de brûlure rétrosternale par reflux gastrique
+- Une fièvre élevée
+- Une infection de la peau
+- Un saignement du nez
+= Du grec « pûrosis » : brûlure.
