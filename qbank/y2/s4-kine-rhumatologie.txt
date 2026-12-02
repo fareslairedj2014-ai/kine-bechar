@@ -1,0 +1,325 @@
+# 2e année · S4 · Kinésithérapie en rhumatologie
+
+@ l057e3703aa Kinésithérapie des rhumatismes articulaires inflammatoires
+? Quel autre nom porte la pseudo-polyarthrite rhizomélique ?
++ Le syndrome de Forestier
+- La maladie de Still
+- La maladie de Bechterew
+- Le syndrome de Gougerot
+= C'est un rhumatisme inflammatoire des ceintures du sujet âgé.
+? Où siègent la douleur et la raideur de la pseudo-polyarthrite rhizomélique ?
++ Nuque, rachis cervical, ceintures scapulaire et pelvienne, de façon symétrique
+- Uniquement les doigts
+- Les chevilles seulement
+- La mâchoire
+= Avec impotence fonctionnelle matinale.
+? Quelle est l'évolution habituelle de la pseudo-polyarthrite rhizomélique ?
++ Guérison spontanée en 1 à 5 ans sans séquelles
+- Ankylose totale inévitable
+- Décès rapide
+- Amputation
+= La kiné vise surtout les épaules et éventuellement les hanches.
+? À quel âge survient l'arthrite chronique juvénile ?
++ Entre 3 et 14 ans
+- Après 60 ans
+- Entre 20 et 30 ans
+- Seulement à la naissance
+= Elle ressemble à la polyarthrite rhumatoïde de l'adulte.
+? Quelle forme d'arthrite juvénile correspond à la maladie de Still ?
++ La forme systémique, aiguë et fébrile
+- La forme oligo-articulaire
+- La forme progressive ankylosante
+- Le rhumatisme psoriasique
+= Elle touche surtout les enfants de moins de 6 ans.
+? Quelle complication est fréquente dans la forme oligo-articulaire de l'enfant ?
++ Les complications oculaires
+- Les fractures du crâne
+- L'insuffisance rénale aiguë
+- La surdité
+= Elle atteint moins de 4 articulations, surtout chez la petite fille.
+? En phase aiguë d'arthrite juvénile, quelle mobilisation est autorisée ?
++ Une mobilisation spontanée ou aidée dans les limites de l'indolence
+- Une mobilisation passive forcée
+- Un renforcement maximal contre résistance
+- Aucune installation de repos
+= Les orthèses de repos sont portées en permanence sauf pendant l'entretien articulaire.
+? Quelle température de piscine est conseillée pour l'enfant atteint d'arthrite juvénile ?
++ Piscine chaude (environ 38 °C), en dehors des poussées
+- Eau glacée
+- Sauna à 90 °C
+- La piscine est interdite
+= L'ergothérapie est également très utile.
+? Dans le rhumatisme psoriasique, quelles articulations des doigts sont typiquement atteintes ?
++ Les interphalangiennes distales
+- Uniquement les métacarpo-phalangiennes
+- Le coude seulement
+- L'épaule
+= L'atteinte sacro-iliaque est aussi fréquente.
+? Quel est le profil typique du lupus érythémateux disséminé ?
++ Femme jeune (9 femmes/1 homme), début entre 20 et 30 ans
+- Homme âgé de 80 ans
+- Nourrisson
+- Sportif de haut niveau uniquement
+= C'est une maladie auto-immune systémique évoluant par poussées.
+
+@ l7f939a8a21 Rééducation de la coxarthrose opérée et non opérée
+? Quelles attitudes vicieuses observe-t-on dans la coxarthrose ?
++ Flessum, adductum et rotation latérale de hanche
+- Recurvatum, abduction et rotation interne
+- Hyperextension isolée
+- Aucune attitude vicieuse
+= Souvent associées à une hyperlordose lombaire.
+? Où siège classiquement la douleur de la coxarthrose ?
++ Au pli inguinal, avec irradiation à la cuisse ou au genou
+- Au talon
+- À l'épaule
+- Au poignet
+= Une gonalgie peut révéler une coxarthrose.
+? Quelle boiterie est due au déficit des abducteurs de hanche ?
++ La boiterie de Trendelenburg
+- La boiterie en steppage
+- La marche ébrieuse
+- La marche en fauchant
+= Le bassin chute du côté du pas oscillant.
+? Que désigne la « salutation » dans la marche du coxarthrosique ?
++ Le buste se penche en avant lors du pas antérieur, par perte d'extension
+- Un salut de la main
+- Une flexion du genou
+- Une rotation de la tête
+= On observe aussi une perte du demi-pas postérieur.
+? Quelle classification évalue douleur, mobilité et marche dans la coxarthrose ?
++ La classification de Merle d'Aubigné
+- La classification de Garden
+- La classification de Duparc
+- La classification de Bigelow
+= Chaque item est coté de 0 à 6.
+? Quel type de travail musculaire privilégier dans la coxarthrose non opérée ?
++ Travail statique et dynamique non résisté, sans charge
+- Travail en charge lourde debout
+- Sauts répétés
+- Course sur terrain dur
+= On recherche un équilibre musculaire, pas un renforcement excessif.
+? Dans quel sens faire la décompression d'un pincement supéro-externe de hanche ?
++ Traction dans l'axe du membre inférieur
+- Traction dans l'axe du col fémoral
+- Compression axiale
+- Aucune traction
+= Pincement postéro-interne : traction dans l'axe du col.
+? Quelle est la condition indispensable pour une décompression de hanche par le membre inférieur ?
++ Un genou sain et un bassin bien fixé
+- Un genou arthrosique
+- Un patient debout
+- Un bassin libre
+= La fixation évite les compensations.
+? Quel type de pincement de hanche est le mieux toléré ?
++ Le pincement médial (postéro-interne)
+- Le pincement supéro-latéral
+- Le pincement global avec subluxation
+- Aucun
+= Il se développe sur une hanche profonde.
+
+@ lc034c3218f Rééducation de la dorsalgie-lombalgie
+? Quelles sont les plus fréquentes des affections rhumatologiques ?
++ Les lombalgies
+- Les cervicalgies
+- Les dorsalgies
+- Les coxarthroses
+= Elles peuvent s'accompagner de sciatalgie ou cruralgie.
+? Comment se caractérise une douleur rachidienne aiguë ?
++ Installation brusque, très intense, durée brève
+- Début progressif et modéré
+- Durée de plusieurs années
+- Absente au repos et à l'effort
+= La douleur chronique est progressive, modérée et prolongée.
+? D'où vient souvent la douleur inter-scapulaire ?
++ De la région cervicale
+- Du genou
+- Du pied
+- Du coude
+= L'infiltrat interscapulaire témoigne d'une pathologie de C6 à T2.
+? Quel test mesure la flexion du rachis dorsal entre T1 et T12 ?
++ Le test de Troisier
+- Le test de Lasègue
+- Le test de Thomas
+- Le test de Trendelenburg
+= La distance augmente d'environ 3 cm en flexion maximale.
+? Que signale un infiltrat sur le pli inguinal et la crête iliaque postérieure ?
++ Une souffrance de la charnière dorso-lombaire
+- Une pathologie cervicale haute
+- Une entorse de cheville
+- Une épicondylite
+= Recherche par pli de peau et palper-rouler.
+? Comment mesurer l'inclinaison latérale du tronc ?
++ Distance doigts-sol, dos au mur, pendant l'expiration
+- Distance menton-sternum
+- Angle du genou
+- Mesure au goniomètre du coude
+= Le dos au mur évite les compensations en rotation.
+? Pourquoi mesurer les rotations du tronc en position assise ?
++ Pour fixer le bassin
+- Pour fatiguer le patient
+- Pour mesurer la taille
+- Pour tester l'équilibre
+= On mesure la distance EIPS – acromion controlatéral.
+? Quels repères mesure-t-on pour les flèches sagittales du rachis ?
++ C7, T6, L3 et S2
+- C1, T1, L1 et S1
+- Uniquement le sacrum
+- Le genou et la cheville
+= On examine le rachis avant et après équilibration du bassin.
+
+@ l630dbd2e4e Rééducation de la gonarthrose non opérée et opérée
+? Quelles sont les deux articulations du genou concernées par la gonarthrose ?
++ Fémoro-tibiale et fémoro-patellaire
+- Tibio-tarsienne et sous-talienne
+- Coxo-fémorale et sacro-iliaque
+- Radio-ulnaire et huméro-ulnaire
+= L'atteinte peut être élective ou globale.
+? Quel facteur favorise mécaniquement la gonarthrose ?
++ Une méniscectomie ou une rupture du LCA
+- Une entorse du poignet
+- Une cervicalgie
+- Un exercice respiratoire
+= Ainsi que les déformations fémoro-tibiales et séquelles de fractures.
+? Que met en évidence le signe du rabot ?
++ Des rugosités articulaires fémoro-patellaires
+- Une rupture du LCA
+- Une lésion méniscale externe
+- Une hernie discale
+= Pression verticale sur la rotule puis glissement haut-bas : douleur et crépitations.
+? Que recherche le signe de Smillie ?
++ Une appréhension lors de la subluxation externe de la rotule
+- Un épanchement articulaire
+- Une raideur de hanche
+- Une sciatique
+= Le geste déclenche douleur et/ou appréhension.
+? Que traduit un choc rotulien positif ?
++ Un épanchement intra-articulaire du genou
+- Une fracture du tibia
+- Une rupture du tendon d'Achille
+- Une amyotrophie du mollet
+= La rotule s'enfonce puis bute contre la trochlée, comme un glaçon dans un soda.
+? À quelle hauteur mesure-t-on le périmètre de cuisse pour l'amyotrophie ?
++ À 5 et 15 cm de la base de la patella
+- Au niveau de la cheville
+- À la hanche seulement
+- Au genou fléchi à 90°
+= On quantifie ainsi l'amyotrophie quadricipitale.
+? Qu'est-ce que le « syndrome du cinéma » ?
++ Une douleur du genou en position assise prolongée
+- Une douleur au soleil
+- Une perte de vision
+- Un vertige en sortant d'une salle
+= Il oriente vers une atteinte fémoro-patellaire.
+? Quelle est la caractéristique de l'œdème de stase veineuse de la jambe ?
++ Il est vespéral (fin de journée) et rétromalléolaire
+- Il apparaît le matin au réveil
+- Il est toujours au genou
+- Il ne change jamais
+= La stase veineuse participe à la douleur.
+
+@ l2bcec5f0dc Rééducation des cervicalgies et névralgies cervico-brachiales
+? Comment définit-on la cervicalgie ?
++ Douleur de la région cervicale pouvant irradier, sans signe neurologique
+- Douleur du membre inférieur avec paralysie
+- Douleur thoracique d'origine cardiaque
+- Douleur lombaire basse
+= L'irradiation peut être scapulaire, interscapulaire ou occipito-pariétale.
+? Quelle proportion des plus de 65 ans présente une arthrose cervicale ?
++ Environ 85 %
+- 5 %
+- 20 %
+- 0 %
+= Elle est souvent asymptomatique : 60 % des plus de 45 ans.
+? Quel type de douleur donne l'arthrose cervicale symptomatique ?
++ Douleur mécanique modérée, augmentée par la fatigue, évoluant par poussées
+- Douleur nocturne inflammatoire permanente
+- Douleur brutale avec fièvre
+- Aucune douleur jamais
+= Elle irradie vers les scapulas, le rachis dorsal ou les épaules.
+? Qu'entraîne une hernie discale cervicale ?
++ Une monoradiculalgie
+- Une paraplégie systématique
+- Une coxarthrose
+- Une entorse
+= Elle est relativement peu fréquente au niveau cervical.
+? Quel outil est le plus utilisé et le plus fiable pour évaluer la douleur ?
++ L'échelle visuelle analogique (EVA)
+- La goniométrie
+- Le testing musculaire
+- La mesure centimétrique
+= On note aussi sa localisation sur un schéma.
+? Quelles plaintes accompagnent souvent la tête antépositionnée ?
++ Douleur cervicale, interscapulaire et céphalées
+- Douleur du talon
+- Entorse de cheville
+- Douleur du genou
+= L'hyperlordose et l'inversion de courbure sont aussi des facteurs de douleur.
+? Comment appelle-t-on les points douloureux des contractures et insertions musculaires cervicales ?
++ Les points de Knapp
+- Les points de Valleix
+- Les points de McBurney
+- Les points de Lasègue
+= Leur pression peut reproduire une irradiation névralgique.
+? Quelle racine correspond à une épicondylalgie d'origine cervicale ?
++ C6-C7
+- L5-S1
+- C1
+- T12
+= Supra-épineux C5, infra-épineux C6, épitrochléalgie C5-T1.
+
+@ l40776664d6 Rééducation du syndrome douloureux régional complexe
+? Quel est le principe fondamental de la rééducation de l'algodystrophie ?
++ Une rééducation infra-douloureuse
+- Une mobilisation forcée au-delà de la douleur
+- L'immobilisation complète prolongée
+- Le renforcement maximal immédiat
+= Pour ne pas entretenir les phénomènes douloureux et trophiques.
+? Comment se déroule un bain écossais dans l'algodystrophie ?
++ 4 min eau chaude puis 1 min eau froide, 4 séquences (20 min)
+- 1 heure dans l'eau glacée
+- 10 secondes dans l'eau bouillante
+- Uniquement de l'eau tiède 2 minutes
+= Il alterne chaud et froid.
+? Comment doit être l'immobilisation du membre supérieur dans l'algodystrophie ?
++ Relative, par attelle amovible portée de préférence la nuit
+- Complète, dans un plâtre rigide
+- Totale pendant 6 mois
+- Interdite en toutes circonstances
+= Une immobilisation complète aggraverait le syndrome.
+? Comment progresse la stimulation de la sensibilité par textures ?
++ Des textures très douces (coton, soie) vers des textures agressives (papier de verre)
+- Du papier de verre vers le coton
+- Uniquement par des textures rugueuses
+- Aucune stimulation
+= La progression suit l'évolution vers la phase froide.
+? Quels sont les délais de guérison à annoncer dans l'algodystrophie ?
++ Très longs : six mois à un an (voire deux ans pour le pied)
+- Quelques jours
+- Une semaine
+- Guérison immédiate
+= Il faut être clair dès le début car le doute envahit patient et thérapeute.
+? Contre quelle attitude lutter dans l'algodystrophie du genou ?
++ Le flessum du genou
+- Le recurvatum
+- L'équin de la hanche
+- L'abduction
+= On associe une attelle cruro-pédieuse.
+? Dans quelles circonstances survient l'algodystrophie de hanche chez la femme ?
++ En fin de grossesse ou après un accouchement
+- Après une entorse de poignet
+- Après une otite
+- Chez la petite fille uniquement
+= La mise en décharge précoce par béquillage est essentielle.
+? Quelle maladie se caractérise par l'incrustation calcique des cartilages vers 50 ans ?
++ La chondrocalcinose articulaire
+- La goutte
+- L'ostéoporose
+- La spondylarthrite
+= C'est une arthropathie métabolique de cause inconnue.
+? Comment l'OMS définit-elle l'ostéoporose ?
++ Densité osseuse basse et altération de la microarchitecture, avec fragilité et risque de fracture
+- Inflammation des articulations
+- Infection de l'os
+- Calcification des cartilages
+= Maladie généralisée du squelette.
