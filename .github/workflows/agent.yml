@@ -56,3 +56,7 @@ jobs:
           code=$(curl -sS -o /tmp/a.json -w '%{http_code}' -X POST "$URL" -H 'content-type: application/json' --data-binary @/tmp/q.json)
           echo "test question → HTTP $code"; head -c 600 /tmp/a.json; echo
           [ "$code" = "200" ]
+          cat > /tmp/q2.json <<'JSON'
+          {"year":2,"lang":"ar","context":[{"cours":"Fractures du bassin","section":"QCM","texte":"Combien de périodes comporte la rééducation d'une fracture du bassin ? → Trois périodes : immobilisation, mise en charge progressive, récupération fonctionnelle"}],"messages":[{"role":"user","content":"شرحلي باختصار المراحل تاع الريeducation في fracture du bassin"}]}
+          JSON
+          curl -sS -X POST "$URL" -H 'content-type: application/json' --data-binary @/tmp/q2.json | head -c 1500; echo
