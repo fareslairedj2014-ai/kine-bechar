@@ -1,0 +1,221 @@
+# 1re année · Nutrition
+
+@ ld50dfc21ac Introduction à la nutrition
+? D'où vient le mot « nutrition » ?
++ Du latin « nutrire » (nourrir)
+- Du grec « diaita »
+- De l'arabe
+- De l'anglais « nut »
+= « Diététique » vient du grec « diaitêtikê » (hygiène de vie).
+? Quels sont les macronutriments ?
++ Glucides, lipides et protéines
+- Vitamines et oligo-éléments
+- Eau et fibres
+- Fer et calcium
+= Les micronutriments sont les vitamines et les minéraux.
+? Quelle est la différence entre nutrition et diététique ?
++ La nutrition concerne l'assimilation des nutriments, la diététique les règles d'une alimentation équilibrée
+- Ce sont deux synonymes stricts
+- La diététique concerne uniquement les sportifs
+- La nutrition est l'étude des médicaments
+= En nutrition on parle de nutriments, en diététique d'aliments.
+? Quel médecin de l'Antiquité plaçait la diététique au fondement de son enseignement ?
++ Hippocrate
+- Galien
+- Pasteur
+- Avicenne
+= Il y intégrait l'activité physique.
+? Selon l'OMS, que peut entraîner une mauvaise nutrition ?
++ Un affaiblissement de l'immunité et un retard de développement
+- Une meilleure productivité
+- Une immunité renforcée
+- Aucune conséquence
+= Une bonne nutrition s'associe à l'exercice physique.
+? Pour quelle affection la diététique est-elle souvent le seul traitement ?
++ L'obésité
+- La fracture
+- L'entorse
+- La grippe
+= En pédiatrie, elle traite aussi la maladie cœliaque par exclusion.
+
+@ l96742c3abb Les besoins nutritionnels
+? Quel est le principal glucide du lait maternel ?
++ Le lactose
+- Le saccharose
+- L'amidon
+- Le fructose
+= Le lactose = glucose + galactose ; il représente 85 % des glucides.
+? Quelles vitamines sont insuffisantes dans le lait maternel ?
++ Les vitamines D et K
+- Les vitamines C et B1
+- La vitamine A seule
+- Aucune
+= D'où la supplémentation (rachitisme, maladie hémorragique du nouveau-né).
+? Pourquoi le fer du lait maternel est-il bien absorbé malgré sa faible quantité ?
++ Grâce à la lactoferrine
+- Grâce à la vitamine D
+- Grâce au lactose
+- Il n'est pas absorbé
+= La lactoferrine permet une absorption sélective du fer.
+? Quelle est la composition du lait en fin de tétée ?
++ Riche en acides gras, donc en énergie
+- Riche en eau et pauvre en graisses
+- Uniquement de l'eau
+- Riche en protéines allergisantes
+= En début de tétée, il est riche en eau et hydrate.
+? Quels sont les besoins en eau d'un enfant de 23 kg ?
++ 1575 mL/jour
+- 2300 mL/jour
+- 500 mL/jour
+- 1000 mL/jour
+= 10×100 + 10×50 + 3×25 = 1575 mL.
+? Pourquoi l'allaitement est-il recommandé dans les familles atopiques ?
++ Le lait maternel a une faible teneur en protéines allergisantes
+- Il contient plus de vitamine D
+- Il est plus riche en fer
+- Il contient des antibiotiques
+= Le lait de vache est allergénique.
+? Pourquoi le nourrisson est-il facilement exposé à la déshydratation ?
++ Ses besoins en eau par kg sont élevés et il concentre mal ses urines
+- Il boit trop
+- Il ne transpire jamais
+- Son rein est plus efficace que celui de l'adulte
+= Pertes insensibles cutanées et pulmonaires importantes.
+
+@ l4fffe57735 Adaptation des besoins nutritionnels
+? Quels sont les trois types de besoins nutritionnels de l'enfant ?
++ Maintenance, activité physique et croissance
+- Plaisir, repos et sommeil
+- Hydrique, solaire et aérien
+- Vitamines, sport et école
+= La dépense de croissance décroît avec l'âge.
+? Comment évolue le poids du nourrisson pendant la première année ?
++ Il double à 3 mois et triple à 1 an (selon ce cours)
+- Il reste stable
+- Il diminue
+- Il double à 1 an seulement
+= D'où l'importance des besoins de croissance.
+? À partir de quand commence la diversification alimentaire ?
++ Progressivement à partir de 5-6 mois
+- Dès la naissance
+- À 2 ans
+- À 10 jours
+= On commence par les fruits puis les légumes mixés.
+? Quand introduire le blanc d'œuf chez l'enfant ?
++ Après 1 an
+- À 2 mois
+- À la naissance
+- À 4 mois
+= Viande maigre à 6 mois, poisson à 7-8 mois.
+? Quel est l'inconvénient du lait de vache pour le nourrisson ?
++ Il est allergénique et pauvre en vitamine D, fer et acides gras essentiels
+- Il est trop riche en fer
+- Il est trop riche en vitamine D
+- Il n'a aucun inconvénient
+= Le lait maternel est le mieux adapté.
+? Quel apport calcique journalier est conseillé à l'adolescent ?
++ Environ 1200 mg/jour
+- 50 mg/jour
+- 5000 mg/jour
+- 200 mg/jour
+= Un apport insuffisant expose à l'ostéoporose plus tard.
+? Jusqu'à quel âge poursuivre la supplémentation en vitamine D ?
++ Jusqu'à 18 mois
+- Jusqu'à 1 mois
+- Jusqu'à 10 ans
+- Elle n'est jamais nécessaire
+= Elle prévient le rachitisme.
+
+@ l00bbe6ff68 Les principales maladies carentielles
+? Quels sont les trois mécanismes d'une carence nutritionnelle ?
++ Carence d'apport, d'absorption et d'assimilation
+- Carence d'eau, d'air et de soleil
+- Carence en sport, sommeil et repos
+- Carence hormonale uniquement
+= Exemple d'assimilation : mauvaise utilisation du glucose dans le diabète.
+? Quelle carence provoque le scorbut ?
++ La carence en vitamine C
+- La carence en vitamine D
+- La carence en vitamine A
+- La carence en fer
+= Saignements gingivaux, troubles de cicatrisation, douleurs.
+? Quelle carence provoque le rachitisme ?
++ La carence en vitamine D
+- La carence en vitamine C
+- La carence en vitamine B1
+- La carence en vitamine K
+= Elle empêche la fixation du calcium sur les os.
+? Quelle carence provoque le béribéri ?
++ La carence en vitamine B1 (thiamine)
+- La carence en vitamine C
+- La carence en fer
+- La carence en iode
+= Il touchait les populations consommant du riz décortiqué.
+? Qu'est-ce qui caractérise le béribéri humide ?
++ Une atteinte cardiovasculaire avec œdème des membres inférieurs
+- Une atteinte uniquement nerveuse sans œdème
+- Une atteinte cutanée
+- Une cécité
+= Le béribéri sec atteint le système nerveux.
+? Quelle carence vitaminique peut entraîner une cécité ?
++ La carence en vitamine A
+- La carence en vitamine D
+- La carence en vitamine C
+- La carence en vitamine B12
+= Le surdosage en vitamine A expose à des troubles hépatiques.
+? Quelle est la conséquence d'une carence en fer ?
++ Une anémie avec pâleur des muqueuses
+- Un rachitisme
+- Un scorbut
+- Un goitre
+= Fréquente chez le nourrisson et la femme aux règles abondantes.
+? Que peut provoquer un déficit en calcium chez le nouveau-né ?
++ Des convulsions
+- Une obésité
+- Une hypertension
+- Une cécité
+= Chez la femme enceinte et la personne âgée : décalcification.
+
+@ l59f023f9f3 Etudes des différents groupes
+? Quel apport important fournissent les viandes, poissons et œufs ?
++ Des protéines de bonne qualité et du fer bien assimilable
+- Des glucides complexes
+- Des fibres
+- De la vitamine C
+= Ils apportent aussi de la vitamine B12.
+? Combien de fois par semaine conseille-t-on la viande rouge ?
++ Deux fois, pour couvrir les besoins en fer
+- Tous les jours à chaque repas
+- Jamais
+- Une fois par mois
+= Poisson 2 à 3 fois dont une fois du poisson gras.
+? Quel est l'intérêt des poissons gras ?
++ Leurs oméga 3 protègent le système cardiovasculaire
+- Ils sont riches en glucides
+- Ils remplacent les fibres
+- Ils n'ont aucun intérêt
+= Il faut en consommer au moins une fois par semaine.
+? Combien de produits laitiers par jour sont conseillés à l'adulte ?
++ Trois (un à chaque repas)
+- Aucun
+- Dix
+- Un par semaine
+= Un quatrième pendant la grossesse, avant 18 ans et après 55 ans.
+? Quel est l'intérêt principal des féculents ?
++ Les glucides complexes qui fournissent progressivement de l'énergie
+- Les protéines animales
+- Le calcium
+- La vitamine D
+= Ils doivent être présents à chaque repas.
+? Quel est l'intérêt des fruits et légumes ?
++ Fibres, vitamines antioxydantes et eau
+- Protéines animales et fer héminique
+- Graisses saturées
+- Calcium en grande quantité
+= Les fibres régulent le transit intestinal.
+? Quel mode de cuisson est à privilégier pour les viandes et poissons ?
++ Vapeur, grill, papillote, sans ou avec peu de matière grasse
+- Friture
+- Panure au beurre
+- Sauces grasses
+= Il faut retirer le gras visible avant cuisson.

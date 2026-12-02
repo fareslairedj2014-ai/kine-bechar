@@ -1,0 +1,75 @@
+# 1re année · Soins de base
+
+@ lfd4b380fb9 Soins de base
+? Quelle est la température centrale normale ?
++ Entre 36,2 °C et 37,5 °C
+- Entre 35 °C et 36 °C
+- Entre 38 °C et 39 °C
+- Exactement 40 °C
+= La fièvre : > 37,5 °C le matin, > 38 °C le soir.
+? À quelle heure se situe le pic physiologique de température ?
++ Vers 18 heures
+- Vers 4 heures du matin
+- À midi exactement
+- Il n'y a pas de variation
+= La température augmente d'environ 0,5 °C.
+? Où se situe le centre thermorégulateur ?
++ Dans l'hypothalamus
+- Dans le cervelet
+- Dans la moelle épinière
+- Dans le cœur
+= Il équilibre thermogenèse et thermolyse.
+? Que faut-il ajouter à une température axillaire ?
++ 0,5 °C
+- 2 °C
+- Rien
+- 1,5 °C
+= Temps de contact d'environ 5 minutes.
+? Quelle est une contre-indication de la prise de température rectale ?
++ Hémorroïdes, fistule ou ulcération anale
+- Un patient fébrile
+- Un adulte en bonne santé
+- Une prise le matin
+= La voie sublinguale est impossible chez le sujet inconscient.
+? Combien de temps le patient doit-il être au repos avant la prise de température ?
++ 20 minutes
+- 1 minute
+- 2 heures
+- Aucun repos nécessaire
+= La prise se fait à heures régulières (ex. 7 h et 18 h).
+? Quelle est la fréquence cardiaque normale de l'adulte ?
++ 60 à 100 battements/min
+- 20 à 40 battements/min
+- 120 à 150 battements/min
+- 150 à 200 battements/min
+= Bradycardie < 60/min, tachycardie > 100/min.
+? Avec quels doigts prend-on le pouls ?
++ La pulpe de l'index, du majeur et de l'annulaire
+- Le pouce
+- Le dos de la main
+- Le coude
+= On apprécie fréquence, rythme et amplitude.
+? Quelles sont les valeurs normales de la pression artérielle de l'adulte selon ce cours ?
++ Entre 90/60 et 140/90 mm Hg
+- Entre 50/30 et 70/40 mm Hg
+- Entre 160/100 et 200/120 mm Hg
+- Toujours exactement 120/80
+= Soit 9 à 14 cm Hg pour la systolique.
+? À la méthode auscultatoire, que correspond l'apparition des bruits ?
++ À la pression artérielle systolique
+- À la pression diastolique
+- À la fréquence cardiaque
+- À la température
+= La disparition des bruits correspond à la diastolique.
+? Quelle est la fréquence respiratoire normale de l'adulte ?
++ 12 à 20 cycles/min
+- 2 à 5 cycles/min
+- 40 à 60 cycles/min
+- 80 cycles/min
+= Tachypnée > 20/min, bradypnée < 12/min.
+? À partir de quelle température l'hypothermie engage-t-elle le pronostic vital ?
++ À 29 °C ou moins
+- À 36 °C
+- À 37,5 °C
+- À 35,5 °C
+= L'hypothermie commence à 36,2 °C ou moins.
