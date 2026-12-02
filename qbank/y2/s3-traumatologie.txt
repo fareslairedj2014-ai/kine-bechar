@@ -167,3 +167,723 @@
 - Pour remplacer la radiographie de contrôle
 - Pour éviter l'immobilisation
 = La réduction est contrôlée par radiographie, puis immobilisation ; la kiné prévient la raideur.
+
+@ l14354ff97d Généralités sur les fractures des membres
+? Pourquoi les fractures des os plats (crâne, omoplate) consolident-elles spontanément ?
++ En raison de leur vascularisation abondante
+- Parce qu'ils sont porteurs de surfaces articulaires
+- Parce qu'ils n'ont pas de périoste
+- Parce qu'ils sont toujours immobilisés
+= Les os plats n'ont pas de fonction locomotrice et sont très vascularisés.
+? Quel est le rôle du périoste ?
++ Croissance en largeur de l'os et participation à la consolidation
+- Croissance en longueur de l'os
+- Production des globules rouges
+- Lubrification des surfaces articulaires
+= Le périoste, richement vascularisé et innervé, sert aussi de barrière entre l'os et les parties molles.
+? Où siège le plus souvent la fracture de fatigue ?
++ Au col des métatarsiens moyens
+- Au col du fémur
+- À la diaphyse humérale
+- Au scaphoïde carpien
+= Elle résulte d'efforts répétés ; souvent partielle, elle se voit mieux à la scintigraphie.
+? Un trait de fracture oblique ou spiroïde résulte habituellement :
++ D'un traumatisme indirect
+- D'un choc direct violent
+- D'une fracture de fatigue
+- D'un tassement vertébral
+= Le trait transversal est lié au choc direct ; l'oblique ou spiroïde au traumatisme indirect.
+? Qu'est-ce qu'une fracture comminutive ?
++ Une fracture à plus de deux fragments osseux
+- Une fracture avec impaction d'un fragment dans l'autre
+- Une fissure sans déplacement
+- Une fracture à deux traits détachant un fragment intermédiaire
+= Elle survient lors de traumatismes violents, souvent avec lésions des parties molles ; elle est instable.
+? Pourquoi la consolidation d'une fracture bifocale peut-elle être retardée ?
++ Le fragment intermédiaire a une vascularisation très précaire
+- Parce qu'elle est toujours ouverte
+- Parce qu'elle touche l'os spongieux
+- Parce qu'il n'y a jamais de déplacement
+= Le fragment intermédiaire est séparé du reste de l'os.
+? Quel déplacement est le plus difficile à apprécier sur les radiographies ?
++ Le décalage (rotation)
+- La translation
+- Le chevauchement
+- L'angulation
+= La comparaison avec l'autre côté montre les gros défauts de rotation.
+? Quel type de déplacement est probablement le plus important à corriger, surtout au membre inférieur ?
++ L'angulation
+- La translation
+- Le chevauchement
+- Le décalage
+= Ses séquelles peuvent être très gênantes, en particulier au membre inférieur.
+? Le bilan radiographique d'une fracture d'un membre doit comporter au minimum :
++ Une face et un profil incluant les articulations sus- et sous-jacentes
+- Un cliché de face seul
+- Une IRM du foyer
+- Une scintigraphie osseuse
+= Les incidences spéciales sont demandées si les clichés standards sont peu contributifs.
+? Pourquoi tout plâtre circulaire doit-il être fendu ?
++ Pour éviter une compression due à l'œdème
+- Pour faciliter la radiographie
+- Pour accélérer la consolidation
+- Pour permettre la mobilisation du foyer
+= Un plâtre trop serré peut entraîner un syndrome de Volkmann.
+? Qu'est-ce que le syndrome de Volkmann ?
++ Une ischémie musculaire aiguë par augmentation de pression dans une loge inextensible
+- Une infection du foyer de fracture
+- Une pseudarthrose de l'avant-bras
+- Une raideur articulaire tardive
+= C'est une urgence, souvent après une contention trop serrée ; traitement : aponévrotomie de décharge.
+? Quelle est la première phase de la consolidation osseuse ?
++ L'hématome (J1 à J20)
+- Le cal conjonctif (J20 à J30)
+- L'ossification du cal (J30 à J60)
+- Le remodelage
+= Puis viennent le cal conjonctif puis l'ossification du cal.
+? À partir de quand le cal osseux commence-t-il à apparaître sur la radiographie ?
++ À partir du 30e jour
+- Dès le 5e jour
+- Après le 90e jour
+- Jamais avant 6 mois
+= Lors de la 3e phase (J30 à J60), le cal périosté et endosté se développent.
+? En combien de temps l'os spongieux consolide-t-il ?
++ En 6 semaines
+- En 2 semaines
+- En 9 à 18 semaines
+- En 6 mois
+= L'os cortical consolide en 9 à 18 semaines.
+? Dans quel cas la consolidation est-elle impossible ?
++ Interposition de parties molles entre les fragments
+- Immobilisation plâtrée bien faite
+- Fracture engrenée
+- Fracture de l'enfant
+= Un excès de traction avec écart large entre les fragments l'empêche aussi.
+? Quel type de décollement épiphysaire de Salter et Harris est le plus dangereux ?
++ Le type 5
+- Le type 1
+- Le type 2
+- Le type 3
+= Le type 5 est de diagnostic difficile et de complications graves.
+? Qu'est-ce qu'une fracture « en motte de beurre » chez l'enfant ?
++ Un tassement épiphysaire ou métaphysaire avec impaction
+- Une fracture uni-corticale
+- Un décollement épiphysaire de type 1
+- Une fracture comminutive
+= La fracture uni-corticale est la fracture « en bois vert ».
+
+@ lb406d50a15 Luxation de l'épaule
+? Quelle est la variété la plus fréquente de luxation de l'épaule ?
++ La luxation antéro-interne (95 %)
+- La luxation postérieure
+- La luxation inférieure
+- La luxation supérieure
+= Dans 95 % des cas il s'agit d'une luxation antérieure.
+? Quelle part des luxations représente la luxation de l'épaule ?
++ C'est la plus fréquente des luxations (60 %)
+- 5 % des luxations
+- 20 % des luxations
+- Elle est exceptionnelle
+= Elle s'explique par l'importance des mouvements et la faiblesse des moyens de contention.
+? De combien le bourrelet glénoïdien augmente-t-il la surface articulaire de la glène ?
++ 50 %
+- 10 %
+- 100 %
+- 200 %
+= La glène, faiblement excavée, est complétée par le bourrelet fibro-cartilagineux.
+? Quel est le mécanisme habituel d'une luxation antéro-interne ?
++ Chute sur la main ou le coude, bras en abduction, rétropulsion et rotation externe
+- Choc direct antéro-postérieur bras en rotation interne
+- Crise convulsive
+- Traction axiale vers le bas
+= Le mécanisme indirect est le plus fréquent ; le choc direct est rare.
+? Quelle est la forme la plus fréquente de luxation antéro-interne ?
++ La luxation sous-coracoïdienne
+- La luxation extra-coracoïdienne
+- La luxation intra-coracoïdienne
+- La luxation sous-claviculaire
+= C'est le 2e degré, régulière ; la tête se place sous la coracoïde.
+? Qu'est-ce que le signe de l'épaulette ?
++ L'aplatissement du moignon de l'épaule avec saillie de l'acromion
+- Une ecchymose du bras
+- La saillie de la tête humérale en arrière
+- Un œdème de la main
+= Signe d'inspection de face dans la luxation antéro-interne.
+? Qu'est-ce que le signe de Berger ?
++ L'abduction élastique irréductible : impossibilité de ramener le coude au corps
+- La douleur à la palpation de la coracoïde
+- L'anesthésie du moignon de l'épaule
+- L'absence du pouls radial
+= Il est négatif dans la luxation intra-coracoïdienne (capsule et éléments postérieurs rompus).
+? Quel nerf faut-il examiner systématiquement avant et après réduction d'une luxation antérieure ?
++ Le nerf circonflexe (axillaire)
+- Le nerf facial
+- Le nerf sciatique
+- Le nerf phrénique
+= On teste la contraction du deltoïde et la sensibilité du moignon de l'épaule.
+? Chez quels patients les luxations postérieures de l'épaule sont-elles fréquentes ?
++ Les épileptiques et les éthyliques
+- Les nourrissons
+- Les nageurs
+- Les femmes enceintes
+= Le mécanisme indirect est la crise convulsive (rotateurs internes et grand dorsal).
+? Quelle attitude clinique évoque une luxation postérieure ?
++ Bras en rotation interne avec rotation externe limitée ou supprimée
+- Bras en abduction et rotation externe
+- Coude en l'air, main sur la tête
+- Bras raccourci avec tête visible sous la clavicule
+= La tête est perçue en arrière ; l'incidence de Bloom-Obata lève le doute.
+? Quelle luxation présente le tableau « coude en l'air, main posée sur la tête » ?
++ La luxation érecta (inférieure)
+- La luxation sous-coracoïdienne
+- La luxation postérieure
+- La luxation extra-coracoïdienne
+= Le diagnostic est clinique ; la radio recherche les lésions associées.
+? Dans quel délai la réduction d'une luxation de l'épaule doit-elle être faite ?
++ En urgence, avant 6 heures
+- Dans les 15 jours
+- Après 3 semaines d'immobilisation
+- Elle n'est jamais urgente
+= Réduction en urgence puis immobilisation environ 3 semaines.
+? Comment évolue une luxation non compliquée réduite précocement ?
++ Guérison complète avec récupération intégrale en 6 à 8 semaines
+- Raideur définitive constante
+- Arthrose en 6 mois
+- Pseudarthrose de la glène
+= Mais toutes les luxations prédisposent aux récidives.
+? Quelle lésion anatomique persiste dans la luxation récidivante antérieure ?
++ Le décollement capsulo-périosté de Broca-Hartmann (chambre de luxation)
+- La rupture du deltoïde
+- La fracture de la clavicule
+- La rupture du ligament coraco-acromial
+= Les récidives sont de plus en plus fréquentes et faciles à réduire.
+
+@ ld8c8bbaf9c Fracture de l'extrémité proximale de l'humérus
+? Chez qui la fracture de l'extrémité proximale de l'humérus est-elle la plus fréquente ?
++ Le sujet âgé ostéoporotique, surtout la femme
+- L'enfant de moins de 5 ans
+- L'homme jeune sportif
+- Le nourrisson
+= Elle est fréquente après 60 ans, avec 3 femmes pour 1 homme.
+? Quelle est la principale séquelle des fractures de l'extrémité proximale de l'humérus ?
++ La raideur douloureuse de l'épaule
+- La paralysie radiale
+- La pseudarthrose
+- Le raccourcissement du bras
+= Surtout dans les fractures articulaires.
+? Quel angle fait l'axe de la tête humérale avec l'axe de la diaphyse ?
++ 130°
+- 90°
+- 110°
+- 160°
+= La tête présente aussi une rétroversion de 20 à 30°.
+? Pourquoi une fracture du col anatomique expose-t-elle à la nécrose de la tête humérale ?
++ Les pédicules vasculaires pénètrent au niveau du col anatomique et vascularisent la tête (type terminal)
+- Parce que le col anatomique est extra-articulaire
+- Parce que la tête n'a aucune vascularisation
+- Parce que l'immobilisation est trop longue
+= Les artères circonflexes antérieure et postérieure s'anastomosent et pénètrent au col anatomique.
+? Sur quoi repose la classification de Neer des fractures de l'humérus proximal ?
++ Le nombre de fragments (2, 3 ou 4)
+- L'âge du patient
+- Le mécanisme direct ou indirect
+- La présence d'une paralysie
+= Fractures à 2, 3 ou 4 fragments, pouvant toutes être associées à une luxation.
+? Quelles sont les fractures de l'humérus proximal les plus fréquentes ?
++ Les fractures sous-tubérositaires engrenées (70 %)
+- Les fractures du trochin isolées
+- Les fractures céphaliques à 4 fragments
+- Les fractures-luxations postérieures
+= Les fractures extra-articulaires engrenées sont les plus fréquentes.
+? Une fracture du trochiter de type I ou II de Duparc peut donner :
++ Une épaule pseudo-paralytique, équivalente à une rupture de la coiffe
+- Une paralysie radiale
+- Un syndrome de Volkmann
+- Une luxation postérieure obligatoire
+= Ces fractures emportent l'insertion du sus-épineux (et du sous-épineux).
+? Quel muscle s'insère sur le trochin ?
++ Le sous-scapulaire
+- Le sus-épineux
+- Le petit rond
+- Le deltoïde
+= Le sus-épineux, le sous-épineux et le petit rond s'insèrent sur le trochiter.
+? Que désigne le signe d'Hennequin ?
++ Une large ecchymose brachio-thoracique tardive
+- Une abduction irréductible
+- Une saillie de l'acromion
+- Une anesthésie du moignon de l'épaule
+= Il apparaît tardivement et masque les reliefs normaux.
+? Pourquoi les fractures non engrenées sous-tubérositaires sont-elles dangereuses ?
++ La diaphyse peut embrocher les parties molles et menacer les éléments vasculo-nerveux
+- Parce qu'elles consolident en 1 semaine
+- Parce qu'elles sont toujours articulaires
+- Parce qu'elles donnent une luxation postérieure
+= Elles sont instables, très déplacées, de traitement généralement chirurgical.
+? Quel est le traitement d'une fracture sous-tubérositaire engrenée ?
++ Orthopédique : bandage de Dujarier environ 3 semaines puis rééducation
+- Prothèse d'emblée
+- Ostéosynthèse par plaque systématique
+- Traction au zénith 3 mois
+= L'engrènement rend la fracture stable.
+? Quand la nécrose de la tête humérale se révèle-t-elle habituellement ?
++ 6 mois à 1 an après le traumatisme
+- Dès le premier jour
+- Après 10 ans
+- À la 3e semaine
+= Elle se révèle par une raideur et une douleur de l'épaule.
+? Chez le sujet âgé dont la tête humérale a perdu toutes ses attaches, on peut proposer :
++ Une prothèse d'épaule
+- Un plâtre pendant
+- Une traction continue
+- Une simple écharpe
+= L'arthroplastie (prothèse de Neer) se justifie dans ce cas.
+
+@ l7db888082a Fracture de la diaphyse humérale
+? Quel nerf est le plus souvent lésé dans les fractures de la diaphyse humérale ?
++ Le nerf radial
+- Le nerf médian
+- Le nerf ulnaire
+- Le nerf musculo-cutané
+= Les lésions nerveuses primitives (10 à 20 %) touchent surtout le nerf radial.
+? Où le nerf radial est-il particulièrement vulnérable sur l'humérus ?
++ À la traversée de la cloison intermusculaire externe, jonction 1/3 moyen - 1/3 inférieur
+- Au col chirurgical
+- À l'épicondyle médial
+- Dans la gouttière bicipitale
+= Il y est au contact de l'os et peu mobile, à environ 10 cm de l'épicondyle.
+? Quel est le siège le plus fréquent des fractures de la diaphyse humérale ?
++ Le tiers moyen (50 à 60 %)
+- Le tiers supérieur
+- Le tiers inférieur
+- Le col anatomique
+= 50 à 60 % des fractures siègent au tiers moyen.
+? Un mécanisme de torsion donne habituellement un trait :
++ Spiroïde, parfois avec un 3e fragment en aile de papillon
+- Transversal comminutif
+- Oblique court
+- Bifocal
+= Le choc direct donne un trait transversal, souvent avec lésions cutanées.
+? Dans une fracture sous-deltoïdienne du tiers moyen, le fragment proximal est attiré :
++ En dehors par le deltoïde et en avant par le grand pectoral
+- En dedans par le grand pectoral seul
+- En bas par le poids du membre
+- En arrière par le triceps
+= La déformation est en crosse antéro-externe ; le fragment distal reste vertical.
+? Quel signe clinique évoque une paralysie radiale ?
++ Une main tombante en « col de cygne » avec perte de l'extension du poignet et des doigts
+- Une griffe des 4e et 5e doigts
+- Une main de prédicateur
+- Une perte de la flexion du coude
+= On note aussi une hypoesthésie de la face dorsale de la 1re commissure.
+? Quelle lésion nerveuse est une simple sidération sans rupture, régressive en environ 3 semaines ?
++ La neurapraxie
+- L'axonotmésis
+- La neurotmésis
+- La section totale
+= L'axonotmésis régresse en quelques mois ; la neurotmésis nécessite une réparation chirurgicale.
+? Quel est le délai habituel de consolidation d'une fracture de la diaphyse humérale ?
++ 6 à 8 semaines
+- 2 à 3 semaines
+- 4 à 6 mois
+- 1 an
+= 6 semaines pour les fractures obliques ou spiroïdes, 8 pour les transversales.
+? Pourquoi le traitement orthopédique est-il souvent le traitement de choix ?
++ Le segment est non porteur, très mobile et tolère un léger cal vicieux
+- Parce que l'humérus ne consolide jamais après chirurgie
+- Parce que le nerf radial est toujours lésé
+- Parce que la fracture est toujours articulaire
+= Même si la réduction est imparfaite, la consolidation est rapide.
+? Quelle est la principale indication du plâtre pendant de Caldwell ?
++ Les fractures du tiers moyen et du tiers inférieur chez un patient discipliné
+- Les fractures du col anatomique
+- Les fractures ouvertes souillées
+- Les fractures chez le bronchitique chronique
+= Durée 6 à 8 semaines ; complication : raideur du coude et de l'épaule.
+? Qu'est-ce que la pseudarthrose de l'humérus ?
++ L'absence de consolidation après plus de 2 mois, avec mobilité du foyer
+- Une consolidation en mauvaise position
+- Une paralysie radiale secondaire
+- Une infection du foyer
+= Causes : dépériostage excessif, infection, interposition musculaire.
+? Quel type de cal vicieux est très mal toléré au niveau de l'humérus ?
++ Le cal vicieux en décalage (rotation interne)
+- Un raccourcissement de moins de 4 cm
+- Une angulation de 10°
+- Un cal hypertrophique indolore
+= Un raccourcissement < 4 cm est bien toléré ; une angulation > 20° est corrigée.
+? Quelle est la particularité de l'appareillage de Sarmiento ?
++ Un brassard moulé laissant libres l'épaule et le coude pour une rééducation précoce
+- Un plâtre thoraco-brachial en abduction
+- Une traction au zénith
+- Un clou centromédullaire
+= Il est mis en place après 10 à 15 jours d'immobilisation temporaire.
+? Chez le nouveau-né, une fracture obstétricale de l'humérus consolide en :
++ Environ 10 jours
+- 6 semaines
+- 3 mois
+- Elle ne consolide pas
+= Elle donne un tableau pseudo-paralytique du membre supérieur.
+? Chez quel patient préfère-t-on une ostéosynthèse solide en raison du risque d'ouverture secondaire ?
++ L'éthylique (risque lors d'une crise de delirium)
+- Le nouveau-né
+- L'enfant
+- Le sujet discipliné
+= Le traitement orthopédique est contre-indiqué chez le sujet indiscipliné ou agité.
+
+@ l6a9a076699 Fracture de la palette humérale
+? Chez l'enfant, quelle fracture de la palette humérale est la plus fréquente ?
++ La fracture supra-condylienne
+- La fracture sus- et inter-condylienne
+- La fracture de Kocher
+- La fracture du capitellum
+= Chez l'adulte, ce sont surtout les fractures sus- et inter-condyliennes.
+? Quel est le mécanisme le plus fréquent de la fracture supra-condylienne ?
++ Indirect par extension : chute sur la paume de la main, coude en extension
+- Choc direct sur le coude fléchi
+- Varus forcé avec arrachement du LLE
+- Torsion de l'avant-bras
+= Le déplacement se fait alors en arrière.
+? Quel nerf faut-il toujours rechercher dans une fracture de l'épitrochlée ?
++ Le nerf ulnaire (cubital)
+- Le nerf radial
+- Le nerf musculo-cutané
+- Le nerf axillaire
+= L'épitrochlée est au contact du nerf ulnaire.
+? Dans la classification de Marion-Faysse, le type III d'une fracture de l'épitrochlée correspond à :
++ L'incarcération intra-articulaire du fragment
+- Une fracture sans déplacement
+- Un déplacement vers le bas
+- Une fracture associée à une luxation postéro-externe
+= Type I : sans déplacement ; II : vers le bas ; III : incarcération ; IV : avec luxation.
+? Quelles sont les fractures articulaires les plus fréquentes de la palette humérale ?
++ Les fractures sus- et inter-condyliennes (en V, T, Y)
+- Les fractures du condyle interne
+- Les fractures de Hahn-Steinthal
+- Les fractures du capitellum
+= Elles représentent 25 à 55 % des cas, souvent par choc direct (« coude à la portière »).
+? La fracture diacondylienne de Kocher touche surtout :
++ Le sujet âgé de sexe féminin
+- L'enfant
+- L'homme jeune sportif
+- Le nourrisson
+= Fracture purement articulaire, rare, avec un aspect en double ou triple contour.
+? Quelle est la complication la plus fréquente et la plus redoutée des fractures de la palette humérale ?
++ La raideur du coude
+- La pseudarthrose
+- L'infection
+- La lésion de l'artère humérale
+= Surtout après les fractures sus- et inter-condyliennes.
+? Quels repères osseux du coude examine-t-on en flexion ?
++ Le triangle de Nélaton
+- La ligne de Hunter
+- L'angle de Mikulicz
+- Le signe de l'épaulette
+= La ligne de Hunter est examinée en extension ; ces repères aident à éliminer une luxation.
+? Après une ostéosynthèse de la palette humérale, quand débute la rééducation ?
++ Précocement, vers le 4e jour post-opératoire
+- Après 3 mois
+- Après la consolidation complète
+- Jamais avant l'ablation du matériel
+= Flexion-extension active et prono-supination, avec une attelle entre les séances.
+? Quelle position du coude utilise le plâtre brachio-antébrachial d'une fracture non déplacée ?
++ Coude fléchi à 90°, pronation neutre, coude au corps
+- Coude en extension complète
+- Coude fléchi à 30°, supination maximale
+- Coude fléchi à 150°
+= L'immobilisation dure environ 6 semaines.
+? Quel point d'ossification du coude apparaît en premier ?
++ Le point condylien (6 mois à 2 ans)
+- Le point épitrochléen
+- Le point trochléen
+- Le point épicondylien
+= Puis épitrochlée (5-7 ans), trochlée (10-12 ans), épicondyle (12-15 ans).
+
+@ lba996bbcf9 Luxation du coude
+? Quelle place occupe la luxation du coude en fréquence ?
++ 2e position après la luxation de l'épaule
+- La plus fréquente des luxations
+- Exceptionnelle
+- Après la luxation de la hanche
+= Elle est fréquente chez l'adulte jeune.
+? Quelle est la variété la plus fréquente de luxation du coude ?
++ La luxation postérieure (postéro-externe)
+- La luxation antérieure
+- La luxation divergente
+- La luxation latérale interne
+= La luxation postérieure représente environ 70 % des cas.
+? Quel est le mécanisme habituel de la luxation postérieure du coude ?
++ Chute sur la main, coude en hyperextension, avant-bras en supination avec valgus
+- Choc direct sur le coude fléchi
+- Chute sur la main en pronation, coude en flexion
+- Traction de l'enfant par la main
+= Le mécanisme indirect est le plus fréquent.
+? Quel est le ligament le plus puissant du coude ?
++ Le ligament latéral interne (LLI)
+- Le ligament latéral externe
+- Le ligament annulaire
+- Le ligament carré de Denucé
+= Il assure la stabilité frontale avec le LLE.
+? Quel nerf est le plus souvent touché dans la luxation du coude ?
++ Le nerf ulnaire
+- Le nerf médian
+- Le nerf radial
+- Le nerf musculo-cutané
+= La rupture du nerf médian est exceptionnelle.
+? Qu'est-ce que la luxation trans-olécranienne de Biga-Thomine ?
++ Une luxation antérieure associée à une fracture de l'olécrane
+- Une luxation postérieure pure
+- Une luxation isolée de la tête radiale
+- Une luxation divergente
+= C'est la plus fréquente des luxations antérieures du coude.
+? Qu'est-ce qu'une fracture de Monteggia ?
++ Une fracture de la diaphyse ulnaire associée à une luxation de la tête radiale
+- Une fracture de l'olécrane avec luxation antérieure
+- Une fracture de la palette humérale
+- Une luxation du crochet ulnaire
+= Chez l'enfant, la subluxation isolée de la tête radiale est la pronation douloureuse.
+? Comment se perçoit la réduction d'une luxation postérieure du coude ?
++ Par un ressaut avec craquement (passage de la coronoïde sous la trochlée)
+- Par un relâchement brutal de l'épaule
+- Par l'apparition d'un œdème
+- Par la disparition du pouls
+= Elle se fait sous anesthésie générale courte, en urgence.
+? Combien de temps dure l'immobilisation après réduction d'une luxation du coude ?
++ Environ 10 à 21 jours
+- 3 mois
+- 1 jour
+- 6 mois
+= Puis rééducation douce, précoce et active.
+? Qu'est-ce qu'un ostéome après luxation du coude ?
++ L'ossification d'un hématome intramusculaire
+- Une tumeur maligne de l'humérus
+- Une fracture de la coronoïde
+- Une arthrose post-traumatique
+= C'est une complication tardive, avec la raideur et l'instabilité.
+? Quelle rééducation recommande-t-on après luxation du coude ?
++ Douce, précoce, active et progressive
+- Passive, forcée et douloureuse
+- Différée de 3 mois
+- Uniquement par massage
+= Les mobilisations forcées favorisent les raideurs et les ostéomes.
+
+@ lcc3a25783e Fracture de l'extrémité proximale des deux os de l'avant-bras
+? Chez qui la fracture de la tête radiale est-elle fréquente, et chez qui celle du col radial ?
++ Tête radiale chez l'adulte, col radial chez l'enfant
+- Tête radiale chez l'enfant, col radial chez l'adulte
+- Les deux uniquement chez le sujet âgé
+- Les deux uniquement chez le nourrisson
+= Les fractures de l'extrémité supérieure du radius siègent au-dessus de la tubérosité bicipitale.
+? Quel signe clinique est constant et caractéristique des fractures de l'extrémité supérieure du radius ?
++ Toute tentative de prono-supination est très douloureuse
+- L'abduction irréductible de l'épaule
+- La perte des repères du triangle de Nélaton
+- La main tombante
+= La flexion-extension reste possible mais limitée.
+? Une fracture-tassement de la tête radiale résulte d'une :
++ Compression axiale lors d'une chute sur la paume, coude en extension
+- Chute sur le coude fléchi
+- Torsion de l'avant-bras
+- Contraction du triceps
+= La fracture-séparation (cisaillement) survient plutôt coude en flexion.
+? Qu'est-ce que le syndrome d'Essex-Lopresti ?
++ Fracture de la tête radiale + disjonction radio-ulnaire distale + lésion de la membrane interosseuse
+- Fracture de l'ulna + luxation de la tête radiale
+- Fracture du radius + luxation radio-ulnaire distale
+- Fracture de l'olécrane + luxation antérieure
+= Il faut le rechercher devant toute fracture de la tête radiale.
+? Quel est un inconvénient de la résection de la tête radiale ?
++ L'ascension du radius avec dislocation radio-ulnaire distale
+- La nécrose de l'olécrane
+- La paralysie du nerf radial
+- L'arthrose de l'épaule
+= Elle peut aussi entraîner une laxité externe et un valgus du coude.
+? Quelles sont les fractures les plus fréquentes du coude ?
++ Les fractures de l'olécrane
+- Les fractures du capitellum
+- Les fractures de la coronoïde
+- Les fractures de l'épicondyle
+= Elles surviennent surtout chez l'adulte jeune et sont souvent isolées.
+? Pourquoi les fractures de l'olécrane sont-elles souvent très déplacées ?
++ Le triceps s'insère sur le sommet de l'olécrane et attire le fragment
+- Parce que l'olécrane n'a pas de périoste
+- Parce que le biceps tire le fragment en avant
+- Parce qu'elles sont toujours comminutives
+= Cela explique aussi l'impossibilité d'une réduction parfaite par traitement orthopédique seul.
+? Pourquoi les fractures ouvertes de l'olécrane sont-elles relativement fréquentes ?
++ Parce que l'olécrane est superficiel
+- Parce que la peau du coude est épaisse
+- Parce qu'elles sont dues à des contractions musculaires
+- Parce qu'elles touchent l'enfant
+= L'ouverture cutanée aggrave le pronostic (risque d'arthrite).
+? Dans la classification de Merle d'Aubigné, quel type de fracture de l'olécrane est le plus fréquent ?
++ Le type II, fracture de la partie moyenne (54 %)
+- Le type I, fracture du bec
+- Le type III, fracture de la base
+- Le type IV, fracture comminutive
+= Elle est articulaire et laisse un crochet suffisant pour la stabilité.
+? Après traitement orthopédique d'une fracture peu déplacée de la tête radiale, combien de temps dure l'immobilisation en BABP ?
++ 10 à 15 jours (21 jours si lésion du LLI ou luxation)
+- 3 mois
+- 2 jours
+- 6 semaines minimum
+= La rééducation fonctionnelle débute dès l'ablation du plâtre.
+
+@ l726a57ce9d Fracture diaphysaire des deux os de l'avant-bras
+? Quel est le traitement habituel des fractures diaphysaires des deux os de l'avant-bras chez l'adulte ?
++ Chirurgical
+- Orthopédique dans tous les cas
+- Abstention
+- Traction continue
+= Chez l'enfant, le traitement est le plus souvent orthopédique.
+? Devant une fracture isolée d'un os de l'avant-bras, il faut rechercher :
++ Une luxation de l'autre os
+- Une fracture du col du fémur
+- Une rupture du tendon d'Achille
+- Une luxation de l'épaule
+= Monteggia (ulna + tête radiale) ou Galeazzi (radius + radio-ulnaire distale).
+? Qu'est-ce qu'une fracture de Galeazzi ?
++ Une fracture du radius avec luxation radio-ulnaire distale
+- Une fracture de l'ulna avec luxation de la tête radiale
+- Une fracture de la tête radiale avec lésion de la membrane interosseuse
+- Une fracture de l'olécrane avec luxation antérieure
+= La fracture de Monteggia associe une fracture de l'ulna et une luxation de la tête radiale.
+? Quel est le principal risque fonctionnel d'une fracture des deux os de l'avant-bras ?
++ La perte de la prono-supination (cal vicieux, synostose)
+- La perte de la flexion de l'épaule
+- La paralysie faciale
+- L'instabilité du genou
+= Les complications sont dominées par le cal vicieux compromettant la prono-supination.
+? Dans une fracture du tiers supérieur du radius, le fragment supérieur est en :
++ Supination (court supinateur et biceps)
+- Pronation (rond pronateur)
+- Rotation neutre
+- Flexion
+= Le fragment inférieur est en pronation sous l'action du rond et du carré pronateur.
+? Quelle est la différence de longueur entre radius et ulna, qui facilite la pronation ?
++ Le radius est plus long d'environ 4 mm
+- L'ulna est plus long de 4 cm
+- Ils ont exactement la même longueur
+- Le radius est plus court de 1 cm
+= Cette inégalité permet l'enroulement du radius autour de l'ulna.
+? Quels muscles assurent la pronation ?
++ Le rond pronateur et le carré pronateur (nerf médian)
+- Le biceps et le court supinateur
+- Le long supinateur et le triceps
+- Le brachial antérieur et l'anconé
+= La supination est assurée par le court supinateur, le biceps et le long supinateur.
+? En combien de temps consolide une fracture des deux os de l'avant-bras correctement traitée ?
++ 2 à 4 mois
+- 2 à 3 semaines
+- 6 à 8 semaines toujours
+- 1 an
+= L'ulna consolide plus lentement que le radius.
+? Qu'est-ce qu'une synostose radio-ulnaire ?
++ Un pont osseux entre radius et ulna qui bloque la prono-supination
+- Une luxation de la tête radiale
+- Une fracture en bois vert
+- Une rupture du ligament annulaire
+= Elle est liée à une lésion de la membrane interosseuse et nécessite un traitement chirurgical.
+? Quelle complication redoutable est fréquente chez l'enfant après fracture des deux os de l'avant-bras ?
++ Le syndrome de Volkmann
+- La nécrose de la tête radiale
+- La pseudarthrose systématique
+- L'arthrose du poignet
+= La surveillance du plâtre est essentielle.
+? Pourquoi l'irréductibilité est-elle fréquente chez l'adulte ?
++ À cause d'une interposition musculaire
+- Parce que les os sont trop courts
+- Parce que la membrane interosseuse est absente
+- À cause de l'ostéoporose
+= Elle rend difficile le traitement orthopédique.
+
+@ ld7cde36de8 Fracture de l'extrémité inférieure du radius
+? Quelle place occupe la fracture de l'extrémité inférieure du radius en traumatologie d'urgence ?
++ C'est la fracture la plus fréquente
+- Elle est exceptionnelle
+- Elle touche surtout le nourrisson
+- Elle est toujours ouverte
+= Elle touche surtout la femme ménopausée de plus de 50 ans, et l'adulte jeune lors d'accidents.
+? Quel mécanisme donne une fracture de Pouteau-Colles ?
++ Chute sur la paume de la main, poignet en extension
+- Chute sur le dos de la main, poignet en flexion
+- Choc direct sur la styloïde ulnaire
+- Torsion de l'avant-bras
+= La chute sur le dos de la main en flexion donne la fracture de Goyrand-Smith (déplacement antérieur).
+? Quelle déformation de profil caractérise la fracture de Pouteau-Colles ?
++ Le « dos de fourchette »
+- Le « ventre de fourchette »
+- Le « col de cygne »
+- Le « coup de hache externe »
+= Elle est due à la bascule postérieure de l'épiphyse radiale.
+? Quelle déformation de face caractérise la fracture de Pouteau-Colles ?
++ La déformation en baïonnette (main botte radiale)
+- La griffe ulnaire
+- La main de prédicateur
+- Le pouce adductus
+= Elle est liée à la translation externe de l'épiphyse.
+? Qu'est-ce que le signe de Laugier ?
++ L'ascension de la styloïde radiale avec horizontalisation de la ligne bi-styloïdienne
+- La douleur à la pression de la tabatière anatomique
+- Le dos de fourchette
+- L'anesthésie de la 1re commissure
+= C'est un signe de palpation de la fracture de Pouteau-Colles.
+? Qu'est-ce que la fracture de Gérard-Marchant ?
++ Une fracture de Pouteau-Colles associée à une fracture de la styloïde ulnaire
+- Une fracture marginale antérieure
+- Une fracture de la styloïde radiale isolée
+- Une fracture du scaphoïde
+= Les fractures de la styloïde ulnaire sont fréquentes (50 %).
+? Quelle proportion des fractures de l'extrémité inférieure du radius sont des fractures par compression-extension ?
++ 85 à 90 %
+- 10 à 15 %
+- 50 %
+- Moins de 5 %
+= Les fractures par compression-flexion (déplacement antérieur) sont plus rares.
+? Pourquoi les fractures à déplacement antérieur du radius distal sont-elles traitées chirurgicalement ?
++ Parce qu'elles sont toutes instables
+- Parce qu'elles sont toujours ouvertes
+- Parce qu'elles touchent l'enfant
+- Parce qu'elles consolident en 1 semaine
+= Fractures de Goyrand-Smith et marginales antérieures.
+? Quelle est l'inclinaison normale de la glène radiale dans le plan sagittal ?
++ 10° vers le bas et l'avant
+- 25° vers l'arrière
+- 0°
+- 45° vers l'avant
+= Dans le plan frontal, l'inclinaison est de 20 à 25° en haut et en dedans.
+? Quel est l'index radio-ulnaire inférieur normal ?
++ La tête ulnaire est 2 mm plus haut que la glène radiale
+- La tête ulnaire est 1 cm plus bas
+- Les deux sont exactement au même niveau
+- La tête ulnaire est 2 cm plus haut
+= Il correspond à l'épaisseur du ligament triangulaire.
+? Quelle est la complication secondaire la plus fréquente ?
++ Le déplacement secondaire sous plâtre
+- L'ouverture cutanée
+- La lésion vasculaire
+- La pseudarthrose du radius
+= D'où la surveillance radiologique aux 3e, 8e, 15e et 21e jours.
+? Quel syndrome canalaire est fréquent après fracture du radius distal, et le plus souvent résolutif ?
++ Le syndrome du canal carpien (nerf médian)
+- Le syndrome du défilé thoracique
+- Le syndrome de la loge de Guyon
+- Le syndrome du nerf sciatique poplité externe
+= Il régresse habituellement en 3 à 6 mois.
+? Quel tendon peut se rompre après fracture du radius distal ?
++ Le long extenseur du pouce
+- Le tendon d'Achille
+- Le long biceps
+- Le fléchisseur commun profond du 5e doigt
+= Rupture par usure mécanique sur les broches ou d'origine ischémique.
+? Quel est l'avantage de l'embrochage intrafocal de Kapandji ?
++ Il permet de se passer de plâtre et autorise une rééducation immédiate
+- Il évite toute réduction
+- Il ne nécessite aucune radiographie
+- Il est réservé aux fractures ouvertes
+= Les broches forment des butées qui s'opposent au déplacement.
+? Quelle est la position du plâtre pour une fracture de Pouteau-Colles instable ?
++ Poignet en flexion palmaire et inclinaison ulnaire, puis remis en rectitude après 3 semaines
+- Poignet en extension forcée
+- Poignet en inclinaison radiale
+- Aucun plâtre
+= Une fracture stable est immobilisée poignet en rectitude pendant 6 semaines.
