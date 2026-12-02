@@ -383,3 +383,329 @@
 - Pour insérer le psoas
 - Pour former le ligament rond
 = Elle se fixe sur les bords de la gouttière sus-acétabulaire.
+
+@ l8770daa397 Articulation du genou
+? Combien d'articulations composent le genou ?
++ Trois : fémoro-patellaire et deux fémoro-tibiales
+- Une seule
+- Deux : fémoro-tibiale et tibio-fibulaire
+- Quatre
+= La fémoro-patellaire est trochléenne, les fémoro-tibiales condyliennes.
+? Quelle joue de la trochlée fémorale est la plus étendue et la plus saillante ?
++ La joue latérale
+- La joue médiale
+- Elles sont identiques
+- Aucune joue n'existe
+= Elle répond à la facette latérale de la patella.
+? Comment sont les condyles fémoraux ?
++ Le médial est allongé et étroit, le latéral court et large
+- Le médial est court et large
+- Ils sont identiques
+- Le latéral est le plus long
+= Ils sont séparés en arrière par la fosse inter-condylaire.
+? Quelle est la forme du ménisque latéral ?
++ Fermé en forme de O
+- Ouvert en forme de C
+- Triangulaire plat
+- Circulaire complet soudé au tibia
+= Le ménisque médial est plus ouvert, en forme de C.
+? Quel ligament relie les cornes antérieures des deux ménisques ?
++ Le ligament transverse du genou
+- Le ligament croisé antérieur
+- Le ligament collatéral tibial
+- Le ligament ménisco-fémoral postérieur
+= Il est tendu entre les extrémités antérieures des ménisques.
+? Quel rôle n'est pas un rôle des ménisques ?
++ Produire le liquide synovial
+- Assurer la concordance articulaire
+- Amortir les chocs
+- Répartir les pressions
+= Ils facilitent aussi le glissement des surfaces.
+? Quelle épine tibiale est la plus haute ?
++ La médiale
+- La latérale
+- Elles sont égales
+- Il n'y a qu'une seule épine
+= Elles occupent l'aire inter-condylaire centrale.
+? Où s'insère le ligament croisé postérieur ?
++ Sur l'aire inter-condylaire postérieure du tibia
+- Sur l'aire inter-condylaire antérieure
+- Sur la patella
+- Sur la tubérosité tibiale
+= Il est en arrière des cornes postérieures des ménisques et de la capsule.
+
+@ l204c29fbbd Articulation talo-crurale
+? Quel type d'articulation est la talo-crurale ?
++ Une diarthrose de type ginglyme (trochléenne), à un degré de liberté
+- Une énarthrose
+- Une articulation en selle
+- Une arthrodie
+= Elle permet la flexion-extension.
+? Quelle malléole est la plus haute et la plus postérieure ?
++ La malléole latérale descend plus bas et est plus postérieure
+- La malléole médiale descend plus bas
+- Elles sont au même niveau
+- La malléole médiale est plus postérieure
+= L'axe bi-malléolaire est dirigé en bas, en dehors et en arrière.
+? Comment est la poulie talienne ?
++ Plus large en avant qu'en arrière
+- Plus large en arrière qu'en avant
+- Strictement cylindrique
+- Plate
+= Elle décrit un arc de 120° environ.
+? Quel faisceau du ligament collatéral latéral relie la malléole latérale au calcanéus ?
++ Le faisceau calcanéo-fibulaire
+- Le faisceau talo-fibulaire antérieur
+- Le faisceau talo-fibulaire postérieur
+- Le ligament tibio-naviculaire
+= Le faisceau talo-fibulaire antérieur relie la malléole au col du talus.
+? Comment s'appelle aussi le ligament collatéral médial de la cheville ?
++ Le ligament deltoïde
+- Le ligament de Bertin
+- Le ligament de Chopart
+- Le ligament annulaire
+= Il comporte une couche profonde et une couche superficielle.
+? Quel angle fait l'axe de flexion-extension de la cheville avec l'axe transversal ?
++ 15 à 20°
+- 0°
+- 45°
+- 90°
+= Il est oblique en arrière et en dehors.
+? Comment est la capsule de la talo-crurale ?
++ Mince et lâche en avant, très résistante sur les côtés
+- Très épaisse en avant
+- Absente sur les côtés
+- Identique partout
+= Elle présente des culs-de-sac antérieur et postérieur.
+
+@ l71f6a48229 Articulations du pied
+? Quel est le ligament le plus puissant de l'articulation sub-talaire ?
++ Le ligament talo-calcanéen interosseux, dans le sinus du tarse
+- Le ligament talo-calcanéen latéral
+- Le ligament bifurqué
+- Le ligament calcanéo-cuboïdien dorsal
+= Il est commun aux articulations sub-talaire antérieure et talo-calcanéo-naviculaire.
+? Quelle articulation porte le nom de Chopart ?
++ L'articulation transverse du tarse (médio-tarsienne)
+- L'articulation tarso-métatarsienne
+- L'articulation sub-talaire
+- L'articulation métatarso-phalangienne
+= Elle unit le tarse antérieur au tarse postérieur.
+? Quelles articulations forment l'articulation de Chopart ?
++ La talo-calcanéo-naviculaire et la calcanéo-cuboïdienne
+- La sub-talaire et la talo-crurale
+- La cunéo-naviculaire et la cuboïdo-naviculaire
+- Les inter-cunéiformes
+= Elles sont juxtaposées et distinctes.
+? Quel ligament est appelé « ligament en Y de Chopart » ?
++ Le ligament bifurqué
+- Le ligament deltoïde
+- Le ligament calcanéo-naviculaire plantaire
+- Le ligament interosseux
+= Il se divise en un faisceau vers le naviculaire et un vers le cuboïde.
+? Quel ligament a un double rôle, ligamentaire et articulaire ?
++ Le ligament calcanéo-naviculaire plantaire
+- Le ligament bifurqué
+- Le ligament talo-naviculaire dorsal
+- Le ligament calcanéo-cuboïdien plantaire
+= Sa face supérieure est encroûtée de cartilage et reçoit la tête du talus.
+? Quel type d'articulation est la calcanéo-cuboïdienne ?
++ Une articulation en selle
+- Une énarthrose
+- Une trochoïde
+- Une ginglyme
+= La talo-calcanéo-naviculaire est une énarthrose.
+? Qu'est-ce qui sépare les articulations sub-talaires antérieure et postérieure ?
++ Le sinus du tarse
+- Le sustentaculum tali
+- La trochlée des fibulaires
+- Le ligament deltoïde
+= Elles ne communiquent pas entre elles.
+
+@ l60195684bf Myologie du membre inférieur
+? Quel est le fléchisseur le plus puissant de la hanche ?
++ Le psoas iliaque
+- Le sartorius
+- Le droit fémoral
+- Le tenseur du fascia lata
+= Il se termine sur le petit trochanter par un tendon commun.
+? Où se termine le psoas iliaque ?
++ Sur le petit trochanter
+- Sur le grand trochanter
+- Sur la ligne âpre
+- Sur la patella
+= Le grand psoas naît des corps vertébraux de T12 à L4.
+? Quel est le muscle le plus puissant du corps humain ?
++ Le grand glutéal (grand fessier)
+- Le quadriceps
+- Le triceps sural
+- Le deltoïde
+= Extenseur et rotateur latéral de hanche, essentiel à la marche et à la course.
+? Quel nerf innerve le moyen glutéal ?
++ Le nerf glutéal supérieur
+- Le nerf glutéal inférieur
+- Le nerf sciatique
+- Le nerf fémoral
+= Le grand glutéal est innervé par le nerf glutéal inférieur.
+? Quel muscle stabilise latéralement le bassin en appui unipodal ?
++ Le moyen glutéal
+- Le grand adducteur
+- Le psoas
+- Le droit fémoral
+= Son insuffisance donne la boiterie de Trendelenburg.
+? Quelle est l'action principale des six muscles pelvi-trochantériens ?
++ La rotation latérale de hanche
+- La flexion du genou
+- L'extension du genou
+- La rotation médiale de hanche
+= Ils sont placés en arrière de la coxo-fémorale.
+? Quel chef du quadriceps est bi-articulaire ?
++ Le droit fémoral
+- Le vaste latéral
+- Le vaste médial
+- Le vaste intermédiaire
+= Il fléchit aussi la hanche ; les vastes sont mono-articulaires.
+? Où s'insère le tendon direct du droit fémoral ?
++ Sur l'épine iliaque antéro-inférieure
+- Sur l'épine iliaque antéro-supérieure
+- Sur le petit trochanter
+- Sur la tubérosité ischiatique
+= Le tendon réfléchi s'insère sur le sillon supra-acétabulaire.
+? Quel nerf innerve le long adducteur ?
++ Le nerf obturateur
+- Le nerf fémoral
+- Le nerf sciatique
+- Le nerf glutéal supérieur
+= Les adducteurs sont surtout innervés par le nerf obturateur ; le pectiné par le nerf fémoral.
+? D'où naît le sartorius ?
++ De l'épine iliaque antéro-supérieure
+- De l'épine iliaque antéro-inférieure
+- De la tubérosité ischiatique
+- Du pubis
+= Il fléchit la hanche et le genou et appartient à la patte d'oie.
+
+@ l5262e6190e Tableau myologie du membre inférieur
+? Où s'insère distalement le biceps fémoral ?
++ Sur la tête de la fibula
+- Sur la face médiale du tibia
+- Sur la patella
+- Sur le calcanéus
+= Il fléchit le genou et le tourne en rotation latérale.
+? Quel ischio-jambier a trois tendons terminaux (direct, réfléchi, récurrent) ?
++ Le semi-membraneux
+- Le semi-tendineux
+- Le biceps fémoral
+- Le gracile
+= Il fléchit le genou et le tourne en rotation médiale.
+? Quel nerf innerve les ischio-jambiers ?
++ Le nerf sciatique
+- Le nerf fémoral
+- Le nerf obturateur
+- Le nerf glutéal supérieur
+= Racines L5-S1-S2.
+? Quelle est l'action du tenseur du fascia lata au genou ?
++ La rotation latérale du genou
+- La flexion pure
+- La rotation médiale du genou
+- Aucune action
+= À la hanche : flexion, abduction et rotation médiale.
+? Où se termine le carré fémoral ?
++ Sur la face postérieure du grand trochanter
+- Sur le petit trochanter
+- Sur la ligne âpre
+- Sur la patella
+= Il naît de la face latérale de l'ischion ; il est rotateur latéral.
+? Quelle est l'action du semi-tendineux ?
++ Flexion et rotation médiale du genou, légère extension de hanche
+- Extension du genou
+- Rotation latérale du genou
+- Abduction de hanche
+= Il appartient à la patte d'oie.
+
+@ lbddeccafd6 Les muscles de la tête et du cou
+? Quelle est l'action du SCM en contraction unilatérale ?
++ Rotation de la tête du côté opposé et inclinaison homolatérale
+- Rotation homolatérale et extension
+- Élévation de l'épaule
+- Ouverture de la bouche
+= En contraction bilatérale, il fléchit la tête et le cou.
+? Quelle innervation a le sterno-cléido-mastoïdien selon le cours ?
++ Le plexus cervical (C2-C3)
+- Le nerf facial
+- Le nerf phrénique
+- Le plexus brachial
+= Il peut être inspirateur accessoire (tétraplégie).
+? Où se terminent les scalènes antérieur et moyen ?
++ Sur la face supérieure de la 1re côte
+- Sur la clavicule
+- Sur le sternum
+- Sur l'occipital
+= Le scalène postérieur se termine sur la 2e côte.
+? Quelle est l'action bilatérale des scalènes ?
++ Flexion du rachis cervical, et inspiration accessoire si le rachis est fixé
+- Extension de la tête
+- Rotation de la tête
+- Élévation de la mandibule
+= En unilatéral : inclinaison homolatérale et rotation controlatérale.
+? Quel muscle a un rôle important dans la statique du cou qu'il rigidifie ?
++ Le long du cou
+- Le trapèze moyen
+- Le grand dorsal
+- Le deltoïde
+= En bilatéral, il redresse la lordose cervicale.
+? D'où naît le grand droit postérieur de la tête ?
++ Du processus épineux de l'axis
+- De l'atlas
+- De la 1re côte
+- Du sternum
+= Il se termine sur la ligne nuchale inférieure.
+
+@ l5f811f5a1c Les muscles de l'abdomen
+? Quels nerfs innervent le droit de l'abdomen ?
++ Les six derniers nerfs intercostaux (T7 à T12)
+- Le nerf phrénique
+- Le nerf fémoral
+- Les nerfs C5-C6
+= Il naît des 5e, 6e et 7e cartilages costaux.
+? Point fixe au bassin, quelle est l'action du droit de l'abdomen ?
++ Flexion du tronc avec effacement de la lordose lombaire
+- Extension du tronc
+- Inclinaison latérale pure
+- Rotation du bassin
+= Point fixe au thorax, il rapproche le bassin du thorax (rétroversion).
+? Quel muscle constitue à lui seul une véritable sangle abdominale ?
++ Le transverse de l'abdomen
+- Le droit de l'abdomen
+- L'oblique externe
+- Le carré des lombes
+= Il soutient les viscères et se contracte lors de l'expiration forcée.
+? De quel muscle le transverse de l'abdomen est-il l'antagoniste direct ?
++ Du diaphragme
+- Du droit de l'abdomen
+- Du grand dorsal
+- Du psoas
+= Il augmente la pression abdominale et refoule le diaphragme vers le haut.
+? Quel nerf innerve le diaphragme ?
++ Le nerf phrénique (C3-C4-C5)
+- Les nerfs intercostaux
+- Le nerf vague
+- Le nerf ilio-inguinal
+= Il converge vers un centre tendineux.
+? Comment le diaphragme agrandit-il le thorax ?
++ Dans les trois diamètres : vertical, transversal et antéro-postérieur
+- Uniquement dans le diamètre vertical
+- En abaissant les côtes
+- Il ne modifie pas le thorax
+= Il abaisse le centre tendineux et élève les côtes.
+? Quelle est l'action des muscles intercostaux internes ?
++ Expiratrice
+- Inspiratrice
+- Ils fléchissent le tronc
+- Ils n'ont aucune action
+= Les intercostaux externes sont inspirateurs.
+? Quelle est l'action unilatérale de l'oblique externe droit ?
++ Flexion du tronc, inclinaison homolatérale et rotation du tronc vers le côté opposé
+- Extension du tronc
+- Rotation homolatérale pure
+- Élévation de l'épaule
+= En bilatéral, il fléchit le tronc avec le droit de l'abdomen.
