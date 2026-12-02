@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 WEB = os.path.join(ROOT, 'web')
 SHELL_DIRS = ['lib', 'fonts', 'icons']
-SHELL_FILES = ['index.html', 'styles.css', 'app.js', 'config.js', 'sw.js', 'manifest.webmanifest']
+SHELL_FILES = ['index.html', 'styles.css', 'app.js', 'i18n.js', 'config.js', 'sw.js', 'manifest.webmanifest']
 SKIP = {'cours', 'livres', 'app'}
 
 
@@ -47,8 +47,9 @@ def main():
     a = ap.parse_args()
     site = a.site if a.site.endswith('/') else a.site + '/'
     sys.path.insert(0, HERE)
-    import build_catalog
+    import build_catalog, build_qcm
     build_catalog.main()
+    build_qcm.main()
     version = shell_hash()
     for f in ('config.js', 'sw.js'):
         stamp(os.path.join(WEB, f), version, site)

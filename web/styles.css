@@ -199,3 +199,24 @@ details.modd .lessons{border:0;border-radius:0;padding:0}
 .tabs button.on{color:var(--ink);font-weight:700}
 .tabs button.on svg{stroke:var(--cy)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:500;white-space:normal}.stack td:first-child{padding-inline-start:0}.stack td:first-child::before{display:none}.stack td:empty{display:none}}
+/* language picker */
+.topr{display:flex;align-items:center;gap:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.langsel select{width:auto;min-height:32px;padding:2px 8px;font-size:13px;font-weight:700;border-radius:99px;border:1.5px solid var(--line);background:var(--bg)}
+.langs{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 10px}
+.langs button{min-height:40px;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer}
+.langs button.on{border-color:var(--cy);color:var(--cy)}
+.noyear .langsel{display:none}
+/* QCM: scope, counts, set size */
+.scope2{display:grid;gap:8px}
+.qcount{margin:10px 0 0;font-size:14px;color:var(--mute)}
+.qnote{margin:10px 0 0;font-size:14px;border-inline-start:3px solid var(--pk);padding-inline-start:10px}
+.sizes{display:flex;gap:8px;margin-top:8px}
+.sizes button{flex:1;min-height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer}
+.sizes button.on{border-color:var(--cy);color:var(--cy)}
+.qtag{display:inline-block;font-size:11px;font-weight:700;border-radius:5px;padding:1px 6px;margin-inline-start:6px;border:1px solid var(--line);color:var(--mute)}
+.qtag.n{border-color:var(--pk);color:var(--pk)}
+.qcmcard{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.qcmcard .btn{margin-top:0}
+.brand{white-space:nowrap}
+@media (max-width:420px){.top{gap:6px;padding-inline:12px}.brand{font-size:15px;gap:6px}.topr{gap:5px}.topl{gap:6px}.pill{padding:3px 8px;font-size:12px}.yr{padding:3px 9px;font-size:12px}.langsel select{padding:2px 4px;font-size:12px}}

@@ -2,7 +2,7 @@
    Lessons (PDF) and content (catalog/fiches) are saved by the app in their own caches. */
 const V = "__APP_VERSION__";
 const SHELL = "kine-shell-" + V;
-const FILES = ["./", "index.html", "styles.css", "app.js", "config.js", "manifest.webmanifest",
+const FILES = ["./", "index.html", "styles.css", "app.js", "config.js", "i18n.js", "manifest.webmanifest",
   "lib/pdf.min.js", "lib/pdf.worker.min.js",
   "fonts/readex-pro-arabic-400-normal.woff2", "fonts/readex-pro-arabic-700-normal.woff2",
   "fonts/readex-pro-latin-400-normal.woff2", "fonts/readex-pro-latin-700-normal.woff2",

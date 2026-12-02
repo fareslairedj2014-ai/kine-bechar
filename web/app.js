@@ -10,6 +10,23 @@ const abs=p=>new URL(lp(p),BASE).href;
 const mb=b=>b<1048576?(b/1048576).toFixed(1).replace(/^0\.0$/,"0.1")+" MB":Math.round(b/1048576)+" MB";
 const HAS_CACHE="caches" in window;
 
+/* ---------- saved state + interface language (texts live in i18n.js) ---------- */
+const KEY="kine-bechar-v1";
+let st={year:null,read:{},quiz:{},box:{},err:[],last:null,seen:null,cv:null,lang:null,qs:{},qn:0,qsize:10};
+try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&typeof x==="object")st=Object.assign(st,x)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const I18N=window.KINE_I18N;
+if(!I18N[st.lang])st.lang="ar";
+let T=I18N[st.lang];
+const t=(k,...a)=>{const v=T[k]!==undefined?T[k]:I18N.ar[k];return typeof v==="function"?v(...a):v};
+function applyLang(){T=I18N[st.lang];const h=document.documentElement;h.lang=st.lang;h.dir=T.dir;
+  $$("[data-i18n]").forEach(e=>{e.textContent=t(e.dataset.i18n)});
+  $$("[data-i18n-ph]").forEach(e=>{e.placeholder=t(e.dataset.i18nPh)});
+  $$("[data-i18n-aria]").forEach(e=>{e.setAttribute("aria-label",t(e.dataset.i18nAria))});
+  $$(".arw").forEach(e=>{e.textContent=t("arrow")});
+  $("#lang").value=st.lang;$$("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===st.lang))}
+applyLang();
+
 /* ---------- data: network first, then the copy saved on the phone, then the copy inside the app ---------- */
 const fetchT=(u,ms)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);return fetch(u,{signal:c.signal,cache:"no-store"}).finally(()=>clearTimeout(t))};
 async function loadJSON(name){
@@ -19,7 +36,7 @@ async function loadJSON(name){
   try{const r=await fetch("content/"+name);if(r.ok)return await r.json()}catch(e){}
   return null}
 const [CATD,FICH]=await Promise.all([loadJSON("catalog.json"),loadJSON("fiches.json")]);
-if(!CATD){$("#splash").textContent="ما قدرتش نحمّل الدروس. حل الأبليكاسيون مرة وحدة بالنت.";return}
+if(!CATD){$("#splash").textContent=t("noData");return}
 const MODS=CATD.MODS,CAT=CATD.CAT.slice(),PROG=CATD.PROG||{},BOOKS=CATD.BOOKS||[],L=FICH||[];
 const MI={},MK={};MODS.forEach(m=>{MI[m.id]=m;MK[m.k]=m});
 /* fiches: attach to a lesson (by id) or add as a lesson of their own in their module */
@@ -28,22 +45,34 @@ const FI={};L.forEach(l=>{FI[l.id]=l;const m=MK[l.mod];if(!m)return;l.m=m.id;
 CAT.forEach(c=>{if(FI[c.id])c.f=1});
 const CI={};CAT.forEach(c=>{CI[c.id]=c});
 const modOf=x=>MI[x.m];
-const YN={1:"1re année",2:"2e année",3:"3e année"},YC={1:"cy",2:"pk",3:"ik"};
-const yOf=x=>modOf(x).y,lOfId=id=>FI[id.split("-")[0]];
-const KEY="kine-bechar-v1";
-let st={year:null,read:{},quiz:{},box:{},err:[],last:null,seen:null,cv:null};
-try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&typeof x==="object")st=Object.assign(st,x)}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const YN=new Proxy({},{get:(o,y)=>T.years[y]}),YC={1:"cy",2:"pk",3:"ik"};
+const yOf=x=>modOf(x).y;
 /* new lessons since the last catalog this phone saw */
 const NEW=new Set();
 if(st.seen&&st.cv!==CATD.v){const seen=new Set(st.seen);CAT.forEach(c=>{if(!seen.has(c.id))NEW.add(c.id)})}
 if(st.cv!==CATD.v){st.seen=CAT.map(c=>c.id);st.cv=CATD.v;st.newIds=[...NEW];save()}else if(st.newIds)st.newIds.forEach(i=>NEW.add(i));
 const LY=()=>L.filter(l=>l.m&&yOf(l)===st.year),CY=()=>CAT.filter(c=>yOf(c)===st.year),MY=()=>MODS.filter(m=>m.y===st.year);
-const nD=n=>n+" "+(n===1?"درس":"دروس");
+const nD=n=>n+" "+t("lessonW",n);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const LC="A-Za-zÀ-ÖØ-öø-ÿŒœ0-9",LAT=new RegExp(`[${LC}≥≤±][${LC}≥≤± '’\\-–:%+/°·]*[${LC}%°]|[${LC}]`,"g");
 const bd=s=>{s=String(s);let o="",k=0;s.replace(LAT,(m,i)=>{o+=esc(s.slice(k,i))+"<bdi>"+esc(m)+"</bdi>";k=i+m.length;return m});return o+esc(s.slice(k))};
 const semN=s=>"Semestre "+s.slice(1);
+
+/* ---------- QCM bank: content/qcm/y<N>.json + the fiches' QCM. st.qs[id]=[times seen, last answer ok, order] ---------- */
+async function loadFast(name){const key=new URL("content/"+name,BASE).href;
+  if(HAS_CACHE){try{const r=await (await caches.open("kine-data")).match(key);if(r){const j=await r.json();
+    fetchT(key+"?t="+Date.now(),15000).then(async x=>{if(x.ok)(await caches.open("kine-data")).put(key,x)}).catch(()=>{});return j}}catch(e){}}
+  return loadJSON(name)}
+const QB={},QL={};
+function loadBank(y){if(QB[y])return Promise.resolve(QB[y]);if(QL[y])return QL[y];
+  return QL[y]=loadFast("qcm/y"+y+".json").then(j=>{const Q=[];
+    ((j&&j.Q)||[]).forEach(q=>{if(CI[q.l]&&yOf(CI[q.l])===y)Q.push(q)});
+    L.forEach(l=>{if(l.m&&yOf(l)===y)l.Q.forEach((q,i)=>Q.push({i:l.id+"-q"+i,l:l.id,q:q.q,o:q.o,a:q.a,e:q.e}))});
+    const byL={};Q.forEach(q=>{(byL[q.l]=byL[q.l]||[]).push(q)});return QB[y]={Q,byL}})}
+const bank=()=>QB[st.year];
+const nq=id=>{const b=bank();return b&&b.byL[id]?b.byL[id].length:0};
+/* older versions kept mistakes in st.err */
+if(st.err&&st.err.length){st.err.forEach(id=>{if(!st.qs[id])st.qs[id]=[1,0,0]});st.err=[];save()}
 
 /* ---------- offline files (Cache Storage) ---------- */
 const PDFC="kine-pdf";let DL=new Set();
@@ -54,7 +83,7 @@ const lesDL=c=>c.p.length>0&&c.p.every(x=>isDL(x[0]));
 const sizeOf=ls=>ls.reduce((a,c)=>a+c.p.reduce((b,x)=>b+x[2],0),0);
 const missing=ls=>ls.flatMap(c=>c.p).filter(x=>!isDL(x[0]));
 let job=null;
-async function download(files,label){if(!HAS_CACHE||job)return;if(!navigator.onLine){alertBox("ما كاينش نت دروك. التحميل يحتاج النت، ومن بعد كلشي يخدم بلا نت.");return}
+async function download(files,label){if(!HAS_CACHE||job)return;if(!navigator.onLine){alertBox(t("noNet"));return}
   try{if(navigator.storage&&navigator.storage.persist)await navigator.storage.persist()}catch(e){}
   const c=await caches.open(PDFC),tot=files.reduce((a,x)=>a+x[2],0);let done=0,n=0;job={stop:false};
   $("#prog").hidden=false;$("#prog-t").textContent=label;
@@ -64,14 +93,14 @@ async function download(files,label){if(!HAS_CACHE||job)return;if(!navigator.onL
     try{const r=await fetch(u);if(!r.ok)throw 0;await c.put(u,r);DL.add(u)}catch(e){fails++}
     n++;done+=x[2];upd()}
   const stopped=job.stop;job=null;$("#prog").hidden=true;
-  if(fails)alertBox(fails+" ملفات ما تحمّلوش. عاود كي يكون النت مليح.");else if(!stopped)toast("✓ "+label+": كمّل التحميل");
+  if(fails)alertBox(t("dlFails",fails));else if(!stopped)toast(t("dlDone",label));
   rerender()}
 $("#prog-x").addEventListener("click",()=>{if(job)job.stop=true});
 async function removeFiles(files){if(!HAS_CACHE)return;const c=await caches.open(PDFC);for(const x of files){const u=abs(x[0]);await c.delete(u);DL.delete(u)}rerender()}
 function toast(t){$("#upd-t").textContent=t;$("#upd-b").hidden=true;$("#upd").hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>{$("#upd").hidden=true;$("#upd-b").hidden=false},3500)}
 function alertBox(t){toast(t)}
 const dlBtn=(ls,label)=>{const all=ls.flatMap(c=>c.p);if(!all.length||!HAS_CACHE)return"";const miss=missing(ls),sz=miss.reduce((a,x)=>a+x[2],0);
-  return miss.length?`<button class="dlbtn" type="button" data-dl="${esc(label)}">حمّل للقراية بلا نت · <bdi>${mb(sz)}</bdi></button>`:`<span class="dlbtn done">✓ متوفر بلا نت</span><button class="dlbtn del" type="button" data-rm="${esc(label)}">مسح</button>`};
+  return miss.length?`<button class="dlbtn" type="button" data-dl="${esc(label)}">${t("dlBtn")} · <bdi>${mb(sz)}</bdi></button>`:`<span class="dlbtn done">${t("dlHave")}</span><button class="dlbtn del" type="button" data-rm="${esc(label)}">${t("remove")}</button>`};
 const GROUPS={};const grp=(key,ls)=>{GROUPS[key]=ls;return key};
 
 /* ---------- search (offline): fiche sections + every lesson title ---------- */
@@ -79,8 +108,8 @@ const STOP=new Set("le la les de du des et en un une au aux est que qui pour par
 const norm=s=>String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const flat=s=>s.k==="p"?s.v:s.k==="ul"?s.v.join(" · "):s.v.c.join(" | ")+" · "+s.v.r.map(r=>r.join(" | ")).join(" · ");
 const IDX=[];
-L.forEach(l=>{if(!l.m)return;IDX.push({id:l.id,x:l,tt:l.t,h:"الخلاصة",i:null,t:l.sum});l.S.forEach((s,i)=>IDX.push({id:l.id,x:l,tt:l.t,h:s.h,i,t:flat(s)}))});
-CAT.forEach(c=>{if(!c.f)IDX.push({id:c.id,x:c,tt:c.t,h:"عنوان الدرس",i:null,t:c.t+" · "+modOf(c).n+(c.ch?" · "+c.ch:""),ti:1})});
+L.forEach(l=>{if(!l.m)return;IDX.push({id:l.id,x:l,tt:l.t,h:"",hs:1,i:null,t:l.sum});l.S.forEach((s,i)=>IDX.push({id:l.id,x:l,tt:l.t,h:s.h,i,t:flat(s)}))});
+CAT.forEach(c=>{if(!c.f)IDX.push({id:c.id,x:c,tt:c.t,h:"",i:null,t:c.t+" · "+modOf(c).n+(c.ch?" · "+c.ch:""),ti:1})});
 IDX.forEach(e=>{e.n=norm(e.tt+" "+e.h+" "+e.t);e.tn=norm(e.t);e.lt=norm(e.tt);e.hn=norm(e.h)});
 const toks=q=>norm(q).split(/[^a-z0-9؀-ۿ]+/).filter(w=>w.length>1&&!STOP.has(w));
 function search(q,k,all){const T=toks(q);if(!T.length)return[];
@@ -88,11 +117,11 @@ function search(q,k,all){const T=toks(q);if(!T.length)return[];
     .filter(x=>x.sc>.5).sort((a,b)=>b.sc-a.sc).slice(0,k).map(x=>x.e)}
 function snip(e,q){let p=-1;for(const w of toks(q)){p=e.tn.indexOf(w);if(p>-1)break}
   const a=Math.max(0,p-60);return(a?"…":"")+e.t.slice(a,a+170)+(a+170<e.t.length?"…":"")}
-const resHTML=(e,q)=>`<button class="res" type="button" data-l="${esc(e.id)}" data-s="${e.i==null?"":e.i}"><span class="tape ${modOf(e.x).c} sm" lang="fr" dir="ltr">${esc(e.tt)}</span><b dir="auto">${e.ti?"عنوان الدرس · <bdi>"+esc(YN[yOf(e.x)])+"</bdi>":esc(e.h)}</b><span class="snip" dir="auto">${esc(e.ti?e.t:snip(e,q))}</span></button>`;
+const resHTML=(e,q)=>`<button class="res" type="button" data-l="${esc(e.id)}" data-s="${e.i==null?"":e.i}"><span class="tape ${modOf(e.x).c} sm" lang="fr" dir="ltr">${esc(e.tt)}</span><b dir="auto">${e.ti?t("lessonTitle")+" · <bdi>"+esc(YN[yOf(e.x)])+"</bdi>":e.hs?t("summary"):esc(e.h)}</b><span class="snip" dir="auto">${esc(e.ti?e.t:snip(e,q))}</span></button>`;
 
 /* ---------- routing ---------- */
 const VIEWS=["annee","home","cours","lesson","rev","books","agent"];
-function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);$("#yr").textContent=st.year?YN[st.year]+" ▾":"";
+function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);$("#yr").textContent=st.year?YN[st.year]+" ▾":"";$("#langs").hidden=!!st.year&&v!=="annee";
   $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));window.scrollTo(0,0)}
 let pendingSec=null,curView="home";
 function route(){const h=location.hash.slice(1)||"home";
@@ -116,51 +145,57 @@ document.addEventListener("click",e=>{
   const pb=e.target.closest("[data-pdf]");if(pb){e.preventDefault();openPdf(pb.dataset.pdf,pb.dataset.t);return}
   const d=e.target.closest("[data-dl]");if(d){const ls=GROUPS[d.dataset.dl];if(ls)download(missing(ls),d.dataset.dl.split("|")[0]);return}
   const r=e.target.closest("[data-rm]");if(r){const ls=GROUPS[r.dataset.rm];if(ls&&confirmRm(r))removeFiles(ls.flatMap(c=>c.p));return}});
-function confirmRm(btn){if(btn.dataset.sure)return true;btn.dataset.sure=1;btn.textContent="متأكد؟ اضغط مرة أخرى";setTimeout(()=>{if(btn.isConnected){delete btn.dataset.sure;btn.textContent="مسح"}},3000);return false}
+function confirmRm(btn){if(btn.dataset.sure)return true;btn.dataset.sure=1;btn.textContent=t("sure");setTimeout(()=>{if(btn.isConnected){delete btn.dataset.sure;btn.textContent=t("remove")}},3000);return false}
 
 /* ---------- years ---------- */
 function renderYears(){$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter(c=>yOf(c)===y),f=L.filter(l=>l.m&&yOf(l)===y).length,ms=MODS.filter(m=>m.y===y).length;
   return `<button class="year${st.year===y?" on":""}" type="button" data-y="${y}"><span class="tape ${YC[y]}" lang="fr" dir="ltr">${YN[y]}</span><b lang="fr" dir="ltr">Kinésithérapie</b><span class="m">${nD(ls.length)} · <bdi>${ms} modules</bdi> · <bdi>${mb(sizeOf(ls))}</bdi>${f?` · <bdi>${f} fiches</bdi>`:""}</span></button>`}).join("")}
-$("#years").addEventListener("click",e=>{const b=e.target.closest("[data-y]");if(!b)return;st.year=+b.dataset.y;save();run=null;go("home")});
+$("#years").addEventListener("click",e=>{const b=e.target.closest("[data-y]");if(!b)return;st.year=+b.dataset.y;save();run=null;loadBank(st.year).then(()=>rerender());go("home")});
+function setLang(l){if(!I18N[l]||l===st.lang)return;st.lang=l;save();applyLang();route();netPill();if(curView!=="agent")agentStatus()}
+$("#lang").addEventListener("change",e=>setLang(e.target.value));
+$("#langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b)setLang(b.dataset.lang)});
 $("#yr").addEventListener("click",()=>go("annee"));
 
 /* ---------- lists ---------- */
 const row=c=>{const f=!!FI[c.id],off=lesDL(c);const sz=c.p.reduce((a,x)=>a+x[2],0);
-  return `<li><a href="#l-${esc(c.id)}"><span class="dot${st.read[c.id]?" ok":""}" aria-hidden="true"></span><span lang="fr" dir="ltr" style="text-align:start">${esc(c.t)}${NEW.has(c.id)?'<span class="newb">جديد</span>':""}</span><span class="cnt">${f?'<span class="ok-b">Fiche ✓</span>'+(FI[c.id].Q.length?` · <bdi>${FI[c.id].Q.length} QCM</bdi>`:""):""}${c.p.length?(f?" · ":"")+`<bdi>PDF · ${mb(sz)}</bdi>`+(off?' · <span class="off">بلا نت ✓</span>':""):""}</span></a></li>`};
-function stats(){const ly=LY(),nRead=ly.filter(l=>st.read[l.id]).length;let ok=0,n=0;ly.forEach(l=>{const q=st.quiz[l.id];if(q){ok+=q.ok;n+=q.n}});
-  const ids=ly.flatMap(l=>l.C.map((c,i)=>l.id+"-c"+i));return{nRead,pct:n?Math.round(ok/n*100):null,known:ids.filter(id=>(st.box[id]||0)>=3).length,tc:ids.length}}
+  return `<li><a href="#l-${esc(c.id)}"><span class="dot${st.read[c.id]?" ok":""}" aria-hidden="true"></span><span lang="fr" dir="ltr" style="text-align:start">${esc(c.t)}${NEW.has(c.id)?'<span class="newb">'+t("newB")+'</span>':""}</span><span class="cnt">${f?'<span class="ok-b">Fiche ✓</span>':""}${nq(c.id)?(f?" · ":"")+`<bdi>${nq(c.id)} QCM</bdi>`:""}${c.p.length?(f||nq(c.id)?" · ":"")+`<bdi>PDF · ${mb(sz)}</bdi>`+(off?' · <span class="off">'+t("offOk")+'</span>':""):""}</span></a></li>`};
+function stats(){const cy=CY(),nRead=cy.filter(c=>st.read[c.id]).length;let ok=0,n=0;cy.forEach(c=>{const q=st.quiz[c.id];if(q){ok+=q.ok;n+=q.n}});
+  const b=bank(),tq=b?b.Q.length:0,done=b?b.Q.filter(q=>st.qs[q.i]).length:0;return{nRead,nl:cy.length,pct:n?Math.round(ok/n*100):null,done,tq}}
 async function storeInfo(){const el=$("#home-store");if(!HAS_CACHE){el.hidden=true;return}
   const cy=CY(),files=cy.flatMap(c=>c.p),have=files.filter(x=>isDL(x[0])),hs=have.reduce((a,x)=>a+x[2],0),ts=files.reduce((a,x)=>a+x[2],0);
-  let free="";try{if(navigator.storage&&navigator.storage.estimate){const e=await navigator.storage.estimate();if(e.quota)free=` · المساحة المتوفرة للأبليكاسيون: <bdi>${mb(Math.max(0,e.quota-e.usage))}</bdi>`}}catch(e){}
-  el.innerHTML=`<b>بلا نت</b><div class="mute">متوفر في هاد التلفون: <bdi>${have.length}/${files.length}</bdi> ملف (<bdi>${mb(hs)}</bdi> من <bdi>${mb(ts)}</bdi>)${free}</div><div class="dlbar" style="margin:8px 0 0">${dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy))}</div>`}
+  let free="";try{if(navigator.storage&&navigator.storage.estimate){const e=await navigator.storage.estimate();if(e.quota)free=` · ${t("freeSpace")}: <bdi>${mb(Math.max(0,e.quota-e.usage))}</bdi>`}}catch(e){}
+  el.innerHTML=`<b>${t("offline")}</b><div class="mute">${t("onPhone",have.length,files.length,mb(hs),mb(ts))}${free}</div><div class="dlbar" style="margin:8px 0 0">${dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy))}</div>`}
 function renderHome(){const ly=LY(),cy=CY(),s=stats(),last=CI[st.last]&&yOf(CI[st.last])===st.year?CI[st.last]:null,c=last||ly[0]||cy[0];
-  $("#home-stats").innerHTML=`<div class="stat"><b>${s.nRead}<small>/${ly.length}</small></b><span>fiches قريتهم</span></div><div class="stat"><b>${s.pct==null?"—":s.pct+"%"}</b><span>أجوبة صحيحة</span></div><div class="stat"><b>${s.known}<small>/${s.tc}</small></b><span>بطاقات حافظهم</span></div>`;
+  $("#home-stats").innerHTML=`<div class="stat"><b>${s.nRead}<small>/${s.nl}</small></b><span>${t("stRead")}</span></div><div class="stat"><b>${s.pct==null?"—":s.pct+"%"}</b><span>${t("stOk")}</span></div><div class="stat"><b>${s.done}<small>/${s.tq}</small></b><span>${t("stDone")}</span></div>`;
+  const b=bank(),un=b?b.Q.filter(q=>!st.qs[q.i]).length:0;
+  $("#home-qcm").innerHTML=b&&b.Q.length?`<div class="card2 qcmcard"><b>${un?t("qcmWaiting",un):t("qcmAllDone")}</b><button class="btn pri" type="button" id="b-qcm">${t("qcmStart")}</button></div>`:"";
   const nw=cy.filter(x=>NEW.has(x.id));
-  $("#home-new").innerHTML=nw.length?`<div class="card2"><b>${nD(nw.length)} جداد تزادو</b><ul class="lessons" style="margin-top:8px">${nw.slice(0,5).map(row).join("")}</ul></div>`:"";
+  $("#home-new").innerHTML=nw.length?`<div class="card2"><b>${t("newLessons",nw.length)}</b><ul class="lessons" style="margin-top:8px">${nw.slice(0,5).map(row).join("")}</ul></div>`:"";
   if(!c)$("#home-cont").innerHTML="";
-  else{const m=modOf(c);$("#home-cont").innerHTML=`<a class="cont" href="#l-${esc(c.id)}"><span class="tape ${m.c} sm" lang="fr" dir="ltr">${esc(m.n)}</span><b lang="fr" dir="ltr">${esc(c.t)}</b><span class="mute">${last?"كمّل من وين حبست":"ابدا من هنا"}</span></a>`}
-  $("#home-mods").innerHTML=(ly.length?`<ul class="lessons">${ly.map(l=>row(CI[l.id])).join("")}</ul>`:`<div class="empty"><b>مازال ما كاينش fiches في <bdi>${YN[st.year]}</bdi></b><p class="mute">بصح كامل الدروس تاع العام راهم في «الدروس».</p></div>`)
-    +`<a class="more" href="#cours">كامل الدروس تاع العام: ${nD(cy.length)}</a>`;
+  else{const m=modOf(c);$("#home-cont").innerHTML=`<a class="cont" href="#l-${esc(c.id)}"><span class="tape ${m.c} sm" lang="fr" dir="ltr">${esc(m.n)}</span><b lang="fr" dir="ltr">${esc(c.t)}</b><span class="mute">${last?t("cont"):t("start")}</span></a>`}
+  $("#home-fsect").hidden=!ly.length;
+  $("#home-mods").innerHTML=(ly.length?`<ul class="lessons">${ly.map(l=>row(CI[l.id])).join("")}</ul>`:"")
+    +`<a class="more" href="#cours">${t("allLessons")}: ${nD(cy.length)}</a>`;
   installCard();storeInfo()}
 function renderCours(){const cy=CY(),f=LY().length;
-  $("#cours-sub").innerHTML=`<bdi>${YN[st.year]}</bdi> · ${nD(cy.length)} · <bdi>${f} fiches</bdi>`;
+  const b=bank();$("#cours-sub").innerHTML=`<bdi>${YN[st.year]}</bdi> · ${nD(cy.length)}${f?` · <bdi>${f} fiches</bdi>`:""}${b&&b.Q.length?` · <bdi>${b.Q.length} QCM</bdi>`:""}`;
   $("#cours-dl").innerHTML=dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy));
   const sems=[...new Set(MY().map(m=>m.s))];
-  $("#cours-mods").innerHTML=sems.map(s=>{const k=st.year+"-"+s.slice(1);return `<h2 class="semh"><span lang="fr" dir="ltr">${semN(s)}</span>${PROG[k]?`<a href="#pdf" data-pdf="${esc(PROG[k])}" data-t="Programme ${semN(s)}">البرنامج</a>`:""}</h2>`
-    +MY().filter(m=>m.s===s).map(m=>{const ls=CAT.filter(c=>c.m===m.id),nf=ls.filter(c=>FI[c.id]).length,chs=[...new Set(ls.map(c=>c.ch))],open=ls.some(c=>c.id===st.last),nn=ls.filter(c=>NEW.has(c.id)).length,off=ls.filter(c=>c.p.length).every(lesDL)&&ls.some(c=>c.p.length);
-      return `<details class="modd" data-m="${m.id}"${open?" open":""}><summary><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)}</span><span class="cnt">${nD(ls.length)}${nf?` · <bdi>${nf} fiche${nf>1?"s":""}</bdi> ✓`:""}${nn?` · <span class="newb">${nn} جديد</span>`:""}${off?' · <span class="off">بلا نت ✓</span>':""}</span></summary><div class="dlbar" style="padding-top:10px">${dlBtn(ls,grp(m.n+"|"+m.id,ls))}</div>${chs.map(ch=>(ch?`<div class="chh" lang="fr" dir="ltr">${esc(ch)}</div>`:"")+`<ul class="lessons">${ls.filter(c=>c.ch===ch).map(row).join("")}</ul>`).join("")}</details>`}).join("")}).join("");
+  $("#cours-mods").innerHTML=sems.map(s=>{const k=st.year+"-"+s.slice(1);return `<h2 class="semh"><span lang="fr" dir="ltr">${semN(s)}</span>${PROG[k]?`<a href="#pdf" data-pdf="${esc(PROG[k])}" data-t="Programme ${semN(s)}">${t("prog")}</a>`:""}</h2>`
+    +MY().filter(m=>m.s===s).map(m=>{const ls=CAT.filter(c=>c.m===m.id),nf=ls.filter(c=>FI[c.id]).length,chs=[...new Set(ls.map(c=>c.ch))],open=ls.some(c=>c.id===st.last),nn=ls.filter(c=>NEW.has(c.id)).length,nqm=ls.reduce((a,c)=>a+nq(c.id),0),off=ls.filter(c=>c.p.length).every(lesDL)&&ls.some(c=>c.p.length);
+      return `<details class="modd" data-m="${m.id}"${open?" open":""}><summary><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)}</span><span class="cnt">${nD(ls.length)}${nf?` · <bdi>${nf} fiche${nf>1?"s":""}</bdi> ✓`:""}${nn?` · <span class="newb">${nn} ${t("newB")}</span>`:""}${nqm?` · <bdi>${nqm} QCM</bdi>`:""}${off?' · <span class="off">'+t("offOk")+'</span>':""}</span></summary><div class="dlbar" style="padding-top:10px">${dlBtn(ls,grp(m.n+"|"+m.id,ls))}</div>${chs.map(ch=>(ch?`<div class="chh" lang="fr" dir="ltr">${esc(ch)}</div>`:"")+`<ul class="lessons">${ls.filter(c=>c.ch===ch).map(row).join("")}</ul>`).join("")}</details>`}).join("")}).join("");
   doSearch()}
 function doSearch(){const q=$("#q").value.trim(),box=$("#results");
   if(q.length<2){box.hidden=true;box.innerHTML="";$("#cours-mods").hidden=false;return}
   let r=search(q,10),other=false;if(!r.length){r=search(q,10,true);other=r.length>0}box.hidden=false;$("#cours-mods").hidden=true;
-  box.innerHTML=r.length?(other?`<p class="mute">ما لقيت والو في <bdi>${YN[st.year]}</bdi>. هادو من أعوام أخرى:</p>`:"")+r.map(e=>resHTML(e,q)).join(""):`<p class="mute">ما لقيت والو على «${esc(q)}».</p>`}
+  box.innerHTML=r.length?(other?`<p class="mute">${t("otherYears",YN[st.year])}</p>`:"")+r.map(e=>resHTML(e,q)).join(""):`<p class="mute">${t("noResults",esc(q))}</p>`}
 $("#q").addEventListener("input",doSearch);
 
 /* ---------- lesson ---------- */
-const srcBtns=c=>c.p.map((x,i,a)=>{const lab=x[1]==="schémas"?"Schémas":"حل الدرس";const k=a.filter(y=>y[1]===x[1]).length>1?" "+(a.slice(0,i+1).filter(y=>y[1]===x[1]).length):"";
-  return `<button type="button" data-pdf="${esc(x[0])}" data-t="${esc(c.t)}"><span>${lab}${k}</span><small><bdi>PDF · ${mb(x[2])}${isDL(x[0])?" · بلا نت ✓":""}</bdi></small></button>`}).join("");
+const srcBtns=c=>c.p.map((x,i,a)=>{const lab=x[1]==="schémas"?"Schémas":t("openLesson");const k=a.filter(y=>y[1]===x[1]).length>1?" "+(a.slice(0,i+1).filter(y=>y[1]===x[1]).length):"";
+  return `<button type="button" data-pdf="${esc(x[0])}" data-t="${esc(c.t)}"><span>${lab}${k}</span><small><bdi>PDF · ${mb(x[2])}</bdi>${isDL(x[0])?" · "+t("offOk"):""}</small></button>`}).join("");
 function secHTML(s,i){const ar=/[؀-ۿ]/,E=s.ar?bd:esc;
-  const badge=s.x==="add"?'<span class="badge add">+ إضافة، ماشي من الدرس</span>':s.x==="warn"?'<span class="badge warn">! تحقق مع الأستاذ</span>':"";
+  const badge=s.x==="add"?`<span class="badge add">${t("extra")}</span>`:s.x==="warn"?`<span class="badge warn">${t("warn")}</span>`:"";
   let body;
   if(s.k==="p")body=`<p>${E(s.v)}</p>`;
   else if(s.k==="ul")body=`<ul>${s.v.map(x=>`<li>${E(x)}</li>`).join("")}</ul>`;
@@ -168,56 +203,90 @@ function secHTML(s,i){const ar=/[؀-ۿ]/,E=s.ar?bd:esc;
   return `<section class="sec ${s.x||""}" id="s-${i}">${badge}<h2 ${ar.test(s.h)?'dir="rtl"':'lang="fr" dir="ltr"'}>${esc(s.h)}</h2><div ${s.ar?'lang="ar" dir="rtl"':'lang="fr" dir="ltr"'}>${body}</div></section>`}
 function renderLesson(id){const c=CI[id],l=FI[id],m=modOf(c);st.last=id;save();
   if(NEW.delete(id)){st.newIds=[...NEW];save()}
-  const head=`<a class="back" href="#cours">→ الدروس</a><div class="lh"><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)} · ${m.s}</span><h1 lang="fr" dir="ltr">${esc(c.t)}</h1><p class="mute" lang="fr" dir="ltr">${esc([c.ch,l&&l.prof,l&&l.origin].filter(Boolean).join(" · "))}</p></div>`;
+  const head=`<a class="back" href="#cours">${t("arrow")} ${t("tabCours")}</a><div class="lh"><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)} · ${m.s}</span><h1 lang="fr" dir="ltr">${esc(c.t)}</h1><p class="mute" lang="fr" dir="ltr">${esc([c.ch,l&&l.prof,l&&l.origin].filter(Boolean).join(" · "))}</p></div>`;
   $("#lesson").dataset.id=id;
   const files=c.p.length?`<div class="srcs">${srcBtns(c)}</div><div class="dlbar" style="margin-top:10px">${dlBtn([c],grp(c.t+"|"+c.id,[c]))}</div>`:"";
-  if(!l){$("#lesson").innerHTML=head+`<div class="empty"><b>الدرس الأصلي كامل، بالتصاور</b><p class="mute">يتحل هنا داخل الأبليكاسيون. الـ fiche والـ QCM تاعو مازال ما تحضّروش.</p>${files}</div><div class="acts"><button class="btn pri" type="button" id="b-read">${st.read[id]?"✓ قريتو":"علّمو مقروي"}</button><button class="btn" type="button" data-go="ask">اسأل المساعد</button></div>`;return}
-  $("#lesson").innerHTML=head+`<div class="sum"><b>الخلاصة</b><p>${bd(l.sum)}</p></div>
-  <nav class="chips scroll" aria-label="الأقسام">${l.S.map((s,i)=>`<button type="button" data-s="${i}" dir="auto">${esc(s.h)}</button>`).join("")}</nav>
+  const nQ=nq(id),readB=`<button class="btn pri" type="button" id="b-read">${st.read[id]?t("read"):t("markRead")}</button>`,qB=nQ?`<button class="btn" type="button" data-go="qcm">QCM (${nQ})</button><button class="btn" type="button" data-go="fc">Flashcards</button>`:"",askB=`<button class="btn" type="button" data-go="ask">${t("askAgent")}</button>`;
+  if(!l){$("#lesson").innerHTML=head+`<div class="empty"><b>${t("fullLesson")}</b><p class="mute">${t("opensHere")}${nQ?"":" "+t("noQcmYet")}</p>${files}</div><div class="acts">${readB}${qB}${askB}</div>`;return}
+  $("#lesson").innerHTML=head+`<div class="sum"><b>${t("summary")}</b><p>${bd(l.sum)}</p></div>
+  <nav class="chips scroll" aria-label="${t("sections")}">${l.S.map((s,i)=>`<button type="button" data-s="${i}" dir="auto">${esc(s.h)}</button>`).join("")}</nav>
   ${l.S.map(secHTML).join("")}
   ${files}
-  <div class="acts"><button class="btn pri" id="b-read" type="button">${st.read[id]?"✓ قريتو":"علّمو مقروي"}</button><button class="btn" type="button" data-go="qcm">QCM (${l.Q.length})</button><button class="btn" type="button" data-go="fc">Flashcards (${l.C.length})</button><button class="btn" type="button" data-go="ask">اسأل المساعد</button></div>`}
+  <div class="acts">${readB}${qB}${askB}</div>`}
 $("#lesson").addEventListener("click",e=>{const id=$("#lesson").dataset.id,c=CI[id];if(!c)return;
   const ch=e.target.closest(".chips button");if(ch){const el=$("#s-"+ch.dataset.s);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});return}
-  const br=e.target.closest("#b-read");if(br){st.read[id]=!st.read[id];save();br.textContent=st.read[id]?"✓ قريتو":"علّمو مقروي";return}
+  const br=e.target.closest("#b-read");if(br){st.read[id]=!st.read[id];save();br.textContent=st.read[id]?t("read"):t("markRead");return}
   const g=e.target.closest("[data-go]");if(!g)return;
-  if(g.dataset.go==="ask"){go("agent");const i=$("#ag-in");i.value="اشرحلي درس «"+c.t+"» ("+modOf(c).n+") بالدارجة، وقولي واش يطيح في الامتحان.";setTimeout(()=>i.focus(),80);return}
+  if(g.dataset.go==="ask"){go("agent");const i=$("#ag-in");i.value=t("explainLesson",c.t,modOf(c).n);setTimeout(()=>i.focus(),80);return}
   startRun(g.dataset.go,id)});
 
-/* ---------- revision ---------- */
+/* ---------- revision: QCM without repeats, flashcards, mistakes ---------- */
 let run=null;
-const errY=()=>st.err.filter(id=>{const l=lOfId(id);return l&&l.m&&yOf(l)===st.year});
-function renderRev(){if(run){drawRun();return}const n=errY().length,ly=LY();
-  if(!ly.length){$("#rev").innerHTML=`<h1>المراجعة</h1><div class="empty"><b>مازال ما كاينش fiches في <bdi>${YN[st.year]}</bdi></b><p class="mute">الـ QCM والـ flashcards يتزادو مع كل fiche تتحضّر.</p></div>`;return}
-  $("#rev").innerHTML=`<h1>المراجعة <small class="mute" style="font-size:16px" lang="fr" dir="ltr">${YN[st.year]}</small></h1><label class="lbl" for="scope">واش تحب تراجع؟</label><select id="scope"><option value="all">كامل الـ fiches تاع العام</option>${ly.map(l=>`<option value="${l.id}">${esc(l.t)}</option>`).join("")}</select>
-  <div class="modes"><button class="mode" type="button" data-m="qcm"><b>QCM</b><span>أسئلة بـ 4 اختيارات، والتصحيح مع الشرح</span></button><button class="mode" type="button" data-m="fc"><b>Flashcards</b><span>تقلب البطاقة وتقول عرفتها ولا لا. اللي ما عرفتهاش ترجعلك</span></button><button class="mode" type="button" data-m="err" ${n?"":"disabled"}><b>أخطائي <small>(${n})</small></b><span>${n?"عاود الأسئلة اللي غلطت فيها":"ما عندكش أخطاء محفوظة"}</span></button></div>`}
-function startRun(mode,scope){const ls=scope==="all"?LY():L.filter(l=>l.id===scope);
-  if(mode==="fc"){const items=ls.flatMap(l=>l.C.map((c,i)=>({id:l.id+"-c"+i,f:c[0],b:c[1],lt:l.t})));
-    run={mode,scope,items:shuffle(items).sort((a,b)=>(st.box[a.id]||0)-(st.box[b.id]||0)).slice(0,15),i:0,flip:false,known:0}}
-  else{let items=L.flatMap(l=>l.Q.map((q,i)=>Object.assign({},q,{id:l.id+"-q"+i,lid:l.id,lt:l.t})));
-    items=mode==="err"?items.filter(q=>errY().includes(q.id)):items.filter(q=>ls.some(l=>l.id===q.lid));
-    run={mode,scope,items:shuffle(items).slice(0,10),i:0,score:0,pick:null}}
+const LIN=()=>{const b=bank();if(!b)return[];return CY().filter(c=>b.byL[c.id])};
+function scopePool(sc){const b=bank();if(!b)return[];sc=sc||st.rs||{};
+  if(sc.l&&sc.l!=="all")return b.byL[sc.l]||[];
+  if(sc.m&&sc.m!=="all")return b.Q.filter(q=>CI[q.l].m===sc.m);
+  return b.Q}
+const isErr=q=>{const s=st.qs[q.i];return s&&!s[1]};
+function pickQ(pool,n,mode){const sn=q=>st.qs[q.i];
+  if(mode==="err")return shuffle(pool.filter(isErr)).slice(0,n);
+  let out=shuffle(pool.filter(q=>!sn(q))).slice(0,n);
+  if(out.length<n)out=out.concat(shuffle(pool.filter(isErr)).slice(0,n-out.length));
+  if(out.length<n)out=out.concat(pool.filter(q=>sn(q)&&sn(q)[1]).sort((a,b)=>sn(a)[2]-sn(b)[2]).slice(0,n-out.length));
+  return out}
+function fcPool(sc){sc=sc||st.rs||{};const inS=id=>{const c=CI[id];return c&&yOf(c)===st.year&&(!sc.m||sc.m==="all"||c.m===sc.m)&&(!sc.l||sc.l==="all"||id===sc.l)};
+  const fromF=L.filter(l=>l.m&&inS(l.id)).flatMap(l=>l.C.map((c,i)=>({id:l.id+"-c"+i,f:c[0],b:c[1],lt:l.t})));
+  const fromQ=scopePool(sc).map(q=>({id:q.i+"f",f:q.q,b:q.o[q.a]+(q.e?"\n"+q.e:""),lt:CI[q.l].t}));
+  return fromF.concat(fromQ)}
+function renderRev(){if(run){drawRun();return}const el=$("#rev");
+  if(!bank()){el.innerHTML=`<h1>${t("rev")}</h1><p class="mute">${t("loadingQ")}</p>`;loadBank(st.year).then(()=>{if(curView==="rev"&&!run)renderRev()});return}
+  const b=bank();
+  if(!b.Q.length){el.innerHTML=`<h1>${t("rev")}</h1><div class="empty"><b>${t("noQcm",YN[st.year])}</b><p class="mute">${t("noQcmSub")}</p></div>`;return}
+  const sc=st.rs=st.rs&&st.rs.y===st.year?st.rs:{y:st.year,m:"all",l:"all"};
+  const mods=MY().filter(m=>b.Q.some(q=>CI[q.l].m===m.id));if(sc.m!=="all"&&!mods.some(m=>m.id===sc.m)){sc.m="all";sc.l="all"}
+  const les=sc.m==="all"?[]:LIN().filter(c=>c.m===sc.m);if(sc.l!=="all"&&!les.some(c=>c.id===sc.l))sc.l="all";
+  const pool=scopePool(sc),un=pool.filter(q=>!st.qs[q.i]).length,er=pool.filter(isErr).length,sz=st.qsize||10;
+  const cntQ=f=>b.Q.filter(f).length;
+  el.innerHTML=`<h1>${t("rev")} <small class="mute" style="font-size:16px"><bdi>${YN[st.year]}</bdi></small></h1>
+  <label class="lbl" for="sc-m">${t("revWhat")}</label><div class="scope2"><select id="sc-m"><option value="all">${t("wholeYear")} (${b.Q.length})</option>${mods.map(m=>`<option value="${m.id}"${sc.m===m.id?" selected":""}>${esc(m.n)} (${cntQ(q=>CI[q.l].m===m.id)})</option>`).join("")}</select>
+  ${sc.m==="all"?"":`<select id="sc-l" aria-label="${esc(t("allLessonsOpt"))}"><option value="all">${t("allLessonsOpt")}</option>${les.map(c=>`<option value="${c.id}"${sc.l===c.id?" selected":""}>${esc(c.t)} (${b.byL[c.id].length})</option>`).join("")}</select>`}</div>
+  <p class="qcount">${t("counts",pool.length,un,er)}</p>${un?"":`<p class="qnote">${t("allSeen")}</p>`}
+  <div class="modes"><div class="mode" style="cursor:default"><b>${t("mQcm")}</b><span>${t("mQcmD",sz)}</span><div class="sizes" role="group" aria-label="${esc(t("setSize"))}">${[10,20,40].map(n=>`<button type="button" data-sz="${n}" class="${n===sz?"on":""}">${n}</button>`).join("")}</div><button class="btn pri" type="button" data-m="qcm" style="margin-top:10px">${t("qcmStart")}</button></div>
+  <button class="mode" type="button" data-m="fc"><b>${t("mFc")}</b><span>${t("mFcD")}</span></button>
+  <button class="mode" type="button" data-m="err" ${er?"":"disabled"}><b>${t("mErr")} <small>(${er})</small></b><span>${er?t("mErrD"):t("mErrNone")}</span></button></div>`;
+  save()}
+function startRun(mode,lesson){if(!bank()){loadBank(st.year).then(()=>startRun(mode,lesson));return}
+  if(lesson){const c=CI[lesson];st.rs={y:st.year,m:c.m,l:lesson}}
+  const sc=st.rs||{y:st.year,m:"all",l:"all"};
+  if(mode==="fc"){const items=fcPool(sc);
+    run={mode,items:shuffle(items).sort((a,b)=>(st.box[a.id]||0)-(st.box[b.id]||0)).slice(0,15),i:0,flip:false,known:0}}
+  else{const items=pickQ(scopePool(sc),st.qsize||10,mode).map(q=>Object.assign({},q,{p:shuffle(q.o.map((_,j)=>j)),nw:!st.qs[q.i]}));
+    run={mode,items,i:0,score:0,pick:null}}
   if(!run.items.length)run=null;go("rev")}
 function drawRun(){const r=run,el=$("#rev"),n=r.items.length;
   if(r.i>=n){const s=r.mode==="fc"?r.known:r.score;
-    el.innerHTML=`<div class="end"><b>${s}<small>/${n}</small></b><p>${r.mode==="fc"?"بطاقات عرفتهم في هاد الجولة":s===n?"ممتاز، كامل صحاح":"الأسئلة اللي غلطت فيها راهم في «أخطائي»"}</p></div><div class="two"><button class="btn" type="button" id="r-back">رجوع</button><button class="btn pri" type="button" id="r-again">عاود</button></div>`;return}
-  const top=`<div class="runtop"><button class="link" type="button" id="r-quit">→ رجوع</button><span>${r.i+1} / ${n}</span></div><div class="bar"><i style="width:${r.i/n*100}%"></i></div>`;
+    el.innerHTML=`<div class="end"><b>${s}<small>/${n}</small></b><p>${r.mode==="fc"?t("fcKnown"):s===n?t("perfect"):t("errSaved")}</p></div><div class="two"><button class="btn" type="button" id="r-back">${t("back")}</button><button class="btn pri" type="button" id="r-again">${t("again")}</button></div>`;return}
+  const top=`<div class="runtop"><button class="link" type="button" id="r-quit">${t("arrow")} ${t("back")}</button><span>${r.i+1} / ${n}</span></div><div class="bar"><i style="width:${r.i/n*100}%"></i></div>`;
   if(r.mode==="fc"){const c=r.items[r.i];
-    el.innerHTML=top+`<div class="card"><span class="mute" lang="fr" dir="ltr">${esc(c.lt)}</span><p class="ff" lang="fr" dir="ltr">${esc(c.f)}</p>${r.flip?`<p class="fb" lang="fr" dir="ltr">${esc(c.b)}</p>`:""}</div>`+(r.flip?`<div class="two"><button class="btn no" type="button" data-k="0">ما عرفتهاش</button><button class="btn yes" type="button" data-k="1">عرفتها</button></div>`:`<button class="btn pri wide" type="button" id="r-flip">اقلب البطاقة</button>`);return}
+    el.innerHTML=top+`<div class="card"><span class="mute" lang="fr" dir="ltr">${esc(c.lt)}</span><p class="ff" lang="fr" dir="ltr">${esc(c.f)}</p>${r.flip?`<p class="fb" lang="fr" dir="ltr" style="white-space:pre-line">${esc(c.b)}</p>`:""}</div>`+(r.flip?`<div class="two"><button class="btn no" type="button" data-k="0">${t("dontKnow")}</button><button class="btn yes" type="button" data-k="1">${t("know")}</button></div>`:`<button class="btn pri wide" type="button" id="r-flip">${t("flip")}</button>`);return}
   const q=r.items[r.i],p=r.pick;
-  el.innerHTML=top+`<p class="mute" lang="fr" dir="ltr" style="margin:0">${esc(q.lt)}</p><h2 class="qq" lang="fr" dir="ltr">${esc(q.q)}</h2><div class="opts" lang="fr" dir="ltr">${q.o.map((o,j)=>`<button class="opt${p==null?"":j===q.a?" right":j===p?" wrong":""}" type="button" data-o="${j}"${p==null?"":" disabled"}>${esc(o)}</button>`).join("")}</div>`
-   +(p==null?"":`<div class="fbk${p===q.a?"":" ko"}"><b>${p===q.a?"✓ صحيح":"✗ ماشي هي"}</b><p lang="fr" dir="ltr">${esc(q.e)}</p></div><button class="btn pri wide" type="button" id="r-next">${r.i+1<n?"السؤال التالي":"شوف النتيجة"}</button>`)}
-$("#rev").addEventListener("click",e=>{const t=e.target;
-  const m=t.closest("[data-m]");if(m&&!m.disabled){startRun(m.dataset.m,$("#scope").value);return}
+  el.innerHTML=top+`<p class="mute" style="margin:0"><span lang="fr" dir="ltr">${esc(CI[q.l].t)}</span><span class="qtag${q.nw?" n":""}">${q.nw?t("qNew"):t("qReview")}</span></p><h2 class="qq" lang="fr" dir="ltr">${esc(q.q)}</h2><div class="opts" lang="fr" dir="ltr">${q.p.map(j=>`<button class="opt${p==null?"":j===q.a?" right":j===p?" wrong":""}" type="button" data-o="${j}"${p==null?"":" disabled"}>${esc(q.o[j])}</button>`).join("")}</div>`
+   +(p==null?"":`<div class="fbk${p===q.a?"":" ko"}"><b>${p===q.a?t("right"):t("wrong")}</b>${q.e?`<p lang="fr" dir="ltr">${esc(q.e)}</p>`:""}</div><button class="btn pri wide" type="button" id="r-next">${r.i+1<n?t("next"):t("result")}</button>`)}
+$("#rev").addEventListener("change",e=>{const sc=st.rs;if(!sc)return;
+  if(e.target.id==="sc-m"){sc.m=e.target.value;sc.l="all";renderRev()}
+  if(e.target.id==="sc-l"){sc.l=e.target.value;renderRev()}});
+$("#rev").addEventListener("click",e=>{const tg=e.target;
+  const z=tg.closest("[data-sz]");if(z){st.qsize=+z.dataset.sz;save();renderRev();return}
+  const m=tg.closest("[data-m]");if(m&&!m.disabled){startRun(m.dataset.m);return}
   if(!run)return;const r=run;
-  if(t.closest("#r-quit")||t.closest("#r-back")){run=null;renderRev();return}
-  if(t.closest("#r-again")){startRun(r.mode,r.scope);return}
-  const o=t.closest("[data-o]");if(o&&r.pick==null){const q=r.items[r.i],j=+o.dataset.o,ok=j===q.a;r.pick=j;if(ok)r.score++;
-    const s=st.quiz[q.lid]||(st.quiz[q.lid]={ok:0,n:0});s.n++;if(ok)s.ok++;
-    st.err=st.err.filter(x=>x!==q.id);if(!ok)st.err.push(q.id);save();drawRun();return}
-  if(t.closest("#r-next")){r.i++;r.pick=null;drawRun();window.scrollTo(0,0);return}
-  if(t.closest("#r-flip")){r.flip=true;drawRun();return}
-  const k=t.closest("[data-k]");if(k){const c=r.items[r.i];if(k.dataset.k==="1"){st.box[c.id]=Math.min(4,(st.box[c.id]||0)+1);r.known++}else st.box[c.id]=0;save();r.i++;r.flip=false;drawRun()}});
+  if(tg.closest("#r-quit")||tg.closest("#r-back")){run=null;renderRev();return}
+  if(tg.closest("#r-again")){startRun(r.mode);return}
+  const o=tg.closest("[data-o]");if(o&&r.pick==null){const q=r.items[r.i],j=+o.dataset.o,ok=j===q.a;r.pick=j;if(ok)r.score++;
+    const s=st.quiz[q.l]||(st.quiz[q.l]={ok:0,n:0});s.n++;if(ok)s.ok++;
+    const prev=st.qs[q.i];st.qn=(st.qn||0)+1;st.qs[q.i]=[(prev?prev[0]:0)+1,ok?1:0,st.qn];save();drawRun();return}
+  if(tg.closest("#r-next")){r.i++;r.pick=null;drawRun();window.scrollTo(0,0);return}
+  if(tg.closest("#r-flip")){r.flip=true;drawRun();return}
+  const k=tg.closest("[data-k]");if(k){const c=r.items[r.i];if(k.dataset.k==="1"){st.box[c.id]=Math.min(4,(st.box[c.id]||0)+1);r.known++}else st.box[c.id]=0;save();r.i++;r.flip=false;drawRun()}});
 
 /* ---------- in-app PDF reader (pdf.js), reads the copy on the phone first ---------- */
 let pdfCur=null,pdfDoc=null,pdfScale=0,pdfTask=0,pdfBase=0;
@@ -228,23 +297,23 @@ async function fileData(path){const u=abs(path);
   if(HAS_CACHE){const c=await caches.open(PDFC);const hit=await c.match(u);if(hit)return await hit.arrayBuffer();
     const r=await fetch(u);if(!r.ok)throw new Error("net");await c.put(u,r.clone());DL.add(u);return await r.arrayBuffer()}
   const r=await fetch(u);if(!r.ok)throw new Error("net");return await r.arrayBuffer()}
-async function showPdf(){const{path,title}=pdfCur,body=$("#pdf-body"),t=++pdfTask,img=/\.(jpe?g|png)$/i.test(path);
+async function showPdf(){const{path,title}=pdfCur,body=$("#pdf-body"),tk=++pdfTask,img=/\.(jpe?g|png)$/i.test(path);
   $("#v-pdf").hidden=false;document.documentElement.style.overflow="hidden";$("#pdf-title").textContent=title;$("#pdf-pg").textContent="";
   $("#pdf-zo").hidden=$("#pdf-zi").hidden=img;
-  body.innerHTML='<p class="pmsg">يتحمّل الدرس…</p>';
-  let data;try{data=await fileData(path)}catch(e){if(t===pdfTask)body.innerHTML=`<p class="pmsg">${navigator.onLine?"ما قدرتش نحل هاد الملف.":"هاد الدرس مازال ما تحمّلش في التلفون. حلّو مرة وحدة بالنت، ومن بعد يتحل بلا نت."}</p>`;return}
-  if(t!==pdfTask)return;
+  body.innerHTML=`<p class="pmsg">${t("loadingLesson")}</p>`;
+  let data;try{data=await fileData(path)}catch(e){if(tk===pdfTask)body.innerHTML=`<p class="pmsg">${navigator.onLine?t("cantOpen"):t("notOnPhone")}</p>`;return}
+  if(tk!==pdfTask)return;
   if(img){const u=URL.createObjectURL(new Blob([data]));body.innerHTML=`<img class="img" src="${u}" alt="${esc(title)}">`;return}
   pdfjsLib.getDocument({data:new Uint8Array(data),cMapUrl:new URL("lib/cmaps/",location.href).href,cMapPacked:true,standardFontDataUrl:new URL("lib/standard_fonts/",location.href).href,useSystemFonts:false}).promise
-   .then(doc=>{if(t!==pdfTask){doc.destroy();return}if(pdfDoc)pdfDoc.destroy();pdfDoc=doc;pdfScale=0;renderPages(0);if(curView==="lesson")renderLesson($("#lesson").dataset.id)})
-   .catch(()=>{if(t===pdfTask)body.innerHTML='<p class="pmsg">ما قدرتش نحل هاد الملف.</p>'})}
-function renderPages(ratio){const body=$("#pdf-body"),doc=pdfDoc,t=pdfTask;if(!doc)return;
-  doc.getPage(1).then(p1=>{if(t!==pdfTask)return;const v=p1.getViewport({scale:1});if(!pdfScale){pdfScale=(body.clientWidth-16)/v.width;pdfBase=pdfScale}
+   .then(doc=>{if(tk!==pdfTask){doc.destroy();return}if(pdfDoc)pdfDoc.destroy();pdfDoc=doc;pdfScale=0;renderPages(0);if(curView==="lesson")renderLesson($("#lesson").dataset.id)})
+   .catch(()=>{if(tk===pdfTask)body.innerHTML=`<p class="pmsg">${t("cantOpen")}</p>`})}
+function renderPages(ratio){const body=$("#pdf-body"),doc=pdfDoc,tk=pdfTask;if(!doc)return;
+  doc.getPage(1).then(p1=>{if(tk!==pdfTask)return;const v=p1.getViewport({scale:1});if(!pdfScale){pdfScale=(body.clientWidth-16)/v.width;pdfBase=pdfScale}
     body.innerHTML='<div class="pages"></div>';const box=body.firstChild;
     const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);draw(e.target)}}),{root:body,rootMargin:"1200px 0px"});
     for(let i=1;i<=doc.numPages;i++){const c=document.createElement("canvas");c.dataset.p=i;c.style.width=Math.floor(v.width*pdfScale)+"px";c.style.height=Math.floor(v.height*pdfScale)+"px";box.appendChild(c);io.observe(c)}
     body.scrollTop=ratio*body.scrollHeight;updPg()});
-  function draw(c){doc.getPage(+c.dataset.p).then(pg=>{if(t!==pdfTask)return;const dpr=Math.min(2,window.devicePixelRatio||1),vp=pg.getViewport({scale:pdfScale*dpr}),css=pg.getViewport({scale:pdfScale});
+  function draw(c){doc.getPage(+c.dataset.p).then(pg=>{if(tk!==pdfTask)return;const dpr=Math.min(2,window.devicePixelRatio||1),vp=pg.getViewport({scale:pdfScale*dpr}),css=pg.getViewport({scale:pdfScale});
     c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=Math.floor(css.width)+"px";c.style.height=Math.floor(css.height)+"px";pg.render({canvasContext:c.getContext("2d"),viewport:vp})})}}
 function updPg(){if(!pdfDoc)return;const body=$("#pdf-body"),cs=body.querySelectorAll("canvas");let p=1;for(const c of cs){if(c.offsetTop+c.offsetHeight/2>body.scrollTop){p=+c.dataset.p;break}}$("#pdf-pg").textContent=p+" / "+pdfDoc.numPages}
 let pgRaf=0;$("#pdf-body").addEventListener("scroll",()=>{if(!pgRaf)pgRaf=requestAnimationFrame(()=>{pgRaf=0;updPg()})});
@@ -254,16 +323,16 @@ $("#pdf-close").addEventListener("click",()=>{if(location.hash==="#pdf")history.
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#v-pdf").hidden)$("#pdf-close").click()});
 
 /* ---------- books ---------- */
-function renderBooks(){const bs=BOOKS;$("#books").innerHTML=`<h1>المكتبة</h1><p class="mute">الكتب المرجعية تاع la kiné، مرتبين حسب المادة.</p>`+(bs.length?`<div class="dlbar">${dlBtn(bs.map(b=>({p:[[b.p,"pdf",b.z]]})),grp("المكتبة|books",bs.map(b=>({p:[[b.p,"pdf",b.z]]}))))}</div><ul class="lessons">${bs.map(b=>`<li><a href="#pdf" data-pdf="${esc(b.p)}" data-t="${esc(b.t)}"><span class="dot${isDL(b.p)?" ok":""}" aria-hidden="true"></span><span lang="fr" dir="ltr" style="text-align:start">${esc(b.t)}</span><span class="cnt"><bdi>${esc(b.m||"")}${b.m?" · ":""}PDF · ${mb(b.z)}</bdi>${isDL(b.p)?' · <span class="off">بلا نت ✓</span>':""}</span></a></li>`).join("")}</ul>`
-  :`<div class="empty"><b>الكتب جايين قريب</b><p class="mute">كي يتزادو، تلقاهم هنا مرتبين حسب المادة، وتقدر تحمّلهم وتقراهم بلا نت.</p></div>`)}
+function renderBooks(){const bs=BOOKS;$("#books").innerHTML=`<h1>${t("books")}</h1><p class="mute">${t("booksSub")}</p>`+(bs.length?`<div class="dlbar">${dlBtn(bs.map(b=>({p:[[b.p,"pdf",b.z]]})),grp(t("books")+"|books",bs.map(b=>({p:[[b.p,"pdf",b.z]]}))))}</div><ul class="lessons">${bs.map(b=>`<li><a href="#pdf" data-pdf="${esc(b.p)}" data-t="${esc(b.t)}"><span class="dot${isDL(b.p)?" ok":""}" aria-hidden="true"></span><span lang="fr" dir="ltr" style="text-align:start">${esc(b.t)}</span><span class="cnt"><bdi>${esc(b.m||"")}${b.m?" · ":""}PDF · ${mb(b.z)}</bdi>${isDL(b.p)?' · <span class="off">'+t("offOk")+'</span>':""}</span></a></li>`).join("")}</ul>`
+  :`<div class="empty"><b>${t("booksSoon")}</b><p class="mute">${t("booksSoonSub")}</p></div>`)}
 
 /* ---------- agent: online through the agent server when there is one, offline search otherwise ---------- */
 const SYS=()=>`Tu es « Prof Kiné », l'assistant d'étude d'une application de cours de kinésithérapie pour les étudiants paramédicaux en Algérie. L'étudiant est en ${YN[st.year]}.
-Règles : réponds en darija algérienne écrite en lettres arabes, garde les termes techniques en français ; appuie-toi d'abord sur les extraits de cours fournis et termine par « المصدر: درس <titre> » ; tout ajout hors cours sur une ligne qui commence par « ➕ » ; si un cours semble contredire les références, écris « ⚠️ تحقق مع الأستاذ » ; n'invente jamais un chiffre ou une insertion ; sois court ; pour un vrai patient, la décision revient au kiné ou au médecin.`;
+Règles : ${t("agLang")} ; appuie-toi d'abord sur les extraits de cours fournis et termine par « ${t("agSrc")} » ; tout ajout hors cours sur une ligne qui commence par « ➕ » ; si un cours semble contredire les références, écris « ${t("agWarn")} » ; n'invente jamais un chiffre ou une insertion ; sois court ; pour un vrai patient, la décision revient au kiné ou au médecin.`;
 const hist=[];let busy=false;
 const AGENT=CFG.agent||"";
-function netPill(){const el=$("#net");el.textContent=navigator.onLine?"متصل":"بلا نت";el.className="pill "+(navigator.onLine?"on":"off")}
-function agentStatus(){const el=$("#ag-st"),on=!!AGENT&&navigator.onLine;el.textContent=on?"متصل · يجاوب من الدروس":AGENT?"بلا نت · نقلّبلك في الدروس":"قريب · دروك نقلّبلك في الدروس";el.className="pill "+(on?"on":"off")}
+function netPill(){const el=$("#net");el.textContent=navigator.onLine?t("online"):t("offline");el.className="pill "+(navigator.onLine?"on":"off")}
+function agentStatus(){const el=$("#ag-st"),on=!!AGENT&&navigator.onLine;el.textContent=on?t("agOn"):AGENT?t("agOffNet"):t("agSoon");el.className="pill "+(on?"on":"off")}
 addEventListener("online",()=>{netPill();agentStatus()});addEventListener("offline",()=>{netPill();agentStatus()});
 const inl=t=>bd(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
 function fmt(t){const lines=String(t).split("\n");let out="",ul=false;
@@ -271,20 +340,19 @@ function fmt(t){const lines=String(t).split("\n");let out="",ul=false;
     if(m){if(!ul){out+="<ul>";ul=true}out+="<li>"+inl(m[1])+"</li>"}else{if(ul){out+="</ul>";ul=false}if(ln.trim())out+="<p>"+inl(ln)+"</p>"}}
   return out+(ul?"</ul>":"")}
 function addMsg(who,html){const d=document.createElement("div");d.className="msg "+who;d.dir="auto";d.innerHTML=html;$("#msgs").appendChild(d);d.scrollIntoView({block:"nearest"});return d}
-function offline(b,q){let r=search(q,3);if(!r.length)r=search(q,3,true);b.innerHTML="<p>"+(AGENT?"المساعد يحتاج النت باش يجاوب.":"المساعد مازال ما تربطش.")+" هادو الحوايج اللي لقيتهم في الدروس على سؤالك:</p>"+(r.length?r.map(e=>resHTML(e,q)).join(""):"<p>ما لقيت والو. جرب كلمات من الدرس (GREC، poplité، scoliose).</p>")}
+function offline(b,q){let r=search(q,3);if(!r.length)r=search(q,3,true);b.innerHTML="<p>"+(AGENT?t("agNeedsNet"):t("agNotYet"))+t("agFound")+"</p>"+(r.length?r.map(e=>resHTML(e,q)).join(""):"<p>"+t("agNothing")+"</p>")}
 async function ask(q){q=q.trim();if(!q||busy)return;$("#ag-in").value="";$("#sugg").hidden=true;
-  addMsg("me",bd(q));const b=addMsg("bot",'<span class="dots" aria-label="يكتب"><i></i><i></i><i></i></span>');
+  addMsg("me",bd(q));const b=addMsg("bot",`<span class="dots" aria-label="${t("typing")}"><i></i><i></i><i></i></span>`);
   if(!AGENT||!navigator.onLine){offline(b,q);return}
   busy=true;$("#ag-send").disabled=true;hist.push({role:"user",content:q});
   const ctx=search(q,5).concat(search(q,3,true)).slice(0,6).map(e=>({cours:e.tt,section:e.ti?"titre":e.h,texte:e.ti?"":e.t.slice(0,1500)}));
   try{const r=await fetch(AGENT,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({system:SYS(),context:ctx,messages:hist.slice(-12)})});
-    if(!r.ok)throw 0;const j=await r.json();const t=j.text||"";b.innerHTML=fmt(t);hist.push({role:"assistant",content:t})}
-  catch(err){hist.pop();b.innerHTML="<p>ما قدرتش نجاوب دروك. عاود من بعد.</p>"}
+    if(!r.ok)throw 0;const j=await r.json();const txt=j.text||"";b.innerHTML=fmt(txt);hist.push({role:"assistant",content:txt})}
+  catch(err){hist.pop();b.innerHTML="<p>"+t("agFail")+"</p>"}
   busy=false;$("#ag-send").disabled=false}
 $("#ag-form").addEventListener("submit",e=>{e.preventDefault();ask($("#ag-in").value)});
 $("#sugg").addEventListener("click",e=>{const b=e.target.closest("button");if(b)ask(b.textContent)});
-const SUG={1:["واش هو le bilan articulaire وكيفاش يتدار؟","اشرحلي la mobilisation passive بالدارجة","واش الفرق بين hygiène des mains و antisepsie؟"],2:["اشرحلي les 3 périodes تاع la kiné في fracture du bassin","واش الفرق بين entorse moyenne و grave؟","ديرلي cas clinique صغير على la méniscectomie","كيفاش نحفظ les muscles تاع la loge postérieure؟"],3:["اشرحلي le désencombrement bronchique","واش الفرق بين syndrome pyramidal و extra-pyramidal؟","كيفاش نحضّر للامتحان تاع neuro-pathologies؟"]};
-function renderSugg(){if(hist.length)return;$("#sugg").hidden=false;$("#sugg").innerHTML=(SUG[st.year]||[]).map(t=>`<button type="button">${bd(t)}</button>`).join("")}
+function renderSugg(){if(hist.length)return;$("#sugg").hidden=false;$("#sugg").innerHTML=(T.sugg[st.year]||[]).map(x=>`<button type="button">${bd(x)}</button>`).join("")}
 
 /* ---------- install + updates ---------- */
 let installEvt=null;
@@ -292,13 +360,13 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;if(cu
 const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
 function installCard(){const el=$("#home-install");if(NATIVE||standalone){el.innerHTML="";return}
-  if(installEvt)el.innerHTML=`<div class="card2"><b>سطّب الأبليكاسيون في التلفون</b><div class="mute">تولّي عندها أيقونة، وتتحل بلا نت.</div><button class="btn pri" type="button" id="b-inst">سطّب</button></div>`;
-  else if(ios)el.innerHTML=`<div class="card2"><b>زيدها للشاشة الرئيسية</b><div class="mute">في Safari: اضغط على زر المشاركة <bdi>⎋</bdi> ومن بعد «Sur l’écran d’accueil». هكا الدروس اللي تحمّلهم يبقاو في التلفون.</div></div>`;else el.innerHTML=""}
-document.addEventListener("click",async e=>{if(e.target.closest("#b-inst")&&installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;installCard()}});
+  if(installEvt)el.innerHTML=`<div class="card2"><b>${t("install")}</b><div class="mute">${t("installSub")}</div><button class="btn pri" type="button" id="b-inst">${t("installBtn")}</button></div>`;
+  else if(ios)el.innerHTML=`<div class="card2"><b>${t("iosAdd")}</b><div class="mute">${t("iosSub")}</div></div>`;else el.innerHTML=""}
+document.addEventListener("click",async e=>{if(e.target.closest("#b-qcm")){st.rs={y:st.year,m:"all",l:"all"};run=null;startRun("qcm");return}if(e.target.closest("#b-inst")&&installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;installCard()}});
 /* web: service worker keeps the app itself offline and brings new versions */
 if(!NATIVE&&"serviceWorker" in navigator&&window.isSecureContext){
   navigator.serviceWorker.register("sw.js").then(reg=>{
-    const ask=w=>{$("#upd-t").textContent="كاين نسخة جديدة من الأبليكاسيون";$("#upd-b").hidden=false;$("#upd").hidden=false;$("#upd-b").onclick=()=>w.postMessage("skip")};
+    const ask=w=>{$("#upd-t").textContent=t("newVersion");$("#upd-b").hidden=false;$("#upd").hidden=false;$("#upd-b").onclick=()=>w.postMessage("skip")};
     if(reg.waiting&&navigator.serviceWorker.controller)ask(reg.waiting);
     reg.addEventListener("updatefound",()=>{const w=reg.installing;w&&w.addEventListener("statechange",()=>{if(w.state==="installed"&&navigator.serviceWorker.controller)ask(w)})});
     setInterval(()=>reg.update().catch(()=>{}),60*60*1000)}).catch(()=>{});
@@ -307,7 +375,8 @@ if(!NATIVE&&"serviceWorker" in navigator&&window.isSecureContext){
 if(NATIVE){const U=window.Capacitor.Plugins&&window.Capacitor.Plugins.CapacitorUpdater;
   if(U){try{U.notifyAppReady()}catch(e){}
     (async()=>{try{const r=await fetchT(new URL("app/update.json",BASE).href+"?t="+Date.now(),8000);if(!r.ok)return;const j=await r.json();
-      if(j.version&&j.version!==APP_VERSION){const b=await U.download({url:new URL(j.url,BASE).href,version:j.version});await U.next({id:b.id});toast("تحديث جديد تحمّل، يتطبّق كي تعاود تحل الأبليكاسيون")}}catch(e){}})()}}
+      if(j.version&&j.version!==APP_VERSION){const b=await U.download({url:new URL(j.url,BASE).href,version:j.version});await U.next({id:b.id});toast(t("updReady"))}}catch(e){}})()}}
 
 netPill();$("#splash").hidden=true;route();
+if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee")rerender()});
 })();
