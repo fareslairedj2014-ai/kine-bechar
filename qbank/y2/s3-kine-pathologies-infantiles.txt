@@ -1,0 +1,251 @@
+# 2e année · S3 · Kinésithérapie en pathologies infantiles
+
+@ l98746af250 Evaluation de la force musculaire chez le nourrisson
+? Que cherchent surtout les tests musculaires chez le nourrisson ?
++ La présence, l'absence ou le déficit des muscles
+- Une cotation précise de 0 à 5 comme chez l'adulte
+- La force maximale en kg
+- L'endurance à l'effort
+= L'évaluation analytique de l'adulte est adaptée dès qu'elle devient possible.
+? Que faut-il vérifier avant de tester la force chez un nourrisson ?
++ L'intégrité articulaire (blocages ou raideurs)
+- La glycémie
+- La tension artérielle
+- La vision
+= Une raideur pathologique (arthrogrypose) empêche le mouvement.
+? Jusqu'à quel âge le réflexe de Moro doit-il être présent ?
++ Jusqu'à 3-4 mois
+- Jusqu'à 2 ans
+- Jusqu'à 1 semaine
+- Toute la vie
+= Sa persistance après 6-7 mois est pathologique ; il est remplacé par le sursaut.
+? Quel muscle réalise le 2e temps du Moro (retour en adduction des épaules) ?
++ Le grand pectoral
+- Le deltoïde
+- Le trapèze
+- Le triceps brachial
+= Le 1er temps (abduction, extension du coude) fait intervenir deltoïde, trapèze et triceps.
+? Quand disparaît le grasping de la main ?
++ Vers 6-7 mois
+- Dès la naissance
+- Vers 5 ans
+- Il persiste chez l'adulte normal
+= Chez l'adulte, il évoque un syndrome frontal.
+? Que provoque le réflexe tonique asymétrique du cou quand la tête tourne d'un côté ?
++ Extension du bras du côté de la rotation et flexion du bras opposé
+- Flexion des deux bras
+- Extension des deux jambes
+- Aucun mouvement
+= Sa persistance gêne la coordination et le rapprochement des mains sur la ligne médiane.
+? Quand disparaît la marche automatique ?
++ Vers le 2e au 4e mois
+- À la naissance
+- À 2 ans
+- Jamais
+= Elle réapparaît plus tard sous forme volontaire.
+? Dans quelles conditions se fait l'examen du nourrisson ?
++ Climat de confiance, bonne température, nourrisson dénudé, utilisation du jeu, parents présents
+- Pièce froide, nourrisson habillé, parents absents
+- Sous sédation systématique
+- Uniquement pendant le sommeil
+= L'examinateur doit s'adapter au nourrisson.
+
+@ l4a0f578487 Kinésithérapie du torticolis musculaire congénital (TMC)
+? Quel muscle est rétracté dans le torticolis musculaire congénital ?
++ Le sterno-cléido-mastoïdien
+- Le trapèze supérieur
+- Le scalène antérieur
+- L'élévateur de la scapula
+= La rétraction est unilatérale.
+? Quelle est l'attitude de la tête dans le TMC ?
++ Inclinaison du côté rétracté et rotation vers le côté opposé
+- Inclinaison et rotation du même côté
+- Extension pure
+- Rotation sans inclinaison
+= Le menton regarde le côté sain.
+? Qu'est-ce que l'« olive » du TMC ?
++ Une tuméfaction palpable dans le SCM rétracté
+- Une adénopathie cervicale
+- Une déformation du crâne
+- Un kyste thyroïdien
+= Histologiquement, il s'agit d'un tissu fibreux dense.
+? Quelle déformation crânienne accompagne souvent le TMC ?
++ La plagiocéphalie
+- La macrocéphalie
+- La microcéphalie
+- L'hydrocéphalie
+= Aplatissement occipital d'un côté et frontal de l'autre.
+? Quel rang occupe le TMC parmi les motifs de consultation en orthopédie pédiatrique ?
++ Le 3e, après la luxation congénitale de hanche et le PBVE
+- Le 1er
+- Le 10e
+- Il est exceptionnel
+= Son incidence varie entre 0,3 et 2 %.
+? Comment évolue le torticolis postural du nouveau-né ?
++ Vers une régression complète dans la grande majorité des cas
+- Vers une fibrose définitive
+- Vers une scoliose constante
+- Il nécessite toujours une chirurgie
+= Des mesures posturales simples suffisent sinon.
+? Quelle anomalie est plus souvent associée au torticolis postural ?
++ Une luxation de hanche ou un bassin asymétrique congénital
+- Une cardiopathie
+- Une surdité
+- Une fente labiale
+= Ces associations témoignent de contraintes utérines.
+? Comment évolue le TMC avec olive dans 50 % des cas ?
++ Disparition spontanée en 2 à 6 mois
+- Aggravation rapide
+- Évolution vers la paralysie
+- Chirurgie obligatoire à 1 mois
+= L'autre moitié évolue vers une fibrose rétractile.
+? Quel groupe correspond à un déficit de rotation de 15 à 30° ?
++ Le groupe III
+- Le groupe I
+- Le groupe II
+- Le groupe IV
+= Groupe II : < 15° ; groupe IV : > 30°.
+
+@ lde388e1314 Kinésithérapie de la paralysie obstétricale du plexus brachial
+? À quelle vitesse se fait la régénérescence nerveuse après POPB ?
++ Environ 1 mm par jour
+- 1 cm par heure
+- 10 cm par jour
+- Elle ne se fait jamais
+= D'où la lenteur de la récupération.
+? Quelles conditions obstétricales favorisent la POPB ?
++ Poids > 4 kg, dystocie des épaules, présentation du siège, forceps
+- Prématurité extrême avec petit poids
+- Césarienne programmée chez un petit fœtus
+- Grossesse gémellaire sans dystocie
+= Des POPB peuvent aussi survenir après césarienne chez les gros fœtus.
+? Quelle est la fréquence de la POPB ?
++ Environ 1 cas pour 2000 naissances
+- 1 cas pour 10 naissances
+- 1 cas pour 1 million
+- 1 cas pour 50
+= 70 % sont droites, 3 à 5 % bilatérales.
+? Qu'est-ce qu'une co-contraction dans la POPB ?
++ La contraction simultanée de muscles antagonistes réinnervés par le même filet nerveux
+- Une contraction volontaire normale
+- Une crampe musculaire
+- Une contraction réflexe archaïque
+= Exemple : élévation active qui déclenche grand rond et grand dorsal (3e-6e mois).
+? Selon Bénassy, quelle racine innerve principalement le deltoïde et le biceps ?
++ C5
+- C7
+- C8
+- D1
+= C7 innerve le triceps et les extenseurs, C8-D1 les muscles de la main.
+? Quelle séquelle d'épaule est typique de la POPB ?
++ La rotation interne avec rétraction du sous-scapulaire
+- La rotation externe fixée
+- L'abduction permanente
+- La luxation antérieure
+= Le coude peut être en flexum avec supination de l'avant-bras.
+? Sur combien de temps évolue la récupération naturelle de la POPB ?
++ 2 à 3 ans
+- 2 semaines
+- 2 mois
+- 20 ans
+= Elle débute dès la naissance.
+? Pourquoi le biceps peut-il se rétracter dans la POPB ?
++ Il récupère sans antagoniste efficace et se rétracte, donnant un flexum du coude
+- Parce qu'il n'est jamais réinnervé
+- À cause d'une fracture
+- Parce qu'il est trop étiré
+= Ces rétractions déforment le squelette malléable du nourrisson.
+
+@ l87a7426147 Kinésithérapie de l'arthrogrypose congénitale
+? Combien d'articulations au minimum doivent être touchées pour parler d'arthrogrypose ?
++ Deux ou plus, dans des régions différentes
+- Une seule suffit
+- Au moins dix
+- Toutes les articulations
+= Une seule articulation isolée ne définit pas une arthrogrypose.
+? Quelle est la fréquence de l'arthrogrypose ?
++ 1 naissance sur 3000 à 6000
+- 1 sur 50
+- 1 sur 500
+- 1 sur 10 millions
+= C'est une maladie rare.
+? Quel est le mécanisme principal de l'arthrogrypose multiple congénitale ?
++ L'absence de mouvements fœtaux (akinésie fœtale)
+- Une infection néonatale
+- Un traumatisme de l'accouchement
+- Une carence en vitamine D
+= L'akinésie entraîne prolifération du collagène et fibrose musculaire.
+? Quelle part des étiologies de l'AMC est neuromusculaire ?
++ 60 à 70 %
+- 5 %
+- 20 %
+- 100 %
+= Elles concernent le système nerveux central ou périphérique.
+? À quoi ressemble classiquement le bébé atteint d'arthrogrypose ?
++ À une « poupée de bois », membres graciles et raides
+- À un bébé hypertonique normal
+- À un bébé obèse et souple
+- À un bébé en opisthotonos
+= Souvent avec un angiome de la racine du nez et des fossettes cutanées.
+? Quelle est la position fréquente des hanches dans l'arthrogrypose ?
++ Abduction et rotation externe, avec luxation possible
+- Adduction et rotation interne
+- Extension complète
+- Flexion à 150°
+= Les genoux sont généralement fixés en flexion.
+? Qu'est-ce que le syndrome du « bébé siffleur » (Freeman-Sheldon) ?
++ Un syndrome arthrogryposique avec petite bouche, déviation ulnaire des doigts et pieds varus équins
+- Une paralysie du nerf facial isolée
+- Une forme d'IMC
+- Une infection ORL
+= Le syndrome de Hecht associe trismus et pseudocamptodactylie.
+? Y a-t-il une ankylose complète dans l'arthrogrypose au début ?
++ Non, l'enraidissement est d'abord capsulo-ligamentaire
+- Oui, toujours dès la naissance
+- Oui, mais seulement aux mains
+- Oui, uniquement au rachis
+= Les surfaces articulaires sont initialement peu touchées.
+
+@ l60a43ef295 Kinésithérapie des arthropathies hémophiliques
+? Quelle est la première cause de morbidité de l'hémophilie sévère ?
++ L'arthropathie hémophilique
+- L'insuffisance cardiaque
+- La surdité
+- La scoliose
+= Elle résulte de la répétition d'hémarthroses sur une articulation « cible ».
+? Quelles articulations sont les cibles les plus fréquentes ?
++ Chevilles, genoux et coudes
+- Mains et poignets
+- Temporo-mandibulaires
+- Sacro-iliaques
+= Viennent ensuite les hanches et les épaules.
+? Quel dépôt caractérise la synovite chronique hémophilique ?
++ L'hémosidérine (fer)
+- L'urate de sodium
+- Le pyrophosphate de calcium
+- Le cholestérol
+= Ces dépôts entretiennent la synovite et les saignements.
+? Comment se présente la synovite chronique hémophilique ?
++ Articulation gonflée mais peu douloureuse, fonction relativement conservée
+- Articulation rouge et extrêmement douloureuse
+- Articulation ankylosée d'emblée
+- Absence de gonflement
+= La limitation des mouvements entraîne une amyotrophie.
+? Qu'est-ce qui a radicalement amélioré le pronostic articulaire des hémophiles ?
++ Le traitement prophylactique par injection régulière du facteur manquant
+- L'immobilisation prolongée
+- Les infiltrations répétées
+- L'arrêt de toute activité physique
+= Un diagnostic précoce est indispensable.
+? Quel signe annonciateur d'hémarthrose est souvent rapporté par le patient ?
++ Des picotements
+- Une fièvre élevée
+- Une perte de vision
+- Des vomissements
+= Puis douleur brutale, gonflement, chaleur et attitude antalgique en flexion.
+? Les filles peuvent-elles être hémophiles ?
++ Rarement, si le père est hémophile et la mère porteuse
+- Jamais
+- Aussi souvent que les garçons
+- Uniquement si la mère est hémophile
+= Ou dans des cas rarissimes d'inactivation du chromosome X normal.
