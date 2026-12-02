@@ -1,0 +1,107 @@
+# 2e année · S4 · Kinésithérapie des amputés et appareillés
+
+@ l0f24bc0005 Rééducation des amputés du membre supérieur
+? Quelle proportion des amputés représentent les amputés du membre supérieur ?
++ Environ 14 %
+- 70 %
+- 50 %
+- 1 %
+= Les amputations traumatiques ou tumorales sont plus fréquentes chez l'homme.
+? Quelle est la base du projet d'appareillage d'un amputé du membre supérieur ?
++ Le projet de vie du patient (AVJ, loisirs, profession, esthétique)
+- Le prix de la prothèse uniquement
+- L'avis de la famille seulement
+- La couleur de la prothèse
+= Il est construit avec une équipe pluridisciplinaire.
+? Quand faut-il proposer la prothétisation au membre supérieur ?
++ Le plus précocement possible, dès la cicatrisation
+- Après 5 ans
+- Jamais avant 1 an
+- Avant l'amputation
+= Prothèse provisoire de J45 à J75, définitive de J75 à J90.
+? Quelle séquence correspond à la phase pré-prothétique du membre supérieur ?
++ J30 à J45
+- J0 à J30
+- J75 à J90
+- Après 1 an
+= J0–J30 : cicatrisation cutanée.
+? Quels facteurs compliquent la prise en charge des moignons brûlés (brûlure électrique) ?
++ Greffes fragiles, hyperesthésie, cicatrices hypertrophiques et brides
+- Absence de cicatrice
+- Moignon trop long
+- Excès de force musculaire
+= La proportion de brûlures électriques est grande chez les amputés brûlés.
+? Quel outil aide à percevoir et individualiser la contraction d'un muscle du moignon ?
++ Le biofeedback
+- Le plâtre
+- La minerve
+- Le fauteuil roulant
+= L'électrothérapie améliore aussi la contractilité.
+? Comment désensibiliser un moignon douloureux du membre supérieur ?
++ Contact avec des graines de formes variées (riz, blé, sable), électrothérapie, ultrasons
+- Immobilisation stricte
+- Mobilisation forcée
+- Application de chaleur intense
+= On apprend aussi l'autonomie sans prothèse.
+? Que faire si l'amputation touche le côté dominant ?
++ Relatéraliser certaines activités du côté sain
+- Interdire toute activité
+- Attendre la repousse
+- Amputer l'autre côté
+= Avec apprentissage d'activités bimanuelles.
+
+@ lcf8d5252ca Rééducation des amputés du membre inférieur
+? Quel examen faut-il faire systématiquement chez l'amputé artéritique ?
++ Un examen cardio-vasculaire approfondi, avec prise des pouls du membre restant
+- Un test de mémoire
+- Une radiographie dentaire
+- Un examen ophtalmique uniquement
+= L'état vasculaire est précaire chez l'artéritique.
+? Quelle attitude vicieuse prévenir chez l'amputé de cuisse ?
++ Le flessum-abduction de hanche
+- L'adduction-rotation interne
+- Le recurvatum du genou
+- L'équin du pied controlatéral
+= Chez l'amputé de jambe, c'est le flessum du genou.
+? Quand commence la kinésithérapie de l'amputé du membre inférieur ?
++ Dès le lendemain de l'intervention
+- Après 6 mois
+- Après la prothèse définitive
+- Jamais
+= Elle est indissociable de l'appareillage.
+? Quel est le double objectif de la kinésithérapie précoce de l'amputé ?
++ Prévenir les complications thrombo-emboliques et orthopédiques, préparer l'appareillage
+- Allonger le moignon et éviter la prothèse
+- Faire courir le patient dès J1
+- Supprimer le bandage
+= Rééducation de l'alité : respiratoire, nursing, troubles trophiques.
+? Quand l'amputé peut-il faire son premier lever ?
++ Lorsque le drainage cesse de donner
+- Avant l'opération
+- Le jour même, en appui sur le moignon
+- Après un an
+= Le lever est progressif, en passant par la position assise.
+? Que faut-il vérifier avant chaque lever de l'amputé ?
++ La bonne tenue du bandage
+- La couleur des cheveux
+- La température de la pièce
+- La taille de la prothèse définitive
+= La verticalisation augmente l'œdème par variation de pression hydrostatique.
+? Comment installer le moignon de l'amputé alité ?
++ En extension complète, sans coussin sous le genou ni entre les cuisses
+- Sur un coussin sous le genou fléchi
+- Pendant hors du lit, genou fléchi
+- Avec un coussin entre les cuisses
+= Une limitation d'amplitude peut compromettre le résultat de l'appareillage.
+? Comment prévenir le flessum de hanche chez l'amputé de cuisse ?
++ Par des cures régulières en procubitus, si elles sont tolérées
+- Par la position assise prolongée
+- Par un coussin sous la cuisse
+- Par l'immobilisation en flexion
+= Plus mobilisation biquotidienne avec étirement en extension-adduction.
+? Pourquoi apprendre à l'amputé à marcher avec des cannes avant la prothèse ?
++ Pour l'autonomie immédiate et pour se déplacer sans appareil toute sa vie
+- Parce qu'il n'aura jamais de prothèse
+- Pour fatiguer les épaules
+- C'est inutile
+= C'est une étape importante de la réadaptation.

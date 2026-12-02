@@ -1,0 +1,327 @@
+# 2e année · S4 · Amputation et appareillage
+
+@ l485c02a9bc Amputation et appareillage
+? Quelle est la cause la plus fréquente des amputations ?
++ La cause vasculaire (plus de 70 %)
+- La cause traumatique
+- La cause tumorale
+- La malformation congénitale
+= Artérite athéromateuse du sujet âgé et du diabétique.
+? Quelle est la deuxième cause d'amputation, touchant surtout le sujet jeune ?
++ La cause traumatique (accidents du travail, de la circulation)
+- L'artérite
+- Le diabète
+- La goutte
+= La rééducation est facilitée par l'âge, mais les troubles psychologiques sont importants.
+? Comment sont les amputations d'origine tumorale ?
++ Toujours très hautes (cuisse, voire désarticulation de hanche)
+- Toujours au niveau des orteils
+- Limitées à la main
+- Jamais nécessaires
+= Le pronostic est réservé.
+? Quel est le but principal d'une amputation en urgence ?
++ Assurer le pronostic vital en restant le plus conservateur possible
+- Obtenir d'emblée un moignon parfait
+- Réaliser une ostéomyoplastie complète
+- Amputer le plus haut possible
+= Une reprise secondaire permet ensuite d'obtenir un bon moignon.
+? Chez quel patient l'ostéomyoplastie est-elle à proscrire ?
++ Chez l'artéritique
+- Chez le jeune traumatisé
+- Chez le sportif
+- Chez l'enfant en bonne santé
+= Elle est indiquée dans les amputations post-traumatiques du jeune.
+? Pourquoi les nerfs sont-ils sectionnés très haut et enfouis lors de l'ostéomyoplastie ?
++ Pour éviter l'apparition de névromes
+- Pour faciliter la marche
+- Pour améliorer la vascularisation
+- Pour allonger le moignon
+= Les muscles sont suturés en paires agonistes/antagonistes.
+? Où doit idéalement se situer la cicatrice d'un moignon ?
++ En position postéro-médiane (lambeau antérieur plus long)
+- Sur la zone d'appui distale
+- En avant sur la crête tibiale
+- Sur la face latérale
+= Elle évite ainsi les zones d'appui dans l'emboîture.
+? Quel est le niveau idéal d'une amputation de jambe ?
++ L'union du tiers moyen et du tiers supérieur
+- Le quart inférieur de la jambe
+- La cheville
+- Le genou
+= Le niveau d'élection est à environ 15 cm sous la TTA.
+? En quoi consiste l'amputation de Gritti ?
++ Section sus-condylienne avec fixation de la rotule sur l'extrémité osseuse
+- Désarticulation de la hanche
+- Amputation de l'avant-pied
+- Section au niveau du petit trochanter
+= La désarticulation du genou n'est plus utilisée (résultat médiocre).
+? Pourquoi les amputations tibiales basses sont-elles déconseillées ?
++ Elles entraînent des troubles circulatoires
+- Elles sont trop faciles à appareiller
+- Elles empêchent la flexion de hanche
+- Elles provoquent une scoliose
+= Un moignon de jambe court vaut mieux qu'un long moignon mal vascularisé.
+
+@ l9efa9d290b Les appareillages orthopédiques
+? Quelle est la différence entre prothèse et orthèse ?
++ La prothèse remplace un segment manquant ; l'orthèse prévient ou corrige une déformation ou supplée une fonction
+- La prothèse corrige une scoliose ; l'orthèse remplace un membre
+- Ce sont deux mots identiques
+- L'orthèse est toujours interne
+= La prothèse se porte de façon permanente.
+? Qui compose l'équipe de l'appareillage orthopédique ?
++ Médecin rééducateur, orthopédiste et technicien appareilleur
+- Uniquement le kinésithérapeute
+- Le patient seul
+- Le pharmacien et le radiologue
+= La prescription est un acte médical spécialisé.
+? Quel pourcentage d'amputés du membre supérieur tirent bénéfice de leur prothèse ?
++ Environ 50 %
+- 100 %
+- 5 %
+- 90 %
+= On distingue prothèses esthétiques et fonctionnelles.
+? Comment le kinésithérapeute aide-t-il à obtenir un moignon de bonne qualité ?
++ Bandage, positionnement articulaire, déclive, renforcement et soins du moignon
+- Immobilisation stricte au lit
+- Laisser le moignon pendre sans bandage
+- Interdire tout renforcement
+= Puis réentraînement à la marche.
+? Quel corset est une orthèse de correction de la scoliose ?
++ Le corset de Chêneau
+- La minerve
+- Le collier cervical
+- La botte de marche
+= Le plâtre EDF est aussi une orthèse de correction.
+? À qui est réservé le fauteuil roulant électrique ?
++ Aux tétraplégiques et myopathes
+- À tous les patients après entorse
+- Aux amputés d'orteil
+- Aux enfants en bonne santé
+= Une rééducation est proposée pour l'autonomie au fauteuil.
+? Quel est le rôle d'une chaussure orthopédique ?
++ Contenir une déformation irréductible, corriger la statique ou compenser un raccourcissement
+- Remplacer une jambe amputée
+- Immobiliser le genou
+- Corriger une scoliose
+= Elle peut aussi servir de point de fixation à un appareil.
+
+@ l4e26110009 La prothèse fémorale
+? Quels sont les trois composants d'une prothèse fémorale ?
++ L'emboîture, le genou et le pied prothétique
+- Le corset, le collier et la canne
+- La semelle, le talon et la sangle
+- Le manchon, la vis et le plâtre
+= Elle est indiquée après amputation trans-fémorale.
+? Quelle est la partie la plus importante d'une prothèse ?
++ L'emboîture
+- Le pied
+- Le genou
+- Le revêtement esthétique
+= Interface entre moignon et prothèse, toujours réalisée sur moulage.
+? Quelle emboîture fémorale est la plus physiologique et la moins contraignante ?
++ L'emboîture à ischion intégré
+- L'emboîture quadrangulaire
+- L'emboîture en bois sans moulage
+- L'emboîture métallique ouverte
+= Les deux types peuvent recevoir un manchon ou une emboîture de contact.
+? Comment tient une emboîture « de contact » ?
++ Par le vide, avec des valves assurant l'étanchéité
+- Par des vis dans l'os
+- Par une ceinture pelvienne obligatoire
+- Par la colle
+= On l'enfile avec une toile de parachute ou un jersey.
+? Que doit offrir un genou prothétique ?
++ Stabilité en phase d'appui et mobilité contrôlée en phase pendulaire
+- Blocage permanent en flexion
+- Mobilité libre sans contrôle
+- Uniquement l'esthétique
+= Le choix dépend de l'amputation, des attentes et des capacités du patient.
+? Quel pied prothétique est monobloc et amortit l'attaque du talon par écrasement ?
++ Le pied SACH
+- Le pied articulé
+- Le pied bionique
+- Le pied en bois rigide
+= Le pied articulé permet une flexion plantaire à l'attaque du talon.
+
+@ l8b13915182 Appareillage des amputations du pied
+? Quelle est la cause principale des amputations du pied ?
++ Le diabète
+- Le traumatisme sportif
+- La tumeur osseuse
+- La malformation
+= Le déficit fonctionnel varie selon le niveau.
+? Quel est l'objectif de la chirurgie d'amputation du pied ?
++ Permettre des déplacements sans appareillage en gardant la longueur et la cheville
+- Amputer le plus haut possible
+- Supprimer l'appui plantaire
+- Raccourcir le membre
+= Les reprises chirurgicales sont fréquentes.
+? Quelle conséquence a l'amputation du premier orteil ?
++ Un effondrement de l'arche interne
+- Un genu valgum
+- Une scoliose
+- Une luxation de hanche
+= Une orthèse plantaire dans une chaussure du commerce suffit souvent.
+? Quelles sont les conséquences d'une amputation transmétatarsienne ?
++ Effondrement de l'arche interne, perte de propulsion et déséquilibre antérieur
+- Allongement du membre
+- Amélioration de la marche
+- Aucune conséquence
+= Le jambier antérieur permet le contrôle de l'équin.
+? Que se passe-t-il après une amputation de Chopart sans arthrodèse ?
++ Un varus équin : le moignon bascule et le calcanéum se verticalise
+- Un valgus talus
+- Un pied plat
+- Aucune déformation
+= La partie antérieure du moignon est fragile.
+? Quelle est la difficulté majeure de l'appareillage de l'arrière-pied ?
++ La fragilité cutanée
+- Le poids de la prothèse
+- La couleur de la chaussure
+- La longueur du membre controlatéral
+= Certains patients combinent orthoprothèse, chaussure sur mesure et silicone.
+? À qui s'adressent surtout les prothèses hautes avec lame carbone ?
++ Aux amputés traumatiques
+- Aux patients âgés artéritiques
+- Aux nourrissons
+- Aux patients alités
+= Elles restituent l'énergie et permettent de courir et pédaler.
+
+@ lb77c146244 L'amputation trans-tibiale
+? Quel est le niveau d'amputation le plus fréquent du membre inférieur ?
++ L'amputation trans-tibiale
+- La désarticulation de hanche
+- L'hémipelvectomie
+- L'amputation de Gritti
+= L'acte d'amputation est le premier temps de la réadaptation.
+? Quel est l'objectif de la prise en charge de l'amputé trans-tibial ?
++ Redonner un appui bipodal et l'autonomie dans les activités quotidiennes
+- Garder le patient au fauteuil roulant
+- Éviter toute prothèse
+- Supprimer l'appui
+= Pour une meilleure participation sociale.
+? Pourquoi poser un bandage compressif sur le moignon après l'opération ?
++ Pour lutter contre l'œdème, protéger la cicatrice et favoriser le retour veineux
+- Pour bloquer la circulation
+- Pour allonger le moignon
+- Pour durcir la cicatrice
+= C'est la base des soins du moignon.
+? Que comprend la kinésithérapie pré-prothétique ?
++ Lutte contre les attitudes vicieuses, globulisation du moignon, assouplissement de la cicatrice, béquillage
+- Repos strict au lit
+- Port immédiat de la prothèse définitive
+- Immobilisation plâtrée du genou en flexion
+= Elle prépare le patient à l'appareillage.
+? Pourquoi encourager l'amputé à porter sa prothèse ?
++ Cela accélère le processus de deuil
+- Cela augmente les douleurs
+- Cela retarde l'autonomie
+- Cela n'a aucun effet psychologique
+= Il faut aussi expliquer l'origine des douleurs du moignon.
+? Quels sont les objectifs de l'appareillage de l'amputé ?
++ Fonctionnel, esthétique et psychologique
+- Uniquement esthétique
+- Uniquement financier
+- Uniquement sportif
+= Transferts, station debout et marche ; intégrité physique ; aide au deuil.
+
+@ lac5db48cba Bandage de moignon d’amputation des membres inférieurs
+? Quels sont les signes précoces de l'œdème du moignon ?
++ Changement de volume, signe du godet, induration, peau tendue « papier à cigarette »
+- Peau froide et sèche sans volume
+- Raccourcissement osseux
+- Absence totale de signes
+= La cicatrice peut se déniveler ou s'ouvrir.
+? Quels sont les trois types de bandages du moignon ?
++ Post-opératoire, de modelage et de stabilisation (Jobst)
+- Circulaire, en huit et en spirale fixe
+- Plâtré, collé et agrafé
+- Sec, mouillé et chauffé
+= Post-opératoire 0 à 10 jours, modelage dès 10 jours.
+? Comment doit être le premier pansement post-opératoire du moignon ?
++ Rembourré, protecteur et non compressif
+- Très serré pour arrêter le saignement
+- Fixé par des agrafes
+- Fait en aller-retour
+= Il est maintenu par des bandes adhésives, jamais par des agrafes.
+? Quel est le but du bandage de modelage ?
++ Donner au moignon une forme conique et stabiliser son volume
+- Rendre le moignon carré
+- Augmenter l'œdème
+- Remplacer la prothèse
+= Il prévient aussi les tensions cicatricielles et les invaginations.
+? Comment doit être appliquée la contention du bandage de modelage ?
++ Dégressive, du distal vers le proximal
+- Croissante, du proximal vers le distal
+- Uniforme et circulaire
+- Uniquement à la racine du membre
+= Le bandage en épi évite la strangulation, contrairement au circulaire.
+? Quel serrage faut-il éviter au-dessus des condyles ?
++ Un serrage trop fort, qui ferait un effet garrot
+- Un serrage léger
+- Tout contact avec la bande
+- Le bandage en épi
+= Éviter aussi le serrage fort sur la crête tibiale et la rotule.
+? Quelle position du genou éviter chez l'amputé de jambe assis ou couché ?
++ La flexion du genou
+- L'extension du genou
+- La position neutre
+- L'appui sur la planche
+= Une planche sous le coussin du fauteuil maintient le genou tendu.
+? Quel est l'intérêt du bas de stabilisation de type Jobst ?
++ Stabiliser volume et forme du moignon et diminuer les douleurs fantômes
+- Remplacer définitivement la prothèse
+- Augmenter l'œdème
+- Corriger une scoliose
+= Il ne doit jamais être porté sur un moignon blessé ou ischémique.
+
+@ l63f80b53f8 La prothèse tibiale
+? Quels sont les trois éléments d'une prothèse trans-tibiale ?
++ L'emboîture (avec manchon), le segment intermédiaire et le pied prothétique
+- Le genou, la hanche et le pied
+- Le corset, la ceinture et la canne
+- Le plâtre, l'attelle et la semelle
+= L'emboîture est réalisée sur moulage.
+? Quel est le rôle du manchon dans la prothèse tibiale ?
++ Interface entre moignon et emboîture, contention des tissus et protection des contraintes
+- Remplacer le pied prothétique
+- Bloquer le genou
+- Servir uniquement de décoration
+= Il peut aussi participer à la suspension de la prothèse.
+? Pourquoi utiliser une emboîture provisoire transparente ?
++ Pour contrôler l'adaptation de la forme et des volumes
+- Parce qu'elle est plus esthétique
+- Parce qu'elle est définitive
+- Pour éviter le moulage
+= Elle est en plâtre ou thermoplastique, retouchable.
+? Quel type de prothèse définitive est le plus utilisé actuellement ?
++ La prothèse endosquelettique (modulaire, à tube)
+- La prothèse exosquelettique à carapace
+- La jambe de bois
+- La prothèse sans emboîture
+= Le segment intermédiaire est un tube.
+? Quelle emboîture dégage complètement la rotule et convient aux moignons du tiers moyen ?
++ L'emboîture KBM
+- L'emboîture PTB
+- L'emboîture PTS
+- L'emboîture quadrangulaire
+= KBM : Kondylen Bettung Münster (1963).
+? Quelle emboîture enveloppe le genou et convient aux moignons courts et genoux instables ?
++ L'emboîture PTS
+- L'emboîture KBM
+- L'emboîture PTB
+- Le manchon seul
+= La PTB (appui sous-rotulien) est indiquée pour les moignons longs.
+? À quels patients convient l'emboîture TSB (appui sur toute la surface) ?
++ Moignons osseux ou maigres, greffes de peau, bi-amputés et personnes âgées
+- Uniquement aux sportifs jeunes
+- Aux amputés du membre supérieur
+- Aux enfants de moins d'un an seulement
+= Elle s'associe souvent à un manchon silicone ou une dépressurisation.
+? Quels sont les trois types classiques de pieds prothétiques ?
++ Pied SACH, pied articulé et pied à restitution d'énergie
+- Pied plat, pied creux et pied bot
+- Pied gauche, pied droit et pied neutre
+- Pied en bois, pied en fer et pied en verre
+= Le choix dépend de l'activité du patient.
