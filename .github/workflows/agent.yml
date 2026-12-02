@@ -50,7 +50,9 @@ jobs:
           echo "### Prof Kiné: $URL" >> "$GITHUB_STEP_SUMMARY"
           sleep 5
           curl -sS "$URL" | tee /dev/stderr | grep -q '"ready":true'
-          code=$(curl -sS -o /tmp/a.json -w '%{http_code}' -X POST "$URL" -H 'content-type: application/json' \
-            --data '{"year":2,"lang":"fr","context":[],"messages":[{"role":"user","content":"En une phrase : qu’\''est-ce que le genu valgum ?"}]}')
-          echo "test question → HTTP $code"; head -c 400 /tmp/a.json; echo
+          cat > /tmp/q.json <<'JSON'
+          {"year":2,"lang":"fr","context":[],"messages":[{"role":"user","content":"En une phrase, c est quoi le genu valgum ?"}]}
+          JSON
+          code=$(curl -sS -o /tmp/a.json -w '%{http_code}' -X POST "$URL" -H 'content-type: application/json' --data-binary @/tmp/q.json)
+          echo "test question → HTTP $code"; head -c 600 /tmp/a.json; echo
           [ "$code" = "200" ]

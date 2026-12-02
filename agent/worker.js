@@ -84,6 +84,7 @@ export function readText(data) {
 
 async function ask(req, env) {
   const models = (env.GEMINI_MODELS || DEFAULT_MODELS).split(",").map(s => s.trim()).filter(Boolean);
+  const tried = [];
   for (const model of models) {
     let r;
     try {
@@ -92,17 +93,18 @@ async function ask(req, env) {
         headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
         body: JSON.stringify(req),
       });
-    } catch (e) { continue; }
+    } catch (e) { tried.push(model + " network"); continue; }
     if (r.ok) {
-      const text = readText(await r.json());
+      const data = await r.json().catch(() => null), text = readText(data);
       if (text) return { text, model };
+      tried.push(model + " empty " + clip(data && data.candidates && data.candidates[0] && data.candidates[0].finishReason || data && data.promptFeedback && data.promptFeedback.blockReason, 40));
       continue;
     }
-    // quota reached, model unknown or temporarily down: try the next model
-    if ([400, 403, 404, 429, 500, 502, 503, 504].includes(r.status)) { await r.text().catch(() => {}); continue; }
-    return null;
+    // quota reached, model unknown or temporarily down: note why (status + short reason), then try the next model
+    const err = await r.json().catch(() => null);
+    tried.push(model + " " + r.status + " " + clip(err && err.error && (err.error.status || err.error.message), 80));
   }
-  return null;
+  return { text: "", tried };
 }
 
 export default {
@@ -117,11 +119,11 @@ export default {
     const ip = request.headers.get("cf-connecting-ip") || "?";
     if (limited(ip)) return json({ error: "busy" }, 429, h);
     let body;
-    try { body = await request.json(); } catch (e) { return json({ error: "bad request" }, 400, h); }
+    try { body = JSON.parse(await request.text()); } catch (e) { return json({ error: "bad request", detail: "json" }, 400, h); }
     const req = buildRequest(body || {});
-    if (!req) return json({ error: "bad request" }, 400, h);
+    if (!req) return json({ error: "bad request", detail: "no question" }, 400, h);
     const out = await ask(req, env);
-    if (!out) return json({ error: "unavailable" }, 503, h);
+    if (!out || !out.text) return json({ error: "unavailable", detail: out.tried }, 503, h);
     return json({ text: out.text }, 200, h);
   },
 };
