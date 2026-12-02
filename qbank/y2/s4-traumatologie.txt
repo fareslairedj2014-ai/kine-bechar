@@ -1,0 +1,329 @@
+# 2e année · S4 · Traumatologie
+
+@ lab706ac304 Luxation traumatique de la hanche
+? Quelles conditions sont nécessaires pour qu'une hanche se luxe ?
++ Un choc violent, un col fémoral solide et une attitude particulière du membre
+- Un traumatisme minime sur os ostéoporotique
+- Une simple torsion à la marche
+- Une contraction musculaire isolée
+= Sinon, c'est le col qui se fracture.
+? Dans quelle position la hanche est-elle la moins stable ?
++ En flexion-adduction
+- En extension-abduction
+- En rotation externe en extension
+- Debout en appui bipodal
+= La tête n'est alors maintenue que par la capsule.
+? Quel mécanisme donne une luxation postérieure de hanche ?
++ Choc sur la face antérieure du genou fléchi, hanche en adduction-rotation interne (tableau de bord)
+- Grand écart en abduction-rotation externe
+- Chute sur le pied genou fléchi en abduction
+- Choc sur la face interne du genou
+= La luxation antérieure survient en abduction-rotation externe.
+? Quelle attitude présente une luxation postérieure de hanche ?
++ Adduction et rotation interne avec raccourcissement
+- Abduction et rotation externe
+- Rotation externe pure
+- Membre allongé en abduction
+= Le signe essentiel est l'irréductibilité de la rotation interne.
+? Quelle est l'attitude d'une luxation antérieure de hanche ?
++ Abduction et rotation externe
+- Adduction et rotation interne
+- Flexion-adduction pure
+- Extension-adduction
+= La tête peut être palpée sous l'arcade crurale (variété pubienne).
+? Quel nerf faut-il examiner systématiquement dans une luxation postérieure de hanche ?
++ Le nerf sciatique
+- Le nerf radial
+- Le nerf facial
+- Le nerf axillaire
+= On examine aussi les pouls et le nerf fémoral (crural).
+? Quel est le risque fonctionnel tardif majeur d'une luxation de hanche ?
++ La nécrose de la tête fémorale et la coxarthrose post-traumatique
+- La paralysie radiale
+- La pseudarthrose de la clavicule
+- L'instabilité du coude
+= La réduction est une urgence.
+? Quelle artère vascularise les 3/4 postéro-supérieurs de la tête fémorale ?
++ L'artère circonflexe postérieure
+- L'artère circonflexe antérieure
+- L'artère du ligament rond
+- L'artère fémorale superficielle
+= La circonflexe antérieure vascularise le 1/4 antéro-inférieur.
+
+@ l466ecd396b Fracture du col du fémur
+? Quel rang occupe la fracture du col du fémur en fréquence ?
++ 2e rang après celle de l'extrémité inférieure du radius
+- 1er rang
+- 10e rang
+- Elle est exceptionnelle
+= Elle touche surtout la femme âgée ménopausée.
+? Pourquoi la fracture du col du fémur chez le sujet âgé est-elle une urgence chirurgicale ?
++ Risque de décompensation des tares et complications de décubitus
+- Parce qu'elle consolide en 2 jours
+- Parce qu'elle est toujours ouverte
+- Parce qu'elle touche le nerf radial
+= Ostéosynthèse chez le jeune, arthroplastie chez le sujet âgé.
+? Quel est l'angle cervico-diaphysaire normal ?
++ 125 à 130°
+- 90°
+- 160°
+- 100°
+= < 125° : coxa vara ; > 135° : coxa valga.
+? Qu'est-ce que l'éperon de Merckel ?
++ L'épaississement de la corticale interne à la jonction cervico-diaphysaire
+- Une zone de faiblesse du col
+- Une insertion du psoas
+- Un ligament de la hanche
+= Il se prolonge dans la spongieuse trochantérienne.
+? Qu'est-ce que le triangle de Ward ?
++ Une zone de faiblesse au croisement des travées spongieuses du col
+- L'insertion du moyen fessier
+- Un ligament intra-articulaire
+- Une bourse séreuse
+= Les travées sont organisées en 5 groupes.
+? Sur quoi repose la classification de Garden ?
++ Le déplacement des travées de la tête
+- Le siège du trait
+- L'angle du trait avec l'horizontale
+- L'âge du patient
+= La classification de Delbet repose sur le siège, celle de Pauwels sur l'obliquité du trait.
+? Quel type de Garden comporte le risque majeur de nécrose de la tête ?
++ Le type IV, déplacement total
+- Le type I
+- Le type II
+- Aucun type
+= Le type I (en coxa valga) a un bon pronostic.
+? Quelle fracture du col, selon Delbet, a le risque majeur de nécrose ?
++ La fracture sous-capitale
+- La fracture basi-cervicale
+- La fracture trans-cervicale
+- La fracture du grand trochanter
+= La basi-cervicale a un risque de nécrose moindre.
+? Comment est le Garden III ?
++ Fracture complète en coxa vara, fragments solidaires par une charnière postéro-inférieure
+- Fracture incomplète en coxa valga
+- Fracture complète sans déplacement
+- Fragments totalement désolidarisés
+= Le fragment distal est en rotation externe.
+
+@ ld1c17f3db9 Fracture de la diaphyse fémorale de l'adulte
+? Pourquoi les fractures de la diaphyse fémorale sont-elles les plus graves des fractures diaphysaires ?
++ Elles s'accompagnent d'une hémorragie profonde de 1 à 1,5 litre pouvant causer un état de choc
+- Elles sont toujours ouvertes
+- Elles ne consolident jamais
+- Elles touchent toujours le nerf radial
+= Une réanimation préopératoire est souvent nécessaire.
+? Quel est le traitement habituel de la fracture de la diaphyse fémorale de l'adulte ?
++ Chirurgical, par ostéosynthèse en urgence
+- Orthopédique par plâtre pelvi-pédieux de 6 mois
+- Abstention
+- Simple repos au lit
+= La contention solide prévient l'embolie graisseuse et les complications thrombo-emboliques.
+? Quelle est la déformation typique d'une fracture de la diaphyse fémorale ?
++ Cuisse raccourcie, crosse à convexité antéro-externe, jambe en rotation externe
+- Cuisse allongée en rotation interne
+- Genou en hyperextension
+- Aucune déformation
+= Une hydarthrose du genou est fréquente.
+? Quelle partie de la diaphyse fémorale est la plus pauvrement vascularisée ?
++ Le 1/3 moyen
+- Le 1/3 proximal
+- Le 1/3 distal
+- Elles sont identiques
+= L'artère nourricière est une branche de la 1re perforante.
+? Quelle lésion musculaire est presque constante dans les fractures du fémur ?
++ La dilacération du quadriceps
+- La rupture du biceps brachial
+- La rupture du tendon d'Achille
+- La lésion du deltoïde
+= Il faut aussi rechercher des lésions du polytraumatisé.
+? Quel mécanisme donne une fracture oblique ou spiroïde du fémur ?
++ Un traumatisme indirect (syndrome du tableau de bord)
+- Un traumatisme direct
+- Une fracture de fatigue
+- Une contraction musculaire
+= Le traumatisme direct donne des fractures transversales ou comminutives.
+
+@ l779e8dc91a Fracture de l'extrémité inférieure du fémur
+? Quels sont les principaux risques des fractures de l'extrémité inférieure du fémur ?
++ Le cal vicieux et la raideur du genou
+- La paralysie radiale
+- La luxation de l'épaule
+- L'entorse de cheville
+= La pseudarthrose est aussi possible.
+? Dans une fracture supra-condylienne, comment bascule le fragment distal ?
++ En arrière sous l'action des gastrocnémiens (jumeaux)
+- En avant sous l'action du quadriceps
+- En dedans sous l'action des adducteurs
+- Il ne bascule pas
+= L'éperon proximal peut embrocher le quadriceps et la peau.
+? Qu'est-ce qu'une fracture de Hoffa ?
++ Une fracture unicondylienne postérieure dans un plan frontal
+- Une fracture de la rotule
+- Une fracture du plateau tibial
+- Une fracture sus- et inter-condylienne en T
+= La fracture de Trillat est antérieure dans un plan sagittal.
+? Quel nerf peut être étiré dans ces fractures ?
++ Le nerf fibulaire commun (sciatique poplité externe)
+- Le nerf radial
+- Le nerf médian
+- Le nerf fémoral
+= Les vaisseaux fémoro-poplités peuvent aussi être lésés.
+? Quelles fractures sont associées dans 50 % des cas aux fractures supra-condyliennes ?
++ Des fractures étagées (rotule, plateau tibial, pilon, col)
+- Des fractures du crâne
+- Des fractures de la clavicule
+- Des fractures du scaphoïde
+= Elles surviennent souvent dans le cadre d'un polytraumatisme.
+
+@ l20aef73c46 Fracture de la rotule
+? Quel est le mécanisme le plus fréquent de la fracture de la rotule ?
++ Un choc direct sur le genou fléchi
+- Une contraction violente du quadriceps
+- Une torsion du genou en extension
+- Une chute sur la main
+= Le mécanisme indirect, par contraction, donne une fracture transversale.
+? Quel signe clinique traduit la rupture de l'appareil extenseur ?
++ L'impossibilité d'étendre activement le genou
+- Une flexion impossible
+- Une rotation externe de la jambe
+- Une instabilité frontale
+= On palpe une dépression transversale (diastasis).
+? Avec quoi ne faut-il pas confondre une fracture parcellaire supéro-externe de la rotule ?
++ La patella bipartita, anomalie congénitale souvent bilatérale
+- Une luxation de rotule
+- Une fracture du plateau tibial
+- Une maladie d'Osgood-Schlatter
+= Le trait de la bipartita est large et régulier.
+? Quel est le traitement d'une fracture transversale déplacée de la rotule ?
++ Chirurgical, pour rétablir l'appareil extenseur avec ostéosynthèse solide
+- Orthopédique par simple genouillère
+- Abstention
+- Traction continue
+= Une ostéosynthèse solide permet une rééducation précoce.
+? Quelles sont les complications fonctionnelles à long terme de la fracture de la rotule ?
++ La raideur du genou et l'arthrose fémoro-patellaire
+- La paralysie radiale
+- La pseudarthrose du fémur
+- L'instabilité de la cheville
+= Le pronostic dépend du type et de la qualité du traitement.
+? Quelles sont les fonctions de la rotule ?
++ Transmettre les forces au tendon rotulien, renforcer l'extension, protéger la trochlée
+- Fléchir le genou
+- Stabiliser la cheville
+- Produire le liquide synovial
+= Elle guide aussi le tendon quadricipital.
+
+@ l8aa144461c Fracture de l'extrémité proximale du tibia
+? Quel est le mécanisme le plus fréquent des fractures des plateaux tibiaux ?
++ La compression latérale (valgus ou varus forcé, pied fixé au sol)
+- La compression axiale pure
+- La torsion de la jambe
+- La contraction du quadriceps
+= Si le ligament cède, c'est une entorse ; s'il résiste, le plateau se fracture.
+? Un valgus forcé avec LLI résistant fracture quel plateau ?
++ Le plateau tibial externe
+- Le plateau tibial interne
+- La rotule
+- La tubérosité tibiale
+= Le varus forcé avec LLE résistant fracture le plateau interne.
+? Quelles sont les fractures uni-tubérositaires les plus fréquentes ?
++ Les externes (60 %), surtout mixtes séparation-tassement
+- Les internes
+- Les postérieures
+- Les spino-tubérositaires
+= Les uni-tubérositaires internes sont plus rares.
+? Pourquoi les fractures des plateaux tibiaux consolident-elles bien ?
++ L'extrémité supérieure du tibia est richement vascularisée
+- Parce qu'elles ne sont jamais déplacées
+- Parce qu'elles sont toujours opérées
+- Parce qu'il n'y a pas de cartilage
+= Mais leur pronostic fonctionnel reste réservé (cal vicieux, raideur).
+? Quel examen précise le mieux les fractures des plateaux tibiaux ?
++ Le scanner (TDM)
+- La radiographie seule de face
+- L'échographie
+- L'électromyogramme
+= Il apprécie les enfoncements et la complexité.
+? Qu'est-ce qu'une fracture-tassement du plateau tibial ?
++ Un enfoncement du cartilage et de l'os spongieux dans l'épiphyse
+- Une fracture verticale séparant un fragment
+- Une fracture de la diaphyse
+- Une avulsion de la TTA
+= Les enfoncements antérieurs sont les plus fréquents.
+
+@ l58a84b30ac Fracture fermée de la jambe chez l'adulte
+? Pourquoi les fractures de jambe s'ouvrent-elles facilement ?
++ La face antéro-interne du tibia est directement sous-cutanée
+- Parce que le tibia est très profond
+- Parce que la fibula est sous-cutanée
+- Parce que la peau de la jambe est épaisse
+= L'ouverture peut se faire de dedans en dehors par la pointe d'un fragment.
+? Où se situe la zone de faiblesse du squelette jambier ?
++ À la jonction 1/3 moyen - 1/3 inférieur
+- Au plateau tibial
+- À la tubérosité tibiale
+- Au col de la fibula
+= C'est aussi une zone moins vascularisée.
+? Quel mécanisme donne une fracture spiroïde de jambe ?
++ Une torsion, cheville bloquée (accident de ski)
+- Un choc direct violent
+- Un écrasement
+- Une hyperextension du genou
+= Le choc direct donne des fractures transversales ou comminutives.
+? Quelle complication grave est citée pour les fractures de jambe ?
++ Le syndrome des loges
+- La paralysie radiale
+- La luxation de l'épaule
+- La rupture de la coiffe
+= Autres : ostéite, embolie graisseuse, troubles trophiques.
+? Qu'est-ce qu'un 3e fragment « en aile de papillon » ?
++ Un fragment intermédiaire détaché par torsion ou flexion
+- Une fracture de la fibula seule
+- Une fracture articulaire
+- Un fragment de la rotule
+= En flexion, le fragment naît sur la corticale opposée au traumatisme.
+? Pourquoi les fractures bifocales de jambe sont-elles graves ?
++ Le fragment intermédiaire a une vascularisation précaire et elles sont instables
+- Parce qu'elles sont toujours chez l'enfant
+- Parce qu'elles sont stables
+- Parce qu'elles touchent le genou
+= Le déplacement est souvent important.
+
+@ ld4f2bf514e Fracture du pilon tibial
+? Qu'est-ce qu'une fracture du pilon tibial ?
++ Une fracture de l'extrémité distale du tibia atteignant la surface articulaire portante
+- Une fracture de la malléole latérale isolée
+- Une fracture du talus
+- Une fracture de la diaphyse tibiale
+= Le pilon est la portion renflée de l'extrémité inférieure du tibia.
+? Pourquoi la vascularisation du pilon tibial est-elle précaire ?
++ Aucun muscle ne s'insère sur le pilon tibial
+- Parce qu'il est entouré de nombreux muscles
+- Parce que l'artère tibiale est absente
+- Parce qu'il est cartilagineux
+= Comme sur le talus.
+? Quelle est la circonstance fréquente des fractures du pilon tibial ?
++ La chute d'un lieu élevé
+- La chute sur la main
+- Le choc direct sur le genou
+- La torsion du poignet
+= Aussi accidents de travail, de ski, AVP.
+? Pourquoi faut-il réduire en urgence une fracture du pilon tibial ?
++ Les lésions cutanées (phlyctènes, œdème) apparaissent très vite et compliquent le traitement
+- Parce qu'elle consolide en 48 h
+- Parce qu'elle est toujours ouverte
+- Parce qu'elle lèse le nerf radial
+= L'ouverture immédiate est rare.
+? Quel est le pronostic tardif des fractures du pilon tibial ?
++ Sévère, guetté par le cal vicieux et l'arthrose d'une articulation portante
+- Toujours excellent sans séquelle
+- Risque de paralysie radiale
+- Risque de luxation de hanche
+= La consolidation demande environ 3 mois.
+? Quel examen apprécie le mieux la complexité d'une fracture du pilon ?
++ Le scanner
+- La radiographie de face seule
+- L'échographie
+- La scintigraphie
+= La complexité est souvent sous-estimée sur les clichés standard.
