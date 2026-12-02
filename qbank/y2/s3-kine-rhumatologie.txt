@@ -1,0 +1,251 @@
+# 2e année · S3 · Kinésithérapie en rhumatologie
+
+@ l2e90398aab Rééducation de la polyarthrite rhumatoïde
+? Quelle déformation correspond au pouce en Z dans la PR ?
++ Flexion de P1 et extension de P2
+- Extension de P1 et flexion de P2
+- Flexion de P1 et P2
+- Abduction du pouce
+= Le pouce peut aussi être en adductus.
+? Quels paramètres évaluent la douleur inflammatoire de la PR au bilan ?
++ La durée du dérouillage matinal, le nombre de réveils nocturnes et l'EVA
+- Uniquement la douleur à l'effort intense
+- La fréquence cardiaque
+- La température cutanée seule
+= La douleur prédomine la nuit et le matin, surtout aux petites articulations.
+? Quel est le principe de mobilisation chez le patient atteint de PR ?
++ Ne pas déclencher la douleur, préférer l'actif-aidé au passif et éviter la fatigue
+- Aller systématiquement aux amplitudes extrêmes
+- Mobilisations passives forcées douloureuses
+- Renforcement maximal en poussée
+= Il faut aussi encourager le patient.
+? Pendant une poussée de PR, que dominent les moyens de rééducation ?
++ Les moyens préventifs : immobilisation des articulations inflammatoires et courtes mobilisations infra-douloureuses
+- Le renforcement contre forte résistance
+- Les postures en force
+- La course à pied
+= En dehors des poussées, on corrige les séquelles et on fait l'éducation gestuelle.
+? Quel segment rachidien est menacé dans la PR ?
++ La charnière atlas-axis (risque de subluxation)
+- Le rachis lombaire
+- Le sacrum
+- Le coccyx
+= Le rachis est par ailleurs peu touché.
+? Quelle attitude de la hanche est fréquente dans la PR évoluée ?
++ Adduction, rotation latérale et flexion
+- Abduction et rotation médiale
+- Hyperextension
+- Rotation nulle
+= Le genou est souvent en flessum.
+? Quelles prises sont des prises de force ?
++ Les prises cylindriques digito-palmaires
+- La pince termino-terminale
+- La pince pulpo-pulpaire
+- La pince sub-termino-latérale
+= Les pinces pollici-digitales sont des prises fines.
+? Quelle est la position spontanée vicieuse de l'épaule dans la PR ?
++ Adduction et rotation médiale
+- Abduction et rotation latérale
+- Flexion à 90°
+- Extension et rotation latérale
+= Le coude se met en légère flexion et pronation.
+
+@ l4d4bd178df Rééducation de la spondylarthrite ankylosante
+? Quel est le sex-ratio de la spondylarthrite ankylosante ?
++ 9 hommes pour 1 femme
+- 4 femmes pour 1 homme
+- 1 pour 1
+- 2 femmes pour 1 homme
+= Début le plus souvent entre 15 et 40 ans.
+? Où irradient les douleurs fessières de la sacro-iliite ?
++ À la face postérieure de la cuisse sans dépasser le genou
+- Jusqu'au pied
+- Vers l'abdomen
+- Vers l'épaule
+= Elles peuvent être unilatérales, bilatérales ou à bascule.
+? Quelle est l'atteinte périphérique la plus évocatrice de SPA ?
++ Une oligoarthrite asymétrique des membres inférieurs
+- Une polyarthrite symétrique des mains
+- Une arthrite des IPD
+- Une atteinte des temporo-mandibulaires
+= Les arthrites de hanche sont les plus invalidantes.
+? Comment se fait le test du trépied d'Illouz et Coste ?
++ Patient en décubitus ventral, pression sur le sacrum avec le talon de la main
+- Patient debout en appui unipodal
+- Flexion forcée de la hanche
+- Percussion des épineuses cervicales
+= Il cherche à réveiller une douleur sacro-iliaque.
+? Quelle est l'attitude typique du patient atteint de SPA évoluée de profil ?
++ Antéprojection de la tête, hypercyphose dorsale, effacement de la lordose lombaire
+- Hyperlordose lombaire et tête en arrière
+- Scoliose frontale isolée
+- Rachis parfaitement normal
+= On note aussi un flexum des hanches et des genoux.
+? Quelles enthésopathies peuvent révéler une SPA ?
++ Les talalgies (tendon d'Achille, aponévrose plantaire)
+- Une épicondylite isolée du tennis
+- Une ténosynovite de De Quervain
+- Un doigt à ressaut
+= Pubalgie et douleurs du grand trochanter sont aussi possibles.
+? À quel repère osseux correspond la pointe des omoplates ?
++ T7
+- C7
+- L3
+- S2
+= C7 est l'épineuse la plus saillante ; L3 correspond aux crêtes iliaques.
+? Quel facteur climatique augmente la douleur de la SPA ?
++ Le climat froid et humide
+- Le climat chaud et sec
+- L'altitude
+- Aucun
+= La douleur diminue au dérouillage matinal.
+
+@ l81c7496f07 Kinésithérapie des tendinopathies
+? Qu'est-ce qu'une enthésite ?
++ Une inflammation de l'insertion osseuse du tendon
+- Une inflammation de la gaine du tendon
+- Une inflammation de la bourse séreuse
+- Une inflammation de la jonction muscle-tendon
+= La ténosynovite touche la gaine ; la myotendinite la jonction myotendineuse.
+? Quel est le stade 2 d'une tendinopathie ?
++ Douleur constante pendant toute l'activité, disparaissant au repos
+- Douleur qui passe à chaud
+- Douleur continue à l'effort et au repos
+- Absence de douleur
+= Stade 1 : passe à chaud ; stade 3 : douleur continue même au repos.
+? Pourquoi conseille-t-on une alimentation alcalinisante dans les tendinopathies ?
++ Le tendon est fragile en milieu acide
+- Pour augmenter l'acide urique
+- Pour faire maigrir le patient
+- Pour accélérer la contraction musculaire
+= Il faut 4 à 6 semaines pour que le tendon retrouve une alcalinisation correcte.
+? Quels aliments faut-il diminuer pour réduire l'acide oxalique ?
++ Épinards, asperges, tomates, cacao, thé
+- Pommes de terre et carottes
+- Lait et dérivés
+- Bananes et raisins
+= Les abats et sardines apportent de l'acide urique.
+? Quand la chaleur est-elle plus adaptée que le glaçage dans une tendinopathie ?
++ Dans les atteintes chroniques
+- Dans la phase aiguë
+- Jamais
+- Uniquement en cas de plaie
+= Le glaçage est plus efficace en période aiguë.
+? Quelle intensité d'ultrasons est proposée dans le cours pour une tendinite ?
++ 1,5 à 2 W/cm²
+- 10 W/cm²
+- 0,01 W/cm²
+- 25 W/cm²
+= 10 à 15 séances de 10 minutes, 3 fois par semaine.
+? Quels sont les effets du massage transversal profond (MTP) de Cyriax ?
++ Hyperhémie antalgique, diminution des adhérences, effet gate-control
+- Augmentation de l'inflammation
+- Immobilisation du tendon
+- Allongement du muscle de 10 cm
+= Il doit être appliqué exactement sur la lésion.
+? Laquelle de ces situations est une contre-indication au MTP ?
++ Une bursite
+- Une tendinite chronique sans infection
+- Une contracture musculaire
+- Une raideur cicatricielle
+= Contre-indiqué aussi en cas d'infection, de calcifications et de polyarthrite rhumatoïde.
+? En quoi consiste la technique du « cold relax » ?
++ Associer le froid à l'étirement passif du muscle
+- Masser à la chaleur puis contracter
+- Électrostimuler à froid
+- Immobiliser le tendon dans la glace 24 h
+= L'étirement se fait en course externe infra-douloureuse.
+
+@ le83d2f7197 Approche masso-kinésithérapique des tendinopathies scapulaires
+? Quelle articulation permet l'élévation du bras au-delà de 90° ?
++ La scapulo-thoracique (mouvement de sonnette)
+- La sterno-claviculaire seule
+- Le coude
+- L'articulation radio-ulnaire
+= La gléno-humérale assure l'élévation jusqu'à 90°.
+? Quelle est la cause mécanique principale du conflit sous-acromial ?
++ Un déséquilibre entre la coiffe des rotateurs et le deltoïde
+- Une faiblesse du quadriceps
+- Une scoliose lombaire
+- Une rupture du ligament croisé
+= Le conflit correspond aux frottements lors de l'élévation en rotation interne.
+? Selon Neer, que caractérise le stade II du conflit sous-acromial ?
++ La fibrose de la bourse avec tendinite
+- Un simple œdème avec micro-hémorragies
+- Une rupture complète de la coiffe
+- Une luxation de l'épaule
+= Stade I : irritation ; stade III : lésions sévères, rupture dégénérative.
+? Si la mobilité passive de l'épaule est limitée, de quoi s'agit-il ?
++ D'une capsulite rétractile (épaule gelée), pas d'un conflit
+- D'un conflit sous-acromial simple
+- D'une tendinite du biceps
+- D'une épaule normale
+= Dans le conflit, la mobilité passive est normale.
+? Que teste la manœuvre de Jobe ?
++ Le supra-épineux
+- Le sous-scapulaire
+- Le petit rond
+- Le long biceps
+= Bras à 90° d'abduction, 30° de flexion, rotation interne, pouces vers le bas, contre résistance.
+? Comment se fait la manœuvre de Hawkins ?
++ Flexion à 90°, coude fléchi, puis rotation interne en abaissant l'avant-bras
+- Abduction à 180° en rotation externe
+- Extension du coude contre résistance
+- Rotation externe coude au corps
+= Elle recherche un conflit sous-acromial.
+? Qu'est-ce que la position RE2 ?
++ Rotation latérale bras en abduction à 90°
+- Rotation latérale bras le long du corps
+- Rotation latérale bras en flexion à 90°
+- Rotation médiale main dans le dos
+= RE1 : bras le long du corps ; RE3 : bras en flexion à 90°.
+
+@ l5ee76d0336 Rééducation de l'épaule capsulaire
+? Qu'est-ce que la capsulite rétractile ?
++ Une rétraction de la capsule qui bloque l'épaule (« épaule gelée »)
+- Une rupture du supra-épineux
+- Une luxation antérieure
+- Une arthrose acromio-claviculaire
+= Elle peut être assimilée à une algodystrophie localisée à l'épaule.
+? Combien de temps dure la phase chaude de la capsulite ?
++ Environ 2 à 3 semaines
+- 1 jour
+- 2 ans
+- 6 mois
+= Douleurs intenses inflammatoires, impotence majeure.
+? En combien de temps la capsulite guérit-elle spontanément ?
++ 12 à 18 mois
+- 1 semaine
+- 3 semaines
+- Jamais
+= En principe sans séquelles.
+? Qu'est-ce que le schéma capsulaire de Cyriax à l'épaule ?
++ Limitation de la rotation latérale > abduction > flexion, identique en actif et passif
+- Limitation isolée de la rotation médiale
+- Limitation uniquement active
+- Mobilité passive normale
+= C'est un signe pathognomonique de capsulite en phase 2.
+? Quel signe est important à rechercher en phase 1 de capsulite ?
++ La bascule précoce de la scapula au début de l'élévation
+- La perte du réflexe tricipital
+- Le signe de Berger
+- Le dos de fourchette
+= C'est la modification du rythme scapulo-huméral.
+? Quelle règle guide la rééducation en phase chaude ?
++ Ne jamais déclencher de douleur pendant les séances
+- Forcer les amplitudes pour éviter la raideur
+- Immobiliser l'épaule en écharpe toute la journée
+- Faire des mobilisations sous anesthésie
+= On évite l'écharpe permanente et on éduque le patient.
+? En phase froide, quelles techniques privilégie-t-on ?
++ Les mobilisations spécifiques qui étirent la portion capsulaire rétractée
+- Le repos strict
+- La cryothérapie seule
+- Le port permanent d'une écharpe
+= On restaure aussi le rythme scapulo-huméral et la force.
+? Quelle rotation est souvent limitée en phase séquellaire ?
++ La rotation médiale (position main-dos difficile)
+- La rotation latérale uniquement
+- Aucune
+- La flexion du coude
+= Elle est liée à des adhérences du long biceps dans la coulisse.
