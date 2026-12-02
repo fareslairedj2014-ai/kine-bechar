@@ -1,0 +1,469 @@
+# 1re année · Anatomie physiologie
+
+@ l783110c78c La cellule
+? Comment définit-on la cellule ?
++ La plus petite portion de matière vivante capable de vivre de manière complète
+- Un ensemble d'organes
+- Un tissu spécialisé
+- Une molécule d'ADN
+= Elle est unité de reproduction, d'information et de fonction.
+? Quelle forme ont les cellules nerveuses ?
++ Ramifiées
+- Sphériques
+- Fusiformes
+- Polyédriques
+= Hématies sphériques, cellules musculaires fusiformes, épithéliales polyédriques.
+? Quelle est la particularité des globules rouges ?
++ Ils sont dépourvus de noyau
+- Ils ont plusieurs noyaux
+- Ils sont fusiformes
+- Ils sont des fragments de cellules
+= Ce sont de petites cellules rondes aplaties d'environ 8 µm.
+? Que sont les plaquettes ?
++ Des fragments de grandes cellules de la moelle osseuse
+- Des cellules nucléées complètes
+- Des globules blancs
+- Des cellules nerveuses
+= On les appelle aussi thrombocytes.
+? De quoi est composée la membrane cellulaire ?
++ D'une double couche de phospholipides avec des protéines insérées
+- D'une couche de cellulose
+- D'une couche d'os
+- D'une seule couche de cholestérol pur
+= Épaisseur de 6 à 10 nm.
+? Quel organite fabrique les protéines sécrétées par la cellule ?
++ Le réticulum endoplasmique rugueux
+- Le réticulum endoplasmique lisse
+- Le cytosquelette
+- La membrane plasmique
+= Sa surface est couverte de ribosomes.
+? Quel est le rôle du réticulum endoplasmique lisse ?
++ La formation des corps gras, du cholestérol et des lipoprotéines
+- La synthèse des protéines sécrétées
+- La division cellulaire
+- La contraction musculaire
+= Il est particulièrement développé dans les cellules du foie.
+? Quel élément du cytosquelette participe à la division et à la mobilité cellulaire ?
++ Les microtubules
+- Les ribosomes
+- Les lysosomes
+- Les citernes
+= Le cytosquelette comprend aussi microfilaments et filaments intermédiaires.
+? Quelle est la caractéristique de la cellule musculaire striée ?
++ Très allongée, avec de nombreux noyaux périphériques
+- Courte, avec un noyau central unique
+- Sans noyau
+- Étoilée
+= La cellule musculaire lisse a un noyau unique et central.
+
+@ lf1d04a82a4 Les tissus de l'organisme
+? Quels sont les quatre types principaux de tissus ?
++ Conjonctif, épithélial, musculaire et nerveux
+- Osseux, sanguin, cutané et graisseux
+- Lisse, strié, cardiaque et nerveux
+- Dur, mou, liquide et gazeux
+= L'étude des tissus est l'histologie.
+? Quel est le tissu le plus répandu dans le corps ?
++ Le tissu conjonctif
+- Le tissu nerveux
+- Le tissu épithélial
+- Le tissu musculaire
+= C'est un tissu de remplissage, innervé et vascularisé.
+? Quelles cellules produisent la substance fondamentale du tissu conjonctif ?
++ Les fibroblastes
+- Les adipocytes
+- Les neurones
+- Les hématies
+= La matrice a la consistance d'un gel.
+? Qu'est-ce qui relie un muscle à un os ?
++ Le tendon
+- Le ligament
+- Le cartilage
+- La synoviale
+= Les ligaments relient un os à un os.
+? Quelle est la particularité du cartilage par rapport aux autres tissus conjonctifs ?
++ Il ne contient ni vaisseaux ni nerfs
+- Il est très vascularisé
+- Il est liquide
+- Il ne contient pas de fibres
+= Ses cellules matures sont les chondrocytes.
+? Quelles fibres sont très étirables et présentes dans la peau, les vaisseaux et les poumons ?
++ Les fibres élastiques
+- Les fibres de collagène
+- Les fibres de réticuline
+- Les fibres musculaires
+= Le collagène est résistant (os, tendons, ligaments).
+? Quelle est la caractéristique d'un épithélium ?
++ Cellules jointives, polarisé, non vascularisé mais innervé
+- Cellules dispersées dans une matrice abondante
+- Très vascularisé et non innervé
+- Uniquement liquide
+= On distingue épithélium de revêtement et glandulaire.
+? Quels rôles assure le tissu adipeux ?
++ Énergétique, protection contre les chocs et isolant thermique
+- Contraction et conduction nerveuse
+- Transport de l'oxygène
+- Production d'hormones thyroïdiennes
+= C'est le plus grand réservoir lipidique.
+
+@ l7b3f8817d6 L’appareil respiratoire
+? Qu'est-ce que l'hématose ?
++ L'échange gazeux entre O2 et CO2 au niveau des poumons
+- Le transport du sang dans les veines
+- La fabrication des globules rouges
+- La respiration cutanée
+= La ventilation correspond aux échanges aériens intérieur/extérieur.
+? Quels sont les rôles des fosses nasales ?
++ Réchauffer, humidifier et filtrer l'air, résonance de la voix et olfaction
+- Uniquement l'odorat
+- La déglutition
+- Les échanges gazeux
+= Elles s'ouvrent en arrière dans le pharynx par les choanes.
+? Qu'est-ce que le pharynx ?
++ Un carrefour aéro-digestif d'environ 13 cm
+- Le début des bronches
+- Un organe de la phonation uniquement
+- Une partie du poumon
+= Il se divise en naso-, oro- et laryngopharynx.
+? Quel organe est spécialisé dans la phonation ?
++ Le larynx
+- La trachée
+- Le pharynx
+- La bronche
+= Il est situé sous l'os hyoïde, au-dessus de la trachée.
+? Quelles sont les vraies cordes vocales ?
++ Les inférieures, musculaires et rapprochées
+- Les supérieures, fibreuses et écartées
+- Les quatre sont équivalentes
+- Il n'y en a qu'une
+= Leur écartement et rapprochement permettent la phonation.
+? Quelle est la longueur de la trachée ?
++ 10 à 12 cm
+- 2 cm
+- 30 cm
+- 1 m
+= Diamètre d'environ 2,5 cm ; anneaux cartilagineux en fer à cheval.
+? Quelle bronche souche est la plus longue, horizontale et grêle ?
++ La bronche gauche
+- La bronche droite
+- Les deux sont identiques
+- La trachée
+= La droite est plus courte et plus verticale.
+? Combien de bronches lobaires y a-t-il de chaque côté ?
++ Trois à droite et deux à gauche
+- Deux à droite et trois à gauche
+- Une de chaque côté
+- Quatre de chaque côté
+= Elles se divisent ensuite en bronches segmentaires.
+? Quel épithélium tapisse la trachée ?
++ Prismatique pseudostratifié cilié
+- Pavimenteux simple
+- Cubique stratifié
+- Musculaire lisse
+= Les cils propulsent le mucus vers le pharynx.
+
+@ la303825c6a Le système cardio-vasculaire
+? Où se situe le cœur ?
++ Dans le médiastin, un peu à gauche, en arrière du sternum, sur le diaphragme
+- Dans l'abdomen
+- À droite du thorax, sous le foie
+- Dans le cou
+= Il s'étend de la 2e côte au 5e espace intercostal.
+? Quel est le poids du cœur d'un adulte ?
++ 300 à 350 g
+- 30 g
+- 1 kg
+- 1500 g
+= Sa taille est d'environ 1,5 fois le poing fermé.
+? À quel niveau se situe la pointe du cœur ?
++ Au 5e espace intercostal
+- Au 2e espace intercostal
+- Sous la clavicule
+- Au niveau de l'ombilic
+= Elle est formée uniquement par le ventricule gauche.
+? Quelle est la tunique contractile du cœur ?
++ Le myocarde
+- Le péricarde
+- L'endocarde
+- L'épicarde fibreux
+= L'endocarde tapisse l'intérieur des cavités.
+? Combien de veines pulmonaires arrivent dans l'oreillette gauche ?
++ Quatre
+- Deux
+- Une
+- Six
+= Elles ramènent le sang oxygéné des poumons.
+? Quelles veines se jettent dans l'oreillette droite ?
++ Les veines caves supérieure et inférieure et le sinus coronaire
+- Les veines pulmonaires
+- L'aorte
+- L'artère pulmonaire
+= Le sinus coronaire ramène le sang du myocarde.
+? Quelle valve sépare l'oreillette gauche du ventricule gauche ?
++ La valve mitrale
+- La valve tricuspide
+- La valve aortique
+- La valve pulmonaire
+= La tricuspide sépare l'oreillette et le ventricule droits.
+? Quel ventricule a la paroi la plus épaisse ?
++ Le ventricule gauche
+- Le ventricule droit
+- Les deux sont identiques
+- Aucun ventricule n'a de muscle
+= Il représente l'essentiel de la masse myocardique.
+? Combien de feuillets possède la valve tricuspide ?
++ Trois
+- Deux
+- Quatre
+- Un
+= La mitrale en possède deux.
+
+@ l3cab56a022 L'appareil digestif
+? Quelle est la longueur du tube digestif chez le vivant ?
++ Environ 4,5 m
+- 50 cm
+- 20 m
+- 1 m
+= Il mesure 8 à 9 m sur le cadavre (absence de tonus).
+? Quelles sont les glandes annexes du tube digestif ?
++ Glandes salivaires, foie et pancréas
+- Thyroïde et surrénales
+- Rein et rate
+- Hypophyse et thymus
+= Le tube digestif va de l'œsophage au canal anal.
+? Quelle tunique du tube digestif est responsable du péristaltisme ?
++ La musculeuse
+- La muqueuse
+- La sous-muqueuse
+- La séreuse
+= Plan interne circulaire et plan externe longitudinal.
+? Quel est l'effet du parasympathique sur le tube digestif ?
++ Il augmente la sécrétion et la motilité
+- Il diminue la sécrétion et la motilité
+- Il n'a aucun effet
+- Il paralyse l'intestin
+= Le sympathique les diminue.
+? Quel est le principal nerf parasympathique du tube digestif ?
++ Le nerf pneumogastrique (vague)
+- Le nerf facial
+- Le nerf phrénique
+- Le nerf sciatique
+= Le facial innerve les glandes salivaires.
+? Quels plexus nerveux intrinsèques possède le tube digestif ?
++ Le plexus sous-muqueux de Meissner et le plexus myentérique d'Auerbach
+- Le plexus brachial et lombaire
+- Le plexus solaire uniquement
+- Aucun
+= Ils coordonnent le fonctionnement du tube.
+? Quelle est une fonction du péritoine ?
++ Permettre la motilité des organes sans frottement
+- Produire la bile
+- Absorber les nutriments
+- Fabriquer les globules rouges
+= Il fixe aussi certains organes et limite l'extension des infections.
+? Quel processus correspond au passage des produits de digestion vers le sang ?
++ L'absorption
+- L'ingestion
+- La propulsion
+- La défécation
+= Il y a six processus : ingestion, propulsion, digestion mécanique et chimique, absorption, défécation.
+
+@ l6e5fd8ba70 L'appareil urinaire
+? Où se situent les reins ?
++ En rétropéritonéal, dans les fosses lombaires, entre T12 et L3
+- Dans le bassin, devant la vessie
+- Dans la cavité péritonéale, sous l'ombilic
+- Dans le thorax
+= Le rein droit est classiquement plus bas que le gauche.
+? Quel est le poids d'un rein ?
++ Environ 150 g
+- 1 kg
+- 15 g
+- 500 g
+= Longueur 10 à 12 cm.
+? Quelle est l'unité fonctionnelle du rein ?
++ Le néphron
+- Le glomérule seul
+- Le calice
+- Le bassinet
+= Chaque rein en contient 1 à 1,2 million.
+? Quelle structure sécrète la rénine ?
++ L'appareil juxta-glomérulaire
+- La capsule de Bowman
+- Le tube collecteur
+- La vessie
+= La rénine participe à la régulation de la tension artérielle.
+? Quel débit sanguin reçoivent les reins ?
++ Environ 1,2 L par minute
+- 50 mL par minute
+- 10 L par minute
+- 1 L par jour
+= L'artère rénale entre par le hile.
+? Pourquoi l'uretère pénètre-t-il dans la vessie par un trajet oblique ?
++ C'est un système anti-reflux
+- Pour accélérer la miction
+- Pour filtrer l'urine
+- Sans raison
+= L'uretère est péristaltique, long de 20 à 30 cm.
+? À partir de quel volume apparaît habituellement l'envie d'uriner ?
++ 250 à 300 mL
+- 20 mL
+- 2 L
+- 1 L
+= La capacité peut aller jusqu'à 700-800 mL.
+? Quelle est la longueur de l'urètre chez la femme ?
++ Environ 3 cm
+- Environ 20 cm
+- Environ 50 cm
+- Environ 1 cm
+= Chez l'homme il mesure environ 20 cm.
+? Quelle quantité d'urine primitive les reins filtrent-ils par jour ?
++ Environ 180 litres, dont 1 % seulement est éliminé
+- 1,5 litre seulement
+- 18 litres
+- 1000 litres
+= Trois processus : filtration, réabsorption, sécrétion.
+? Quel muscle de la vessie permet sa contraction ?
++ Le détrusor
+- Le trigone
+- Le psoas
+- Le diaphragme
+= Il appartient à la tunique musculeuse.
+
+@ l90ce4044d8 L’appareil génital
+? Quelles sont les deux fonctions du testicule ?
++ Exocrine (spermatozoïdes) et endocrine (testostérone)
+- Digestive et respiratoire
+- Uniquement hormonale
+- Uniquement de stockage
+= L'activité génitale masculine est continue après la puberté.
+? Pourquoi les testicules sont-ils situés dans le scrotum ?
++ Pour les maintenir vers 35 °C, température nécessaire à la production des gamètes
+- Pour les protéger des chocs uniquement
+- Pour faciliter la miction
+- Sans raison particulière
+= Au-delà, aucune production de gamètes ne serait possible.
+? Quelles cellules testiculaires fabriquent la testostérone ?
++ Les cellules de Leydig
+- Les cellules de Sertoli
+- Les cellules germinales
+- Les spermatozoïdes
+= Les cellules de Sertoli produisent des substances nécessaires à la spermatogenèse.
+? Quel est le rôle de l'épididyme ?
++ Stockage et maturation des spermatozoïdes
+- Production de testostérone
+- Sécrétion de l'urine
+- Production du liquide prostatique
+= Le trajet le long de l'épididyme dure environ 3 jours.
+? Quelle glande fournit la majeure partie du volume du sperme ?
++ Les vésicules séminales
+- La prostate
+- Les glandes de Cowper
+- Les testicules
+= La prostate en fournit environ 25 %.
+? Quelle partie du spermatozoïde contient l'information génétique ?
++ La tête
+- Le flagelle
+- Le corps (pièce intermédiaire)
+- L'acrosome seul
+= L'acrosome contient des enzymes ; le flagelle permet le déplacement.
+? Où se jettent les canaux éjaculateurs ?
++ Dans l'urètre prostatique
+- Dans la vessie
+- Dans l'épididyme
+- Dans le rectum
+= Ils traversent la prostate.
+
+@ lff2f114c49 Le système nerveux
+? Dans quel sens l'axone conduit-il l'influx nerveux ?
++ Du corps cellulaire vers les arborisations terminales (cellulifuge)
+- Des arborisations vers le corps cellulaire
+- Dans les deux sens
+- Il ne conduit pas d'influx
+= Les dendrites reçoivent l'information.
+? Où trouve-t-on des neurones bipolaires ?
++ Dans la rétine et l'oreille
+- Dans le cortex moteur uniquement
+- Dans les muscles
+- Dans la peau
+= Les neurones unipolaires sont dans la moelle épinière.
+? Quelle est la longueur approximative de la moelle épinière dans ce cours ?
++ Environ 50 cm pour 1 cm de diamètre
+- 5 cm
+- 2 m
+- 10 cm
+= Elle s'étend du trou occipital à L1-L2.
+? D'où partent les nerfs du plexus brachial ?
++ Du renflement cervical de la moelle
+- Du renflement lombaire
+- Du cerveau
+- Du sacrum
+= Le renflement lombaire donne le plexus lombo-sacré.
+? Quelle forme a la substance grise de la moelle ?
++ Un H (ou papillon)
+- Un cercle
+- Un triangle
+- Une étoile
+= Elle est entourée par la substance blanche.
+? Que contiennent les cornes antérieures de la moelle ?
++ Les neurones moteurs
+- Les neurones sensitifs
+- Les motoneurones viscéraux uniquement
+- Le liquide céphalo-rachidien
+= Les cornes postérieures contiennent les neurones sensitifs.
+? Qu'est-ce que l'arc réflexe médullaire ?
++ Une réponse rapide passant par la moelle sans attendre le cerveau
+- Une réflexion consciente
+- Un mouvement volontaire
+- Un réflexe cérébral uniquement
+= Exemple : retirer la main d'une casserole brûlante.
+? Qu'est-ce que le filum terminal ?
++ Un filament fibreux issu des méninges, s'étendant jusqu'au coccyx
+- Un nerf moteur
+- Le canal de l'épendyme
+- Une vertèbre
+= C'est un vestige de l'embryogenèse.
+
+@ lcb657e83de Le système lymphatique
+? Quel est le rôle des vaisseaux lymphatiques ?
++ Ramener dans le sang le liquide interstitiel et les protéines échappés des capillaires
+- Transporter l'oxygène
+- Produire la bile
+- Filtrer l'urine
+= Une fois dans les vaisseaux, le liquide interstitiel devient la lymphe.
+? Comment s'appellent les vaisseaux lymphatiques de l'intestin grêle ?
++ Les chylifères
+- Les capillaires sanguins
+- Les veinules portes
+- Les canalicules biliaires
+= Ils transportent le chyle, riche en lipides.
+? Où se jette le canal thoracique ?
++ Dans la veine sous-clavière gauche
+- Dans la veine sous-clavière droite
+- Dans l'aorte
+- Dans le cœur droit directement
+= Il naît de la citerne de Pecquet dans l'abdomen.
+? Que draine le canal lymphatique droit ?
++ La moitié droite de la tête, du cou, du thorax et le membre supérieur droit
+- Tout le corps
+- Les membres inférieurs
+- L'intestin seulement
+= Il se jette dans la veine sous-clavière droite.
+? Où se trouvent les lymphocytes T dans le ganglion ?
++ Dans le cortex profond (paracortex)
+- Dans le cortex externe
+- Dans la capsule
+- Dans le vaisseau afférent
+= Le cortex externe abrite les follicules de lymphocytes B.
+? Quels sont les organes lymphoïdes primaires ?
++ La moelle osseuse et le thymus
+- La rate et les amygdales
+- Les ganglions
+- Les plaques de Peyer
+= Les organes secondaires sont les lieux de la réponse immunitaire.
+? Un ganglion volumineux mais non douloureux peut évoquer…
++ Une métastase cancéreuse
+- Une infection aiguë banale
+- Un effort physique
+- Une déshydratation
+= Infecté, le ganglion est inflammatoire et douloureux.
