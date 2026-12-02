@@ -1,0 +1,197 @@
+# 1re année · Informatique - Internet
+
+@ l8de97561a1 L’environnement de travail
+? Quelle est la différence entre hardware et software ?
++ Le hardware est le matériel, le software les logiciels
+- Le hardware est le logiciel, le software le matériel
+- Ce sont deux types de clavier
+- Ce sont deux navigateurs
+= Les logiciels traitent et analysent les données.
+? Lequel est un périphérique d'entrée ?
++ Le clavier
+- L'écran
+- L'imprimante
+- Le haut-parleur
+= La souris et le scanner sont aussi des périphériques d'entrée.
+? Lequel est un périphérique de sortie ?
++ L'imprimante
+- La souris
+- Le scanner
+- Le clavier
+= L'écran et le haut-parleur aussi.
+? Quel est le rôle d'un système d'exploitation ?
++ Faire l'interface entre l'utilisateur et la machine
+- Créer des diaporamas
+- Envoyer des courriels uniquement
+- Dessiner des graphiques
+= Exemples : Windows, macOS, Ubuntu (libre).
+? Quel logiciel est un tableur ?
++ Excel
+- Word
+- PowerPoint
+- Firefox
+= Il manipule des feuilles de calcul et des graphiques.
+? À quoi sert un logiciel de PréAO comme PowerPoint ?
++ Réaliser des diaporamas
+- Calculer des statistiques
+- Naviguer sur le web
+- Écrire des courriels
+= PréAO : présentation assistée par ordinateur.
+
+@ l5ee24f1280 Gestion des fichiers
+? Qu'est-ce qu'un dossier en informatique ?
++ Un emplacement de rangement des fichiers
+- Un programme
+- Un périphérique
+- Un virus
+= Les dossiers s'organisent en arborescence.
+? Dans l'analogie de l'armoire, que représente le disque dur ?
++ L'armoire
+- Les feuilles
+- Les chemises
+- Les tiroirs
+= Les dossiers sont les tiroirs, les fichiers les feuilles.
+? À quoi sert l'extension d'un fichier ?
++ À indiquer son format et les logiciels pouvant l'ouvrir
+- À protéger le fichier par un mot de passe
+- À compresser le fichier
+- À supprimer le fichier
+= Exemple : .pdf, .docx.
+? Quels sont les deux volets de l'explorateur de fichiers Windows ?
++ Le volet d'exploration (arborescence) et le volet contenu
+- Le volet image et le volet son
+- Le volet clavier et le volet souris
+- Le volet internet et le volet courriel
+= Le volet contenu affiche le dossier sélectionné.
+? Qu'est-ce qu'un format propriétaire ?
++ Un format connu seulement de son auteur, non publié
+- Un format gratuit et ouvert
+- Un format d'image uniquement
+- Un format sans extension
+= Le PDF s'ouvre avec des lecteurs sur chaque système.
+
+@ l48791d424d Réalisation des documents courts
+? Comment épingler Word à la barre des tâches ?
++ Clic droit sur l'icône Word puis « Épingler à la barre des tâches »
+- Double-clic sur le bureau
+- Supprimer l'icône
+- Redémarrer l'ordinateur
+= On peut aussi créer un raccourci sur le bureau.
+? Quel logiciel sert au traitement de texte ?
++ Word
+- Excel
+- PowerPoint
+- Outlook
+= Il permet de saisir, modifier et mettre en forme un texte.
+? Comment ouvrir Word sous Windows 10 ?
++ Démarrer > Toutes les applications > Microsoft Office > Word
+- Clic droit sur la corbeille
+- Panneau de configuration > Son
+- Il ne s'ouvre pas sous Windows
+= Un raccourci permet de l'ouvrir en un clic.
+
+@ la7188275e1 Intégration des images et des tableaux
+? Comment s'appelle l'intersection d'une ligne et d'une colonne d'un tableau ?
++ Une cellule
+- Une bordure
+- Un onglet
+- Une marge
+= Un tableau est composé de lignes et de colonnes.
+? Dans quel onglet insérer un tableau dans Word ?
++ L'onglet Insertion
+- L'onglet Révision
+- L'onglet Affichage
+- L'onglet Fichier
+= Puis icône Tableau du groupe Tableaux.
+? Quels onglets servent à mettre en forme un tableau Word ?
++ Création et Disposition
+- Accueil et Fichier
+- Révision et Affichage
+- Publipostage et Références
+= Création : bordures et styles ; Disposition : dimensions et alignement.
+
+@ lfa49888656 Intégration des information graphiques
+? Quel graphique montre la part de chaque élément dans un tout ?
++ Le graphique en secteurs
+- L'histogramme
+- Les courbes
+- Les barres
+= Il représente toujours une seule série de données.
+? Quel graphique convient aux changements sur de courtes périodes avec beaucoup de données ?
++ Les courbes
+- Les secteurs
+- Un tableau sans graphique
+- Une image
+= Les points sont reliés entre eux.
+? Que faut-il faire avant d'insérer un graphique dans Excel ?
++ Sélectionner les données et choisir le type adapté
+- Supprimer les données
+- Fermer Excel
+- Imprimer la feuille
+= Puis onglet Insertion > groupe Graphiques.
+
+@ l1c31ddace1 Echanger et communiquer a distance
+? Qu'est-ce qu'un hashtag ?
++ Un mot-clé précédé du signe # qui permet de retrouver des messages
+- Un virus
+- Un mot de passe
+- Une adresse IP
+= Très utilisé sur Twitter pour la visibilité.
+? Quel réseau social est centré sur la vidéo ?
++ YouTube
+- Twitter
+- Facebook uniquement
+- LinkedIn
+= C'est la première plateforme d'hébergement de vidéos.
+? Pourquoi adapter ses contenus à chaque réseau social ?
++ Chaque réseau a ses usages et sa syntaxe propres
+- Pour gagner de l'argent uniquement
+- Pour éviter d'être lu
+- Ce n'est pas utile
+= Les contenus ne doivent pas être simplement dupliqués.
+
+@ l4bd6d2e150 Recherche de l’information
+? Qu'est-ce qu'un moteur de recherche ?
++ Un logiciel qui explore les pages web et les indexe par mots-clés
+- Un annuaire fait par des humains
+- Un catalogue de bibliothèque
+- Un réseau social
+= Exemples : Google, Bing, Yahoo.
+? Qu'est-ce qu'un métamoteur ?
++ Un outil qui interroge plusieurs moteurs de recherche puis trie les résultats
+- Un moteur de voiture
+- Un antivirus
+- Un annuaire papier
+= Exemple : dogpile.
+? Comment sont classés les sites dans un annuaire web ?
++ Par catégories, souvent recensés par des humains
+- Au hasard
+- Par adresse IP
+- Par taille de fichier
+= Exemple cité : Dmoz.
+
+@ l0510ddaa49 Intégration de la dimension éthique et le respect de la déontologie
+? L'anonymat sur Internet est-il réel ?
++ Non, chaque activité laisse des traces permettant d'identifier l'utilisateur
+- Oui, totalement
+- Oui, si on utilise Google
+- Oui, la nuit seulement
+= L'anonymat relève plus du mythe que de la réalité.
+? Qu'est-ce qu'une adresse IP ?
++ Un identifiant unique attribué par le fournisseur d'accès à chaque connexion
+- Un mot de passe
+- Une adresse e-mail
+- Un nom de fichier
+= Exemple : 80.10.246.157.
+? Quelle est la principale motivation des créateurs de logiciels malveillants (malwares) ?
++ Criminelle : voler des informations ou extorquer de l'argent
+- La reconnaissance uniquement
+- L'aide aux utilisateurs
+- La recherche universitaire
+= Contrairement aux virus voyants, le malware reste discret.
+? Quel conseil protège son identité numérique ?
++ Utiliser une adresse e-mail différente pour chaque activité
+- Publier son mot de passe
+- Utiliser la même adresse partout
+- Désactiver toute sécurité
+= Prouver son identité en ligne repose sur la cryptographie.
