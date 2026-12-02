@@ -1,0 +1,75 @@
+# 3e année · Information, éducation et communication
+
+@ l9a03a3e0f5 Information, éducation, communication
+? Comment se définit l'information ?
++ La transmission d'un message, à sens unique
+- Un échange réciproque entre deux personnes
+- Le développement de l'autonomie de l'individu
+- La mise en commun d'émotions
+= Informer, c'est transmettre des renseignements en vue d'une sensibilisation.
+? Quelle est l'étymologie du mot « éducation » ?
++ Du latin ex-ducere : guider, conduire hors
+- Du latin communicare : mettre en commun
+- Du grec ergon : travail
+- Du grec psyché : âme
+= L'éducation vise à développer l'autonomie et l'épanouissement.
+? Que signifie étymologiquement « communiquer » ?
++ Mettre en commun, être en relation avec
+- Transmettre à sens unique
+- Guider hors de
+- Soigner
+= Du latin communicare.
+? Quel est le but de l'IEC dans un programme de santé ?
++ Provoquer des changements de comportement et d'attitudes mesurables chez des groupes ciblés
+- Remplacer les traitements médicaux
+- Augmenter le nombre d'hospitalisations
+- Diffuser des informations sans objectif
+= Elle se base sur des besoins exprimés par les groupes ciblés.
+? Dans le schéma de la communication, qu'est-ce que le feed-back ?
++ La réaction du récepteur qui revient vers l'émetteur
+- Le message initial
+- Le bruit qui perturbe la communication
+- Le support du message
+= Il peut être verbal ou non verbal et régule la communication.
+? Qu'est-ce que le codage ?
++ Traduire l'idée à transmettre en signes adaptés au récepteur
+- Traduire dans son propre langage ce qu'on a reçu
+- Tout ce qui fait perdre de l'information
+- La réponse du récepteur
+= Le décodage est l'opération inverse, faite par le récepteur.
+? Que désignent les « bruits » dans la communication ?
++ Tout ce qui fait perdre de l'information et altère la compréhension
+- Le contenu du message
+- La réponse du récepteur
+- Le choix du vocabulaire
+= Exemples : voix trop basse, mouvements, distraction.
+? Que recouvre la communication para-verbale ?
++ L'intonation, le rythme et le volume de la voix
+- Les mots employés
+- Les postures et les mimiques
+- Les vêtements
+= La communication non verbale correspond au langage du corps.
+? Selon ce cours, quelle part de la communication passe par le langage corporel ?
++ 55 %
+- 7 %
+- 38 %
+- 100 %
+= 7 % pour les mots et 38 % pour l'intonation de la voix.
+? Comment Alex Mucchielli appelle-t-il le désaccord entre la parole et les expressions du corps ?
++ La communication paradoxale
+- Le feed-back
+- Le codage
+- L'écoute active
+= Ce désaccord induit malentendus et incompréhensions.
+? Quelle condition favorise une écoute de qualité ?
++ L'empathie : se mettre à la place de l'autre
+- Interrompre souvent l'interlocuteur
+- Préparer sa réponse pendant qu'il parle
+- Juger son discours
+= Écouter n'implique pas forcément être d'accord.
+? Quel est un critère d'une communication verbale efficace ?
++ Un message bref, avec des termes simples, clairs et précis
+- Un vocabulaire très technique
+- Un débit très rapide
+- Un message long et détaillé
+= Il doit être transmis en temps et lieu opportuns.

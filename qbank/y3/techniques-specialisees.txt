@@ -1,0 +1,51 @@
+# 3e année · Techniques spécialisées en kinésithérapie
+
+@ l15ee7252e0 Bobath
+? Quel est le schéma spastique typique du membre supérieur chez l'hémiplégique ?
++ La triple flexion
+- La triple extension
+- L'abduction-rotation externe
+- La flaccidité permanente
+= Le membre inférieur est en triple extension.
+? Quel est le but de la posture d'inhibition en période flasque ?
++ Retarder l'apparition de la spasticité
+- Renforcer la spasticité
+- Provoquer une subluxation de l'épaule
+- Supprimer la motricité volontaire
+= En période spastique, elle normalise le tonus par inhibition.
+? Quel risque concerne l'épaule en période flasque ?
++ La subluxation inférieure
+- La luxation postérieure systématique
+- La fracture de la clavicule
+- L'ankylose immédiate
+= Un coussin dans le plan de l'omoplate lutte contre l'antéposition.
+? Pourquoi place-t-on le coussin sur les doigts et non dans la paume ?
++ Le contact palmaire favorise le grasping réflexe et la flexion de la main
+- Pour refroidir la main
+- Pour provoquer la flexion des doigts
+- Parce que la paume est insensible
+= Doigts écartés et tendus.
+? En décubitus dorsal, comment place-t-on le membre inférieur en posture d'inhibition ?
++ Hanche en flexion, abduction, rotation externe ; genou fléchi ; cheville en flexion dorsale
+- Hanche en extension, adduction, rotation interne
+- Genou en extension complète et pied en varus équin
+- Membre laissé libre sans coussin
+= Un coussin sous la voûte plantaire évite le varus équin.
+? Quel réflexe est utilisé quand on demande au patient de regarder son membre hémiplégique ?
++ Le réflexe tonique asymétrique du cou
+- Le réflexe rotulien
+- Le réflexe de Babinski
+- Le réflexe cornéen
+= Tourner la tête vers le bras facilite son extension.
+? Quel avantage a le décubitus latéral côté hémiplégique contre la table ?
++ Il favorise la coaptation articulaire, notamment gléno-humérale
+- Il augmente le risque de subluxation
+- Il renforce le schéma spastique
+- Il empêche toute mobilisation
+= L'omoplate est plaquée contre la table.
+? Pourquoi éviter les mobilisations douloureuses chez l'hémiplégique ?
++ Elles créent des épines irritatives qui renforcent la spasticité
+- Elles diminuent toujours la spasticité
+- Elles n'ont aucun effet
+- Elles accélèrent la récupération
+= La posture se place après étirement des muscles axiaux spastiques.

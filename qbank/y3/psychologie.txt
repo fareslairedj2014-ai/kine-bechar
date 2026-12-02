@@ -1,0 +1,87 @@
+# 3e année · Psychologie
+
+@ lb13de04e00 Psychologie et kinésithérapie
+? Quelle est l'étymologie du mot « psychologie » ?
++ Psyché (âme) et logos (discours)
+- Psyché (corps) et nomos (règle)
+- Ergon (travail) et logos (science)
+- Pathos (souffrance) et logos (discours)
+= Littéralement : la science de l'âme.
+? Pourquoi la relation soignant-soigné est-elle dite asymétrique ?
++ Le soignant possède les connaissances, le soigné est en demande sans les avoir
+- Le patient sait toujours plus que le soignant
+- Les deux ont exactement le même rôle
+- Elle ne dure qu'une séance
+= C'est un « lien bilatéral asymétrique » (Pitte, 2019).
+? Quelles sont les quatre facettes de la relation soignant-soigné selon Malaboeuf ?
++ Civilité, fonctionnelle, compréhension (empathie), aide thérapeutique
+- Autorité, obéissance, contrôle, sanction
+- Information, éducation, communication, évaluation
+- Choc, déni, colère, acceptation
+= D'autres formes existent : counselling, relation éducative…
+? Quel modèle de Szasz et Hollender correspond à un patient sous anesthésie ?
++ La relation activité-passivité
+- La relation expertise-coopération
+- La participation mutuelle
+- La relation éducative
+= Son prototype est la relation parent-bébé.
+? Quel modèle relationnel est indispensable dans les maladies chroniques comme le diabète ?
++ La participation mutuelle
+- La relation activité-passivité
+- La relation d'autorité stricte
+- Aucune relation
+= Le patient partage le savoir sur sa maladie et assume son traitement.
+? Quel est le modèle le plus fréquemment utilisé dans la plupart des contextes cliniques ?
++ La relation expertise-coopération
+- La relation activité-passivité
+- La relation chaman-guérisseur
+- La participation mutuelle
+= Son prototype est la relation parent-enfant.
+? Combien d'étapes comporte le processus du mourir selon Kübler-Ross dans ce cours ?
++ Six : choc, déni, colère, marchandage, dépression, acceptation
+- Trois : peur, tristesse, joie
+- Deux : refus et acceptation
+- Dix étapes obligatoires
+= Tous les patients ne passent pas par toutes les phases, ni dans cet ordre.
+? Quelle étape se traduit par « pourquoi moi ? » et un sentiment d'injustice ?
++ La colère
+- Le déni
+- Le marchandage
+- L'acceptation
+= Les soignants en sont souvent la cible ; il faut écouter et comprendre.
+? Quelle étape correspond à « ce n'est pas possible, pas moi » ?
++ Le déni
+- La colère
+- La dépression
+- L'acceptation
+= C'est une défense contre l'angoisse qui laisse le temps d'apprivoiser la réalité.
+? Qu'est-ce que le marchandage chez le patient en fin de vie ?
++ Une tentative de retarder l'échéance en échange d'un changement de comportement
+- Un refus total de parler
+- L'apaisement final
+- Une crise de colère contre les soignants
+= « Oui, mais si seulement je… ».
+? Quelle est une limite du modèle de Kübler-Ross ?
++ Il n'a pas de confirmation empirique satisfaisante
+- Il est interdit en soins palliatifs
+- Il ne concerne que les enfants
+- Il impose un ordre strict à tous
+= Il reste utile pour comprendre certaines réactions des patients.
+? Quelle est la première étape de l'éducation thérapeutique du patient (ETP) ?
++ L'élaboration d'un diagnostic éducatif
+- L'évaluation finale
+- La planification
+- La mise en œuvre des séances
+= Viennent ensuite la définition du programme, puis la planification et la mise en œuvre.
+? Selon les principes pédagogiques, quel est le double rôle de la répétition ?
++ Renforcer les bons comportements et réduire les mauvaises habitudes
+- Fatiguer le patient et le démotiver
+- Remplacer les explications
+- Éviter l'apprentissage
+= Elle joue un rôle majeur dans l'apprentissage.
+? En auto-organisation du mouvement, comment sont les consignes du rééducateur ?
++ Ouvertes et non directives : seul le résultat final est précisé
+- Très directives, geste par geste
+- Absentes
+- Uniquement écrites
+= Le rééducateur aide, sécurise et encourage.
