@@ -30,7 +30,22 @@ jobs:
         run: python3 scripts/build_site.py --site "https://${OWNER,,}.github.io/${REPO}/"
       - run: npx cap sync android
       - name: Signing key
-        run: echo "${{ secrets.ANDROID_KEYSTORE_B64 }}" | base64 -d > "$RUNNER_TEMP/release.jks"
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KS_KEYPASS: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          missing=""
+          [ -n "$KS_B64" ] || missing="$missing ANDROID_KEYSTORE_B64"
+          [ -n "$KS_PASS" ] || missing="$missing KEYSTORE_PASSWORD"
+          [ -n "$KS_ALIAS" ] || missing="$missing KEY_ALIAS"
+          [ -n "$KS_KEYPASS" ] || missing="$missing KEY_PASSWORD"
+          if [ -n "$missing" ]; then
+            echo "::error::Secrets ناقصين:$missing — زيدهم في Settings > Secrets and variables > Actions"
+            exit 1
+          fi
+          printf '%s' "$KS_B64" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/release.jks"
       - name: Build APK
         working-directory: android
         env:
