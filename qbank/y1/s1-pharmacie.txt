@@ -1,0 +1,63 @@
+# 1re année · Pharmacie
+
+@ l57bb568dca Pharmacie
+? Que signifie le grec « pharmakôn » ?
++ À la fois le remède et le poison
+- Le médecin
+- La plante
+- Le magasin
+= La pharmacie est la science des remèdes et des médicaments.
+? Que signifie l'acronyme ADME en pharmacocinétique ?
++ Absorption, Distribution, Métabolisme, Excrétion
+- Administration, Dose, Médicament, Effet
+- Action, Durée, Mode, Élimination
+- Analyse, Dosage, Mesure, Essai
+= Elle étudie le devenir du principe actif dans l'organisme.
+? Qu'étudie la pharmacodynamie ?
++ L'action du médicament sur l'organisme et ses effets
+- Le devenir du médicament dans l'organisme
+- Le prix des médicaments
+- La fabrication des comprimés
+= C'est l'étude de l'interaction entre la substance active et sa cible.
+? Qu'est-ce que la pharmacognosie ?
++ La science des substances médicamenteuses d'origine naturelle
+- La science des vaccins
+- La vente en officine
+- L'étude des effets secondaires
+= Origines : végétale, animale, champignons, microbes, minérale.
+? Qu'étudie la pharmacie galénique ?
++ Les formes médicamenteuses (comprimé, sirop, solution injectable…)
+- Les maladies infectieuses
+- Les plantes uniquement
+- La législation des stupéfiants
+= Elle s'intéresse aux principes actifs et aux excipients.
+? Quel est un inconvénient de la voie orale solide ?
++ L'effet de premier passage hépatique
+- L'absorption immédiate dans le sang
+- L'utilisation chez le comateux
+- Le besoin d'un médecin pour chaque prise
+= Elle est aussi impossible chez le patient comateux.
+? Quelle est une voie parentérale ?
++ La voie intramusculaire
+- La voie orale
+- La voie rectale
+- La voie cutanée
+= Aussi IV, intradermique, intra-artérielle…
+? Qu'est-ce que la liste I des médicaments ?
++ Des médicaments très toxiques dont la dose toxique est proche de la dose thérapeutique
+- Des médicaments en vente libre
+- Des compléments alimentaires
+- Des tisanes
+= Délivrés sur ordonnance de moins de 3 mois.
+? Qu'est-ce que l'automédication ?
++ Se traiter sans avis d'un professionnel de santé
+- Un traitement prescrit à l'hôpital
+- Une injection faite par l'infirmier
+- La préparation d'un médicament par le pharmacien
+= Elle comporte des dangers.
+? Qui est responsable de la dispensation des médicaments en officine ?
++ Le pharmacien
+- Le vendeur
+- Le patient
+- Le kinésithérapeute
+= Il peut substituer un princeps par un générique.

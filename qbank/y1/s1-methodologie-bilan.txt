@@ -1,0 +1,77 @@
+# 1re année · Méthodologie professionnelle du bilan kinésithérapique
+
+@ l4b0364fe18 Le bilan diagnostic kinésithérapique
+? Pourquoi réaliser un bilan en kinésithérapie ?
++ Pour prendre une décision optimale et suivre l'évolution du patient
+- Pour remplir un dossier administratif uniquement
+- Pour remplacer le diagnostic médical
+- Pour éviter de traiter le patient
+= Il permet aussi de montrer au patient son amélioration.
+? Que permet la CIF ?
++ Relier structures, fonctions, activités et participation, influencées par l'environnement et les facteurs personnels
+- Classer les médicaments
+- Mesurer les amplitudes articulaires
+- Diagnostiquer une fracture
+= Une pathologie seule ne suffit pas à comprendre la réalité du malade.
+? Qu'est-ce que le « body chart » ?
++ Un schéma du corps où le patient localise ses douleurs et sensations
+- Une radiographie
+- Un tableau de médicaments
+- Une échelle de force musculaire
+= On quantifie aussi les symptômes de 0 à 10.
+? Un patient limité en actif en charge mais normal en passif présente plutôt…
++ Un déficit de qualité (contrôle) du mouvement
+- Un déficit de quantité de mouvement
+- Aucun déficit
+- Une fracture
+= Limité en actif et en passif évoque un déficit de quantité.
+? Que recherche-t-on dans le comportement des symptômes ?
++ Facteurs aggravants, facteurs facilitants et évolution sur 24 h
+- Le groupe sanguin
+- La couleur des yeux
+- Le niveau d'études
+= Exemple : douleur du genou aggravée en descendant les escaliers.
+? Dans quel ordre progresse l'examen fonctionnel en « entonnoir » ?
++ Du plus fonctionnel au plus analytique
+- Du plus analytique au plus fonctionnel
+- Au hasard
+- Uniquement analytique
+= Démonstration fonctionnelle, puis mouvements actifs et passifs.
+
+@ l5a788934de Diagnostic kinésithérapique (article)
+? Quelles sont les deux obligations juridiques du diagnostic kinésithérapique ?
++ Être établi et être écrit
+- Être oral et secret
+- Être signé par le médecin uniquement
+- Être facultatif
+= Il implique la responsabilité du professionnel.
+? Que doit prendre en compte le diagnostic kinésithérapique ?
++ La globalité du patient : caractéristiques psychologiques, sociales, économiques et culturelles
+- Uniquement la douleur
+- Uniquement les radiographies
+- Uniquement la force musculaire
+= Vision bio-psycho-sociale.
+? Qu'exprime le diagnostic kinésithérapique ?
++ L'autonomie gestuelle : confrontation entre possibilités et besoins gestuels
+- La cause biologique de la maladie
+- Le traitement médicamenteux
+- Le pronostic vital
+= Aux niveaux structurel, fonctionnel et situationnel.
+? Quelles sont les cinq étapes du modèle Tpro ?
++ Problème de mouvement, projet du patient, problématique gestuelle, proposition d'intervention, programme de traitement
+- Anamnèse, radiographie, chirurgie, plâtre, sortie
+- Massage, mobilisation, posture, marche, sport
+- Bilan, facture, ordonnance, rendez-vous, suivi
+= La FDK objective chaque étape.
+? Qu'est-ce que la FDK ?
++ La Fiche de Décision Kinésithérapique
+- Une fiche de facturation
+- Une ordonnance médicale
+- Un test de force
+= Elle objective le processus décisionnel.
+? Depuis quand le diagnostic kinésithérapique est-il une réalité juridique en France ?
++ Depuis 1996
+- Depuis 1950
+- Depuis 2020
+- Il n'existe pas juridiquement
+= Décret relatif aux actes et à l'exercice du masseur-kinésithérapeute.
