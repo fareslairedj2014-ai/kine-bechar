@@ -1,0 +1,271 @@
+# 2e année · S3 · Anatomie descriptive et fonctionnelle : Biomécanique
+
+@ l3f9d76b3a1 Introduction à la biomécanique
+? Quelles sont les 4 caractéristiques d'une force ?
++ Point d'application, direction, sens et intensité
+- Masse, volume, densité et température
+- Vitesse, durée, fréquence et amplitude
+- Origine, terminaison, innervation et action
+= Elle s'exprime en newtons.
+? Qu'est-ce que le poids ?
++ La masse multipliée par l'attraction terrestre
+- La quantité de matière en kg
+- Le centre de la masse
+- Une force interne musculaire
+= La masse est la quantité de matière, mesurée en kg.
+? Qu'est-ce que le bras de levier d'une force ?
++ La distance de la force au point d'appui, mesurée perpendiculairement à sa direction
+- La longueur totale de l'os
+- La distance entre deux articulations
+- La longueur du muscle
+= Il conditionne le moment de la force.
+? Dans un levier du 1er genre (inter-appui), où est le point d'appui ?
++ Entre la force et la résistance
+- À une extrémité, la résistance au milieu
+- À une extrémité, la force au milieu
+- Il n'y a pas de point d'appui
+= Exemple : le crâne en équilibre sur l'atlas et l'axis.
+? Quel exemple illustre le levier du 2e genre (inter-résistant) ?
++ L'élévation sur la pointe des pieds (tibio-tarsienne)
+- Le crâne sur l'atlas
+- La flexion du coude par le biceps
+- L'extension du genou
+= C'est un levier de force, rare dans le corps.
+? Pourquoi la plupart des leviers du corps sont-ils du 3e genre ?
++ Ils permettent des mouvements rapides et de grande amplitude (levier de vitesse)
+- Ils sont les plus puissants
+- Ils ne consomment pas d'énergie
+- Ils assurent l'équilibre de la tête
+= La puissance est entre le point d'appui et la résistance.
+? Comment calcule-t-on l'avantage mécanique d'un levier ?
++ Bras de levier de la force / bras de levier de la résistance
+- Bras de levier de la résistance / bras de levier de la force
+- Force × vitesse
+- Masse / poids
+= Si AM > 1, le levier est efficace en force.
+? Qu'étudie la statique ?
++ Les conditions d'équilibre d'un corps
+- La relation force-mouvement
+- La description des mouvements
+- La consommation d'oxygène
+= La dynamique étudie la relation force-mouvement ; la cinématique les mouvements.
+
+@ l083835bbe5 Biomécanique de l'épaule
+? Combien d'articulations compose le complexe de l'épaule (avec l'articulation fonctionnelle de De Sèze) ?
++ Cinq
+- Deux
+- Trois
+- Huit
+= Scapulo-humérale, scapulo-thoracique, sterno-costo-claviculaire, acromio-claviculaire et sub-deltoïdienne.
+? Comment est l'articulation scapulo-humérale ?
++ Sphéroïde, non congruente et non concordante, à 3 degrés de liberté
+- Trochléenne à 1 degré de liberté
+- Très congruente et très stable
+- Une amphiarthrose
+= Sa grande mobilité compromet sa stabilité.
+? Que démontre le paradoxe de Codman ?
++ L'existence d'une rotation longitudinale automatique de l'épaule
+- L'absence de rotation dans l'épaule
+- Que le deltoïde est inutile
+- Que la scapula ne bouge pas
+= Deux mouvements successifs changent l'orientation de la paume de 180°.
+? Le sus-épineux est-il indispensable pour débuter l'abduction ?
++ Non, le deltoïde seul peut réaliser une abduction complète
+- Oui, sans lui aucune abduction n'est possible
+- Oui, il est le seul abducteur
+- Il est adducteur
+= Le blocage du nerf sus-scapulaire l'a démontré.
+? Quel est le rôle de la coiffe des rotateurs pendant l'abduction ?
++ S'opposer à la composante luxante du deltoïde et coapter la tête humérale
+- Élever la clavicule
+- Créer la composante luxante
+- Faire la rotation de la scapula
+= Avec le deltoïde, elle forme un couple de rotation générateur de l'abduction.
+? Que dit la loi d'innervation réciproque de Sherrington ?
++ Quand l'agoniste se contracte, l'antagoniste se relâche
+- Agoniste et antagoniste se contractent toujours ensemble
+- L'antagoniste se contracte plus fort
+- Le muscle se fatigue après 10 contractions
+= Elle explique l'action des faisceaux du deltoïde.
+? Autour de quel angle le deltoïde a-t-il son maximum d'activité en abduction ?
++ Autour de 90°
+- Autour de 10°
+- Autour de 180°
+- À 0°
+= Certaines portions sont d'abord adductrices puis deviennent abductrices.
+? Quel est le rôle du long biceps dans l'épaule ?
++ Un rôle de hauban stabilisateur
+- Le principal abducteur
+- Le principal rotateur interne
+- Aucun rôle
+= Il pénètre dans l'articulation et s'insère au bord supérieur de la glène.
+
+@ l35010663a7 Biomécanique du coude
+? Comment est saisi puis porté un aliment à la bouche ?
++ Saisi en extension-pronation, porté par flexion-supination
+- Saisi en flexion-supination, porté par extension
+- Uniquement par l'épaule
+- Par rotation du poignet seul
+= La flexion du coude rapproche la main de la bouche.
+? À quoi sert la fossette olécranienne ?
++ À recevoir le bec olécranien en extension, pour une amplitude normale
+- À recevoir la coronoïde en flexion
+- À insérer le biceps
+- À loger le nerf ulnaire
+= En avant, la fossette sus-trochléenne reçoit la coronoïde en flexion.
+? Quel angle forme la palette humérale avec l'axe de la diaphyse ?
++ 45°, déjetée vers l'avant
+- 90°
+- 0°
+- 120°
+= Ce déjettement favorise la flexion et laisse la place aux masses musculaires.
+? Que se passerait-il sans le déjettement antérieur de la palette ?
++ La flexion serait bloquée vers 90° par la butée coronoïdienne
+- L'extension serait impossible
+- La pronation serait bloquée
+- Rien ne changerait
+= Et sans butée, il n'y aurait pas de place pour les muscles.
+? Quel est le double rôle des ligaments collatéraux du coude ?
++ Maintenir la coaptation et empêcher les mouvements de latéralité
+- Produire la flexion et l'extension
+- Assurer la prono-supination
+- Lubrifier l'articulation
+= La rupture d'un hauban est le mécanisme habituel de la luxation.
+? À quoi est comparé l'ensemble trochlée-condyle ?
++ À un diabolo et une balle enfilés sur le même axe
+- À une rotule et une glène
+- À une poulie et une corde
+- À un roulement à billes
+= Cet axe est l'axe de flexion-extension.
+
+@ l0a44ddc146 Biomécanique de la prono-supination
+? Dans quelle position mesure-t-on la prono-supination ?
++ Coude fléchi à 90°
+- Coude en extension complète
+- Bras en abduction à 180°
+- Poignet en flexion maximale
+= Sinon, les rotations de l'épaule s'ajoutent au mouvement.
+? Quelle est l'amplitude totale de la prono-supination ?
++ Voisine de 180°
+- 45°
+- 90°
+- 360°
+= Avec les rotations de l'épaule, coude tendu le long du corps, elle atteint 360°.
+? Quelle est la position de référence (zéro) de la prono-supination ?
++ Pouce vers le haut, paume en dedans
+- Paume vers le haut
+- Paume vers le bas
+- Pouce vers le bas
+= Supination : paume vers le haut ; pronation : paume vers le bas.
+? Comment sont radius et ulna en pronation ?
++ Croisés : le radius passe devant l'ulna
+- Parallèles côte à côte
+- Le radius est en arrière de l'ulna
+- Séparés de 10 cm
+= En supination, ils sont parallèles.
+? Quelle structure assure seule le maintien du contact entre radius et ulna même si les ligaments radio-ulnaires sont rompus ?
++ La membrane interosseuse
+- Le ligament annulaire
+- Le ligament triangulaire
+- La corde de Weitbrecht
+= Elle limite aussi la supination en se tendant.
+? Quel type d'articulation est la radio-ulnaire supérieure ?
++ Une trochoïde à un degré de liberté (rotation)
+- Une énarthrose
+- Une ginglyme
+- Une articulation en selle
+= Elle est comparée mécaniquement à un roulement à billes.
+? Quel outil illustre une prise rotative dont l'axe coïncide avec l'axe de prono-supination ?
++ Le tournevis
+- Le marteau
+- Le plateau
+- La valise
+= Le marteau utilise la rotation conique.
+
+@ ldebf00deb5 Biomécanique du poignet
+? Quelle est la qualité la plus importante du poignet pour la main ?
++ La stabilité
+- La rapidité
+- L'hypermobilité
+- La rotation
+= Un poignet mobile mais instable rendrait la main inexploitable.
+? Quelle est l'amplitude de l'abduction (inclinaison radiale) du poignet ?
++ Environ 15°
+- 45°
+- 85°
+- 90°
+= L'adduction (inclinaison ulnaire) atteint environ 45°.
+? Quelle est l'amplitude de la flexion active du poignet ?
++ Environ 85°
+- 15°
+- 45°
+- 120°
+= 50° dans la radio-carpienne, 35° dans la médio-carpienne.
+? Où se fait la plus grande partie de l'extension du poignet ?
++ Dans la médio-carpienne (50° sur 85°)
+- Dans la radio-carpienne
+- Dans la radio-ulnaire inférieure
+- Dans les métacarpo-phalangiennes
+= La butée précoce du semi-lunaire sur le rebord postérieur du radius limite l'extension radio-carpienne.
+? Quelle amplitude de flexion-extension suffit dans la vie courante ?
++ Environ 45°
+- 5°
+- 85°
+- 120°
+= 45° de flexion et 45° d'extension sont des amplitudes utiles.
+? Quels mouvements naturels combinés réalise le poignet ?
++ Flexion-adduction et extension-abduction
+- Flexion-abduction et extension-adduction
+- Uniquement flexion pure
+- Uniquement rotation
+= Ils se font autour d'axes obliques.
+? Quand l'amplitude d'inclinaison du poignet est-elle maximale ?
++ En position de référence ou en légère flexion
+- En flexion forte
+- En extension forte
+- Jamais
+= Dans ces positions, les ligaments carpiens sont relâchés.
+
+@ lba250d46b8 Biomécanique de la hanche
+? Quelle est la qualité essentielle de la hanche ?
++ La stabilité
+- La mobilité extrême
+- La légèreté
+- La rotation
+= Une hanche raide mais stable remplit assez bien son rôle (arthrodèse bien tolérée).
+? Pourquoi la hanche se met-elle vite en flessum en cas de souffrance ?
++ Parce qu'elle est en extension et distendue à sa partie antérieure
+- Parce qu'elle est trop fléchie normalement
+- À cause du ligament rond
+- Parce qu'elle n'a pas de capsule
+= Chez l'homme, l'angle coxo-fémoral est très ouvert.
+? Quelle est l'amplitude de la flexion active de hanche genou tendu ?
++ Environ 90°
+- 30°
+- 140°
+- 180°
+= Genou fléchi, elle atteint ou dépasse 120°.
+? Pourquoi la flexion du genou augmente-t-elle la flexion de hanche ?
++ Elle relâche les ischio-jambiers poly-articulaires
+- Elle tend le quadriceps
+- Elle bloque le bassin
+- Elle tend le ligament ilio-fémoral
+= Passivement, genou fléchi, la flexion dépasse 140°.
+? Qu'est-ce qui limite l'extension de la hanche ?
++ La mise en tension du ligament ilio-fémoral
+- La masse abdominale
+- Les ischio-jambiers
+- Le ligament rond seul
+= L'extension est bien moins ample que la flexion.
+? Quel type d'articulation est la coxo-fémorale ?
++ Sphéroïde, congruente et concordante
+- Sphéroïde non congruente
+- Trochléenne
+- En selle
+= Elle est portante et profonde.
+? Quel est l'inconvénient de la profondeur de la hanche ?
++ Un mauvais abord palpatoire
+- Une instabilité
+- Un faible bras de levier
+- Une mauvaise protection
+= L'avantage : bonne protection et grand bras de levier d'abduction.
