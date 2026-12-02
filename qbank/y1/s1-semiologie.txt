@@ -1,0 +1,171 @@
+# 1re année · Sémiologie
+
+@ l2921a0003e Introduction à la sémiologie médicale
+? Quelle est la différence entre signe et symptôme ?
++ Le signe est objectif (relevé par le médecin), le symptôme est subjectif (décrit par le patient)
+- Ce sont deux synonymes
+- Le symptôme est objectif, le signe subjectif
+- Le signe concerne uniquement la fièvre
+= Exemple de symptôme : douleur ; exemple de signe : fièvre.
+? Qu'est-ce qu'un signe pathognomonique ?
++ Un signe dont la seule présence suffit à affirmer la maladie
+- Un signe banal présent dans toutes les maladies
+- Un symptôme psychologique
+- Un signe de guérison
+= Exemple : le signe de Koplik dans la rougeole.
+? Qu'est-ce qu'un syndrome ?
++ Un ensemble de signes et symptômes survenant dans certaines maladies
+- Un seul signe isolé
+- Un examen complémentaire
+- Un traitement
+= Exemple : le syndrome grippal.
+? Quels sont les quatre signes de l'inflammation locale ?
++ Rougeur, chaleur, œdème, douleur
+- Fièvre, toux, frissons, sueurs
+- Pâleur, froid, raideur, crampe
+- Nausée, vomissement, diarrhée, douleur
+= C'est la tétrade classique.
+? Qu'est-ce qu'un prodrome ?
++ Un signe avant-coureur qui précède une maladie ou une crise
+- Un signe de guérison
+- Une séquelle
+- Un examen radiologique
+= Exemple : essoufflement et sueurs avant une crise cardiaque.
+? Quels sont les signes de l'altération de l'état général ?
++ Asthénie, anorexie et amaigrissement
+- Fièvre, toux et rhume
+- Douleur, rougeur et chaleur
+- Hypertension et tachycardie
+= On parle des « 3 A ».
+? Comment sont recueillis les signes fonctionnels ?
++ Par l'interrogatoire du malade
+- Par la palpation uniquement
+- Par la radiographie
+- Par l'auscultation
+= Leur analyse dépend du patient et de l'écoute du soignant.
+? Quels sont les quatre temps de l'examen physique ?
++ Inspection, palpation, percussion, auscultation
+- Interrogatoire, radiographie, biologie, traitement
+- Écoute, lecture, écriture, signature
+- Massage, mobilisation, posture, marche
+= Les signes physiques sont objectifs.
+
+@ l3915d8d65a Les examens complémentaires
+? Comment apparaissent les os sur une radiographie ?
++ Blancs
+- Noirs
+- Transparents
+- Rouges
+= Les tissus mous sont gris et l'air est noir.
+? Quel examen radiographique étudie les vaisseaux sanguins ?
++ L'angiographie
+- L'arthrographie
+- La mammographie
+- Le lavement baryté
+= Artériographie pour les artères, phlébographie pour les veines.
+? Que recherche-t-on sur un ASP (abdomen sans préparation) ?
++ De l'air anormal (sous le diaphragme) ou des niveaux liquides
+- Des fractures du crâne
+- Une arthrose du genou
+- Un cancer du sein
+= Il sert en cas d'occlusion, péritonite ou perforation.
+? Quel examen utilise un produit iodé pour étudier les ménisques et cartilages ?
++ L'arthrographie
+- L'ASP
+- La radiographie pulmonaire
+- La mammographie
+= Ces structures ne sont pas visibles sur les clichés standards.
+? Quel examen étudie les artères coronaires ?
++ La coronarographie
+- La cystoscopie
+- L'arthroscopie
+- Le lavement baryté
+= Elle permet aussi l'angioplastie.
+? Quel produit de contraste utilise le lavement baryté ?
++ La baryte
+- L'iode
+- L'air seul
+- L'eau
+= Il opacifie le gros intestin.
+
+@ l0ee1846d36 Examens endoscopiques
+? Qu'est-ce qu'une endoscopie ?
++ L'introduction d'une caméra dans un conduit ou une cavité de l'organisme
+- Une radiographie avec contraste
+- Une prise de sang
+- Une échographie cardiaque
+= Elle permet aussi des prélèvements.
+? Quelles articulations sont surtout explorées par arthroscopie ?
++ Le genou et l'épaule
+- La hanche et le rachis
+- Le poignet et la cheville uniquement
+- Les doigts
+= Elle permet de petits gestes chirurgicaux (suture méniscale).
+? Quel examen explore la paroi interne de la vessie ?
++ La cystoscopie
+- La coloscopie
+- L'hystéroscopie
+- La fibroscopie bronchique
+= L'endoscope est introduit par les voies urinaires.
+? Par où est introduit l'endoscope de la fibroscopie œso-gastro-duodénale ?
++ Par la bouche
+- Par l'anus
+- Par le nez uniquement
+- Par une incision abdominale
+= Elle recherche ulcère, tumeur ou hernie.
+? Quel examen est la référence pour étudier la paroi des bronches ?
++ La fibroscopie bronchique
+- La radiographie pulmonaire
+- La coloscopie
+- La cystoscopie
+= Elle recherche tumeur, inflammation ou corps étranger.
+
+@ l80c4a094cd Signes en rapport avec les principaux appareils
+? D'où vient le mot « sémiologie » ?
++ Du grec « séméion » (signe) et « logía » (discours)
+- Du latin « semi » (moitié)
+- De l'arabe
+- De l'anglais « sign »
+= Un signe n'est pas une maladie.
+? Comment appelle-t-on la perte de la moitié de son poids ?
++ La cachexie
+- L'anorexie
+- L'asthénie
+- L'obésité
+= Elle fait partie des altérations de l'état général.
+? Qu'est-ce qu'une épistaxis ?
++ Un saignement du nez
+- Un écoulement de l'oreille
+- Un vomissement de sang
+- Une toux sanglante
+= La rhinorrhée est un écoulement liquidien nasal.
+? Qu'est-ce qu'une otorrhée ?
++ Un écoulement de liquide par l'oreille
+- Une douleur de l'oreille
+- Un saignement du nez
+- Une perte d'audition
+= L'otalgie est la douleur de l'oreille.
+? Qu'est-ce qu'une hématémèse ?
++ Un vomissement de sang
+- Une toux avec du sang
+- Du sang dans les urines
+- Un saignement du nez
+= Due par exemple à un ulcère gastrique ou une varice œsophagienne.
+? Quelle est la différence entre vomissement et régurgitation ?
++ La régurgitation se fait sans effort de contraction
+- Il n'y a aucune différence
+- Le vomissement se fait sans effort
+- La régurgitation contient toujours du sang
+= Chez le nourrisson, la régurgitation est liée à l'immaturité du cardia.
+? Qu'évoquent des vomissements fécaloïdes ?
++ Une occlusion intestinale
+- Une simple indigestion
+- Une grossesse
+- Une otite
+= Ils sont noirs avec une odeur fécale.
+? Qu'est-ce qu'une dysphagie ?
++ Une difficulté à avaler
+- Une difficulté à respirer
+- Une difficulté à parler
+- Une difficulté à marcher
+= Elle peut être douloureuse (angine) ou indolore (obstacle œsophagien).
