@@ -1,0 +1,159 @@
+# 1re année · Anthropologie - Psychologie - Psychosociologie
+
+@ l0050582388 La psychologie
+? D'où vient le mot « psychologie » ?
++ Du grec « psyché » (esprit, âme) et « logos » (étude)
+- Du latin « psycho » (corps)
+- De l'arabe
+- De l'anglais « psych »
+= C'est la science de l'esprit et des processus mentaux.
+? Qui a créé le premier laboratoire de psychologie expérimentale en 1879 à Leipzig ?
++ Wilhelm Wundt
+- Sigmund Freud
+- René Descartes
+- Jean Piaget
+= Il étudiait notamment le temps de réaction.
+? Quelle idée Descartes a-t-il présentée au XVIIe siècle ?
++ Le dualisme corps-esprit
+- La psychanalyse
+- Le béhaviorisme
+- La théorie de l'attachement
+= Corps et esprit interagissent pour former l'expérience humaine.
+? Qui est considéré comme le père du structuralisme en psychologie ?
++ Edward Titchener
+- Wilhelm Wundt
+- Koffka
+- Bowlby
+= C'était un élève de Wundt.
+? Quels sont les moyens essentiels de la méthode psychologique ?
++ L'observation et l'expérimentation
+- La chirurgie et la radiologie
+- Les médicaments
+- Le massage
+= Elle soumet des hypothèses aux faits objectifs.
+? Comment Koffka (1925) définit-il la psychologie ?
++ L'étude scientifique du comportement de l'espèce vivante en contact avec le monde externe
+- L'étude de l'âme uniquement
+- L'étude des maladies mentales seulement
+- L'étude des animaux uniquement
+= Elle s'est étendue à l'enfant, au malade et aux groupes.
+
+@ l9e253d5c91 La psychosociologie
+? Comment Jean Maisonneuve définit-il la psychosociologie ?
++ La science de l'interaction entre influences sociales et personnalités singulières
+- L'étude du cerveau
+- L'étude des maladies mentales
+- L'étude des populations animales
+= Relations des individus et des groupes entre eux.
+? Quels sont les trois critères d'un groupe ?
++ Tâche commune, interdépendance fonctionnelle et interaction psychologique
+- Même âge, même sexe, même ville
+- Un chef, un salaire, un bureau
+- Une foule, un lieu, une heure
+= Une foule n'est pas un groupe : elle n'a pas de but structuré.
+? Selon Lewin, qu'est-ce qui fait l'essence d'un groupe ?
++ L'interdépendance de ses membres
+- La ressemblance de ses membres
+- Le nombre de membres
+- Le lieu de réunion
+= Un changement d'une partie change l'état de toutes les autres.
+? Qui a distingué groupes primaires et secondaires en 1909 ?
++ Charles Horton Cooley
+- Kurt Lewin
+- Robert Merton
+- Jean Maisonneuve
+= Les groupes primaires sont des groupes de face-à-face.
+? Qu'est-ce qui caractérise un groupe primaire ?
++ Des personnes qui se connaissent et se fréquentent régulièrement, en face-à-face
+- Un grand nombre de personnes inconnues
+- Une organisation administrative
+- Un public de théâtre
+= Exemple : la famille, où l'on fait sa première expérience sociale.
+? Dans une troupe de théâtre et son public, qui forme un groupe ?
++ La troupe d'acteurs
+- Le public
+- Les deux
+- Aucun des deux
+= Le public n'a pas de tâche commune structurée.
+
+@ ld84249595a L'anthropologie
+? D'où vient le mot « anthropologie » ?
++ Du grec « anthropos » (humain) et « logia » (étude)
+- Du latin « anthrax »
+- De l'arabe
+- Du grec « anthos » (fleur)
+= C'est la science de l'homme.
+? Comment a-t-on décrit l'anthropologie ?
++ L'art de rendre l'exotique familier et de familiariser l'exotique
+- La science des os uniquement
+- L'étude des médicaments
+- L'étude des plantes
+= Eric Wolf : « la plus humaniste des sciences ».
+? Quelle est la différence entre anthropologie physique et culturelle ?
++ La physique étudie les caractères biologiques ; la culturelle étudie les faits de culture
+- Elles sont identiques
+- La physique étudie les langues
+- La culturelle étudie les fossiles uniquement
+= On cite aussi l'anthropologie linguistique et la préhistoire.
+? Selon Lévi-Strauss, que sont ethnographie, ethnologie et anthropologie ?
++ Trois étapes d'une même recherche (collecte, synthèse, généralisation)
+- Trois disciplines opposées
+- Trois noms du même médicament
+- Trois périodes historiques
+= L'ethnographie collecte, l'ethnologie synthétise, l'anthropologie généralise.
+? Quelle révolution méthodologique a eu lieu au tournant du XXe siècle ?
++ Le passage de l'anthropologie de cabinet au travail de terrain
+- L'invention du microscope
+- L'abandon de l'observation
+- La découverte des antibiotiques
+= Malinowski : saisir le « point de vue natif ».
+
+@ leb11cfccad Le développement psycho moteur
+? À quel âge disparaît le réflexe de Moro ?
++ Vers 3 mois
+- À la naissance
+- À 2 ans
+- À 10 mois
+= Le grasping disparaît vers 4 mois, la marche automatique vers 5 mois.
+? À quel âge l'enfant tient-il habituellement sa tête droite ?
++ Vers 3 mois
+- À la naissance
+- À 1 an
+- À 18 mois
+= Il peut l'orienter vers une source d'intérêt.
+? À quel âge l'enfant se tient-il assis seul ?
++ Vers 8 mois
+- Vers 2 mois
+- Vers 18 mois
+- Vers 3 ans
+= À 6 mois, il tient assis quelques secondes.
+? À quel âge l'enfant marche-t-il généralement seul ?
++ Vers 12 à 15 mois
+- Vers 6 mois
+- Vers 3 ans
+- Vers 4 mois
+= À 18 mois, il court avec raideur.
+? À quel âge apparaît la pince pouce-index ?
++ Vers 9-10 mois
+- Vers 2 mois
+- Vers 2 ans
+- À la naissance
+= Le lâcher volontaire apparaît vers 12 mois.
+? Quand apparaît le sourire-réponse au visage humain ?
++ Vers 6 semaines à 2 mois
+- À la naissance
+- À 1 an
+- À 3 ans
+= Vers 6-8 mois apparaît l'anxiété face aux étrangers.
+? À quel âge l'enfant fait-il des phrases de trois mots ?
++ Vers 2 ans
+- Vers 6 mois
+- Vers 1 an
+- Vers 5 ans
+= Sujet, verbe, complément.
+? À quel âge les capacités visuelles sont-elles proches de celles de l'adulte selon ce cours ?
++ Vers 4-6 mois
+- À la naissance
+- À 2 ans
+- À 6 ans
+= À la naissance, le bébé voit flou.
