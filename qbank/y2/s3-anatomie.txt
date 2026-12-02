@@ -1,0 +1,385 @@
+# 2e année · S3 · Anatomie descriptive et fonctionnelle
+
+@ lb44250d690 Os iliaque
+? Quelles sont les trois pièces osseuses primitives de l'os coxal ?
++ L'ilion, l'ischion et le pubis
+- Le sacrum, le coccyx et l'ilion
+- Le fémur, l'ilion et le pubis
+- L'ischion, le sacrum et le pubis
+= Elles se réunissent au niveau de l'acétabulum.
+? Où se réunissent les trois pièces de l'os coxal ?
++ À l'acétabulum (cavité cotyloïde)
+- À la symphyse pubienne
+- À la crête iliaque
+- Au foramen obturé
+= Le limbus acétabulaire présente trois incisures, témoins de cette soudure.
+? Comment oriente-t-on l'os coxal ?
++ Bord le plus épais en haut, face articulaire en dehors, bord le plus échancré en arrière
+- Bord échancré en avant, face articulaire en dedans
+- Acétabulum en haut
+- Foramen obturé en haut
+= C'est la mise en place classique.
+? Quelle ligne divise la face médiale de l'os coxal ?
++ La ligne arquée (ligne innominée)
+- La ligne âpre
+- La ligne glutéale postérieure
+- La ligne pectinée
+= Au-dessus se trouve la fosse iliaque, insertion du muscle iliaque.
+? Quelle partie de l'acétabulum est articulaire ?
++ La surface semi-lunaire, en croissant, recouverte de cartilage
+- La fosse acétabulaire (arrière-fond)
+- L'incisure ischio-pubienne
+- Le foramen obturé
+= L'arrière-fond est rugueux et non articulaire.
+? Quel muscle s'insère dans le champ antérieur de la surface glutéale ?
++ Le petit glutéal
+- Le grand glutéal
+- Le moyen glutéal
+- Le psoas
+= Champ moyen : moyen glutéal ; champ postérieur : grand glutéal.
+? Quel est l'angle antéro-supérieur de l'os coxal ?
++ L'épine iliaque antéro-supérieure
+- L'épine du pubis
+- L'épine ischiatique
+- L'épine iliaque postéro-supérieure
+= L'angle postéro-inférieur est l'épine ischiatique.
+
+@ l5ef8469106 Le fémur
+? Comment est orienté le fémur en position debout ?
++ Oblique en bas et en dedans, plus chez la femme
+- Strictement vertical
+- Oblique en bas et en dehors
+- Horizontal
+= Chez la femme, le bassin est plus large.
+? Comment met-on le fémur en position ?
++ Extrémité coudée en haut, surface articulaire en dedans, bord tranchant en arrière
+- Condyles en haut, tête en dehors
+- Ligne âpre en avant
+- Tête fémorale en bas
+= Le bord tranchant postérieur est la ligne âpre.
+? Quel est le bord postérieur de la diaphyse fémorale ?
++ La ligne âpre
+- La ligne arquée
+- La crête iliaque
+- La ligne pectinée seule
+= Elle est le siège de nombreuses insertions musculaires.
+? Quel angle forme l'axe du col fémoral avec celui de la diaphyse ?
++ Environ 130° (angle d'inclinaison)
+- 90°
+- 160°
+- 30°
+= L'angle de déclinaison (antéversion) est d'environ 30°.
+? Où s'insère le ligament rond sur la tête fémorale ?
++ Dans la fovéa capitis
+- Sur le grand trochanter
+- Sur le petit trochanter
+- Sur la ligne âpre
+= La tête représente les 2/3 d'une sphère.
+? Quel muscle s'insère sur la ligne pectinée (crête moyenne) ?
++ Le muscle pectiné
+- Le vaste latéral
+- Le grand glutéal
+- Le vaste médial
+= Elle se dirige vers le petit trochanter.
+? La face postéro-médiale de la diaphyse fémorale donne-t-elle insertion à un muscle ?
++ Non, aucun muscle ne s'y insère
+- Oui, au vaste intermédiaire
+- Oui, au grand adducteur
+- Oui, au biceps fémoral
+= La face antérieure reçoit le vaste intermédiaire et l'articulaire du genou.
+? Le fémur s'articule-t-il avec la fibula ?
++ Non
+- Oui, par le condyle latéral
+- Oui, par la tête fibulaire
+- Oui, chez l'enfant seulement
+= Il s'articule avec l'os coxal, la patella et le tibia.
+
+@ le908744439 La patella
+? Quel type d'os est la patella ?
++ Un os sésamoïde développé dans le tendon quadricipital
+- Un os long
+- Un os court du tarse
+- Un os plat du crâne
+= Elle est triangulaire à base supérieure.
+? Comment oriente-t-on la patella ?
++ Face articulaire en arrière, pointe en bas, versant le plus large en dehors
+- Face articulaire en avant
+- Pointe en haut
+- Versant large en dedans
+= La facette latérale est la plus volumineuse.
+? Quelle facette de la face postérieure de la patella est la plus grande ?
++ La facette latérale (environ 2/3)
+- La facette médiale
+- Elles sont égales
+- La partie inférieure non articulaire
+= La facette médiale est plus petite et plus verticale.
+? Quelle structure s'insère sur l'apex de la patella en avant ?
++ Le tendon rotulien (patellaire)
+- Le tendon quadricipital
+- Le ligament croisé antérieur
+- Le tenseur du fascia lata
+= En arrière se trouve le corps adipeux infrapatellaire (graisse de Hoffa).
+? Quel muscle s'insère sur le bord latéral de la patella en plus des vastes ?
++ Le tenseur du fascia lata
+- Le sartorius
+- Le gracile
+- Le semi-tendineux
+= On y trouve aussi les rétinaculums patellaires.
+? Quelle bourse séreuse sépare la patella du plan sous-cutané ?
++ La bourse prépatellaire
+- La bourse sous-acromiale
+- La bourse rétro-calcanéenne
+- La bourse olécranienne
+= Elle se trouve en avant des fibres du droit antérieur.
+
+@ l0eeaf4323e Le tibia
+? Comment oriente-t-on le tibia ?
++ Extrémité la moins volumineuse en bas, malléole en dedans, bord saillant en avant
+- Extrémité volumineuse en bas
+- Malléole en dehors
+- Bord tranchant en arrière
+= Le bord antérieur saillant est la crête tibiale.
+? Quel muscle s'insère sur la ligne oblique de la face postérieure du tibia ?
++ Le soléaire
+- Le gastrocnémien
+- Le tibial antérieur
+- Le long fibulaire
+= Au-dessus, sur une surface triangulaire, s'insère le poplité.
+? Quels muscles forment la « patte d'oie » sur la face médiale du tibia ?
++ Sartorius, gracile et semi-tendineux
+- Semi-membraneux, biceps et poplité
+- Droit fémoral, vaste médial et sartorius
+- Gracile, long adducteur et pectiné
+= Le sartorius est en avant, le gracile et le semi-tendineux en arrière.
+? Quel muscle s'insère sur la moitié supérieure de la face latérale du tibia ?
++ Le tibial antérieur
+- Le tibial postérieur
+- Le long fléchisseur des orteils
+- Le court fibulaire
+= Le tiers inférieur de cette face est dépourvu d'insertion.
+? Quelle cavité glénoïde du plateau tibial est la plus grande ?
++ La médiale, ovoïde et concave
+- La latérale, arrondie et petite
+- Elles sont identiques
+- Aucune, le plateau est plat
+= Elles s'articulent avec les condyles fémoraux par l'intermédiaire des ménisques.
+? Qu'insère-t-on sur l'aire intercondylaire antérieure (surface préspinale) ?
++ Le ligament croisé antérieur et les cornes antérieures des ménisques
+- Le ligament croisé postérieur uniquement
+- Le tendon rotulien
+- Le muscle poplité
+= La capsule articulaire s'y insère aussi.
+? Où se situe la partie la plus étroite de la diaphyse tibiale ?
++ À l'union du 1/3 inférieur et des 2/3 supérieurs
+- Au niveau du plateau tibial
+- Juste sous la tubérosité tibiale
+- À la malléole
+= C'est une zone de fragilité.
+
+@ lec36d45a52 La fibula
+? Comment met-on la fibula en place ?
++ Extrémité aplatie en bas, face articulaire en dedans, fossette en arrière
+- Extrémité aplatie en haut
+- Face articulaire en dehors
+- Fossette en avant
+= L'extrémité aplatie est la malléole latérale.
+? La fibula participe-t-elle à l'articulation du genou ?
++ Non, mais elle participe à la cheville
+- Oui, par sa tête
+- Oui, par la malléole
+- Oui, par le col
+= Elle forme avec le tibia la mortaise tibio-fibulaire.
+? Quel nerf cravate le col de la fibula ?
++ Le nerf fibulaire commun
+- Le nerf tibial
+- Le nerf sural
+- Le nerf saphène
+= Il est exposé aux compressions (plâtre, fracture du col).
+? Quel muscle s'insère en arrière de la crête interosseuse de la face médiale de la fibula ?
++ Le tibial postérieur
+- Le long extenseur des orteils
+- Le troisième fibulaire
+- Le long extenseur de l'hallux
+= En avant s'insèrent les extenseurs et le 3e fibulaire.
+? De quel angle la diaphyse fibulaire semble-t-elle tordue ?
++ Environ 90° dans le sens des aiguilles d'une montre
+- 10°
+- 180°
+- Elle n'est pas tordue
+= La face dorsale devient médiale et le bord latéral devient dorsal.
+? Quel muscle s'insère sur la gouttière supérieure de la face latérale de la fibula ?
++ Le long fibulaire (long péronier latéral)
+- Le soléaire
+- Le tibial postérieur
+- Le long fléchisseur de l'hallux
+= Le champ postérieur bas répond au passage des tendons fibulaires.
+
+@ lf55ff22217 Les os du pied
+? Combien d'os compte le pied ?
++ 26
+- 7
+- 14
+- 33
+= Répartis en tarse, métatarse et phalanges.
+? Combien d'os forment le tarse ?
++ 7, en deux rangées
+- 5
+- 3
+- 12
+= Les deux rangées sont unies par l'articulation médio-tarsienne.
+? Quels os forment le tarse postérieur ?
++ Le talus et le calcanéus
+- Le naviculaire et le cuboïde
+- Les trois cunéiformes
+- Le cuboïde et le talus
+= Le tarse antérieur comprend naviculaire, cuboïde et 3 cunéiformes.
+? Quel est l'os le plus volumineux du tarse ?
++ Le calcanéus
+- Le talus
+- Le cuboïde
+- Le naviculaire
+= Seule sa partie postérieure repose sur le sol.
+? Quel tendon passe dans le sillon de la face plantaire du cuboïde ?
++ Le long fibulaire
+- Le tibial antérieur
+- Le long fléchisseur de l'hallux
+- Le tendon d'Achille
+= Le sillon est oblique en avant et médialement.
+? Où s'insère le tendon du tibial postérieur sur le naviculaire ?
++ Sur la tubérosité du bord médial du naviculaire
+- Sur le cuboïde latéralement
+- Sur le calcanéus en arrière
+- Sur la base du 5e métatarsien
+= Il s'insère aussi sous les cunéiformes.
+? Comment s'appelle la saillie antéro-supérieure de la face médiale du calcanéus ?
++ Le sustentaculum tali
+- La trochlée des fibulaires
+- Le tubercule calcanéen
+- La tubérosité du cuboïde
+= La trochlée des fibulaires est sur la face latérale.
+
+@ l6d3dd18c0d Le rachis
+? Combien de vertèbres compte le rachis cervical, dorsal et lombaire ?
++ 7 cervicales, 12 thoraciques, 5 lombaires
+- 5 cervicales, 12 thoraciques, 7 lombaires
+- 7 cervicales, 10 thoraciques, 5 lombaires
+- 8 cervicales, 12 thoraciques, 4 lombaires
+= Puis le sacrum (5 pièces) et le coccyx (3-5 pièces).
+? Quelle est la courbure du rachis de l'embryon ?
++ Une cyphose globale
+- Une lordose globale
+- Quatre courbures
+- Aucune courbure
+= La lordose cervicale apparaît chez le nourrisson, les 4 courbures avec la bipédie.
+? Quelle est la particularité de l'arc postérieur de l'atlas ?
++ Pas d'apophyse épineuse, seulement un tubercule postérieur
+- Une épineuse très longue
+- Deux épineuses
+- Il n'a pas d'arc postérieur
+= L'atlas est un anneau osseux avec deux masses latérales.
+? Avec quoi s'articule la facette de l'arc antérieur de l'atlas ?
++ Avec l'apophyse odontoïde de l'axis
+- Avec le condyle occipital
+- Avec C3
+- Avec la 1re côte
+= La dent de l'axis joue le rôle de pivot du rachis cervical.
+? Que laisse passer le foramen transverse des vertèbres cervicales ?
++ L'artère vertébrale
+- La moelle épinière
+- L'artère carotide
+- Le nerf phrénique
+= Le foramen vertébral contient la moelle.
+? Quelles articulations limitent latéralement les plateaux cervicaux de C3 à C7 ?
++ Les articulations unco-vertébrales (apophyses unciformes)
+- Les articulations sacro-iliaques
+- Les articulations costo-vertébrales
+- Les articulations temporo-mandibulaires
+= Elles sont propres au rachis cervical inférieur.
+? Quel est le rôle statique majeur du rachis ?
++ La protection du système nerveux
+- La digestion
+- La production des globules rouges uniquement
+- La phonation
+= Il assure aussi la station érigée et un rôle respiratoire.
+
+@ lccf3e44058 Les os du crâne
+? Combien d'os composent la tête ?
++ 22 : 8 os du crâne et 14 os de la face
+- 8
+- 14
+- 32
+= Le crâne protège le cerveau.
+? Lequel de ces os du crâne est pair ?
++ L'os pariétal
+- L'os frontal
+- L'os occipital
+- L'os sphénoïde
+= Les temporaux et les pariétaux sont pairs ; frontal, occipital, ethmoïde et sphénoïde sont impairs.
+? Où se situe l'os ethmoïde ?
++ Entre les deux orbites, dont il forme en partie la paroi médiale
+- À la partie postérieure du crâne
+- Au sommet du crâne
+- Dans l'oreille interne
+= Le sphénoïde est situé en arrière de l'ethmoïde et du frontal.
+? Comment sont unis les os du crâne ?
++ Par des sutures (synarthroses) qui s'ossifient progressivement
+- Par des diarthroses très mobiles
+- Par des ménisques
+- Par des disques intervertébraux
+= Elles disparaissent au cours de la croissance.
+? Quel os participe aux trois fosses crâniennes ?
++ Le sphénoïde
+- L'ethmoïde
+- Le pariétal
+- Le frontal
+= La fosse antérieure, moyenne et postérieure.
+? Comment s'appelle la petite dépression entre les arcades sourcilières ?
++ La glabelle
+- La fovéa
+- La selle turcique
+- Le bregma
+= Elle est située sur la face exocrânienne de l'os frontal.
+
+@ l50523c8491 Articulation coxo-fémorale
+? Quel type d'articulation est la hanche ?
++ Une diarthrose de type énarthrose (sphéroïde)
+- Une trochléenne
+- Une articulation en selle
+- Une amphiarthrose
+= Elle est très stable car elle supporte le poids du corps.
+? Quel est le rôle du bourrelet acétabulaire ?
++ Agrandir la surface articulaire en étendue et en profondeur
+- Produire le liquide synovial
+- Insérer le ligament rond
+- Recouvrir la tête fémorale de cartilage
+= Avec l'acétabulum, il forme plus d'une demi-sphère autour de la tête.
+? Comment s'appelle le bourrelet là où il passe au-dessus de l'incisure acétabulaire ?
++ Le ligament transverse de l'acétabulum
+- Le ligament de Bertin
+- Le ligament rond
+- Le ligament pubo-fémoral
+= Il ferme l'incisure inférieure.
+? Quel est le ligament le plus important et le plus solide de la hanche ?
++ Le ligament ilio-fémoral (de Bertin)
+- Le ligament pubo-fémoral
+- Le ligament ischio-fémoral
+- Le ligament rond
+= Il renforce la partie antérieure de la capsule.
+? Le col fémoral est-il intra-capsulaire ?
++ Oui, entièrement en avant et aux 2/3 en arrière
+- Non, jamais
+- Seulement en arrière
+- Seulement chez l'enfant
+= La capsule s'insère en avant sur la ligne inter-trochantérique.
+? Qu'est-ce que la zone orbiculaire (anneau de Weber) ?
++ Une zone rétrécie formée par les fibres circulaires profondes de la capsule
+- Un ligament du genou
+- Une incisure de l'acétabulum
+- Une bourse séreuse
+= La capsule a des fibres longitudinales, circulaires et récurrentes.
+? Pourquoi la capsule se dédouble-t-elle en haut et en avant ?
++ Pour former un tunnel au tendon réfléchi du droit fémoral
+- Pour laisser passer le nerf sciatique
+- Pour insérer le psoas
+- Pour former le ligament rond
+= Elle se fixe sur les bords de la gouttière sus-acétabulaire.
