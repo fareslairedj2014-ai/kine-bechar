@@ -327,3 +327,173 @@
 - L'échographie
 - La scintigraphie
 = La complexité est souvent sous-estimée sur les clichés standard.
+
+@ lb2aa2fb15c Fracture bimalléolaire
+? Quel rang occupent les fractures bimalléolaires en fréquence ?
++ Le 3e, après le radius distal et l'extrémité supérieure du fémur
+- Le 1er
+- Le 10e
+- Elles sont exceptionnelles
+= Elles sont graves par leur caractère articulaire.
+? Quelle est la caractéristique de la malléole latérale par rapport à la médiale ?
++ Elle est plus grêle, plus longue et plus postérieure
+- Elle est plus courte et plus antérieure
+- Elle est plus épaisse
+- Elle appartient au tibia
+= La malléole médiale est un prolongement du pilon tibial.
+? Pourquoi la mortaise s'élargit-elle en flexion dorsale ?
++ La surface du talus est plus large en avant qu'en arrière
+- Parce que la fibula se raccourcit
+- Parce que le ligament deltoïde se rompt
+- Parce que le talus tourne
+= C'est la position la plus stable de la cheville.
+? Qu'est-ce que la fracture de Maisonneuve ?
++ Une fracture haute de la fibula, au niveau du col, avec lésion de la cheville
+- Une fracture de la malléole médiale isolée
+- Une fracture du talus
+- Une fracture du calcanéus
+= Le trait fibulaire sus-tuberculaire peut monter jusqu'au col.
+? Quelle est la proportion des mécanismes indirects dans les fractures bimalléolaires ?
++ 90 %
+- 10 %
+- 50 %
+- 0 %
+= Trois mécanismes : abduction, adduction, rotation.
+? Quel trait de la malléole médiale est très instable ?
++ Le trait basi-malléolaire oblique en haut et en dehors
+- Le trait de la pointe
+- Le trait transversal de la partie moyenne
+- Aucun trait n'est instable
+= L'arrachement de la pointe par le LLI est un équivalent bimalléolaire.
+? Quelle complication tardive guette une fracture bimalléolaire mal traitée ?
++ L'arthrose de la cheville
+- La paralysie radiale
+- La pseudarthrose de la clavicule
+- La luxation de hanche
+= Le traitement est une urgence, orthopédique ou chirurgical.
+
+@ l9984861fde Entorse de la cheville
+? Quelle est la lésion traumatique la plus fréquente en traumatologie ?
++ L'entorse latérale de la cheville
+- La fracture du col du fémur
+- La luxation de l'épaule
+- La fracture de la clavicule
+= Souvent considérée comme bénigne, elle peut laisser des séquelles.
+? Quel signe évoque une entorse grave de la cheville ?
++ Un œdème « en œuf de pigeon » immédiat et un craquement
+- Une douleur minime sans œdème
+- Une marche normale
+- L'absence d'ecchymose
+= Aussi : douleur syncopale, impotence majeure, laxité en varus-équin et tiroir antérieur.
+? Pourquoi les radiographies sont-elles indispensables dans l'entorse de cheville ?
++ Pour éliminer une fracture et apprécier la gravité
+- Pour voir le ligament directement
+- Pour mesurer la force musculaire
+- Pour traiter la douleur
+= Face, profil et 3/4 interne.
+? Quel est le traitement d'une entorse grave de la cheville ?
++ Immobilisation plâtrée ou attelle rigide pendant 45 jours
+- Aucun traitement
+- Chirurgie systématique
+- Massage immédiat et course
+= L'entorse bénigne relève d'un traitement fonctionnel.
+? Quelle rééducation est surtout essentielle après entorse de cheville ?
++ La rééducation proprioceptive
+- Le renforcement des fléchisseurs des doigts
+- La mobilisation de l'épaule
+- La ventilation dirigée
+= D'abord en décharge, puis en charge sur surfaces instables.
+? Quand demander un avis chirurgical après une entorse ?
++ Si des symptômes persistent 3 mois après l'entorse
+- Dès le premier jour
+- Jamais
+- Après 10 ans
+= Les séquelles sont très fréquentes.
+
+@ l41cdcad928 Fracture du rachis dorso-lombaire
+? L'atteinte de quel segment entraîne une instabilité définitive du rachis ?
++ Le segment mobile rachidien (éléments disco-ligamentaires)
+- Le segment vertébral moyen osseux
+- L'apophyse transverse seule
+- L'apophyse épineuse seule
+= L'atteinte osseuse du segment vertébral moyen donne une instabilité transitoire.
+? Comment ramasse-t-on un blessé inconscient suspect de fracture du rachis ?
++ En monobloc avec traction longitudinale, à au moins 4 personnes
+- En le faisant asseoir
+- En le portant par les bras et les jambes
+- En le laissant marcher
+= Environ 10 % des complications neurologiques surviennent au ramassage.
+? Quel muscle teste la racine L4 à l'examen neurologique ?
++ Le tibial antérieur (dorsiflexion du pied)
+- Le quadriceps
+- Le triceps sural
+- Le psoas
+= Quadriceps : L3 ; extenseur de l'hallux : L5 ; triceps sural : S1-S2.
+? Quel muscle teste la racine C7 ?
++ Le triceps brachial
+- Le deltoïde
+- Le biceps
+- L'éminence thénar
+= Deltoïde : C5 ; biceps : C6 ; éminence thénar : D1.
+? Que forme l'espace entre deux pédicules vertébraux adjacents ?
++ Le trou de conjugaison, traversé par le nerf rachidien
+- Le canal vertébral
+- Le foramen transverse
+- Le disque intervertébral
+= Le canal vertébral contient la moelle.
+? Quelle cotation correspond à une contraction qui s'oppose à la pesanteur mais pas à la résistance ?
++ 3
+- 5
+- 1
+- 0
+= 5 : normale ; 4 : légèrement diminuée ; 2 : sans pesanteur ; 1 : ébauche ; 0 : nulle.
+
+@ la57d743c5d Amputation et appareillage
+? Quelle est la différence entre amputation et désarticulation ?
++ L'amputation passe dans la continuité de l'os ; la désarticulation passe par une articulation
+- La désarticulation coupe l'os en deux
+- Il n'y a aucune différence
+- L'amputation ne concerne que les doigts
+= La désarticulation ne porte que sur les tissus mous.
+? Quelle part des amputations est due à des causes pathologiques ?
++ Environ 80 %
+- 5 %
+- 20 %
+- 100 %
+= Les accidents représentent environ 20 %.
+? Quelle est la cause la plus fréquente d'amputation, tous âges confondus ?
++ L'artérite (artériopathie)
+- Le cancer
+- La malformation congénitale
+- La brûlure électrique
+= Elle conduit à des gangrènes et ischémies.
+? De combien le risque d'amputation est-il augmenté chez le diabétique ?
++ 15 fois
+- 2 fois
+- 100 fois
+- Il n'est pas augmenté
+= L'atteinte des artères distales conduit à la gangrène ischémique.
+? Selon Kübler-Ross, quelle est la première étape du deuil après amputation ?
++ Le déni
+- L'acceptation
+- La dépression
+- Le marchandage
+= Puis agressivité, marchandage, dépression, acceptation.
+? Que traduit la phase de marchandage ?
++ Le patient n'accepte qu'une partie de la réalité et des soins
+- Il accepte tout immédiatement
+- Il refuse totalement la réalité
+- Il est guéri psychologiquement
+= C'est une étape normale qu'il faut laisser s'exprimer.
+? La « dépression » du modèle de Kübler-Ross est-elle une dépression psychiatrique ?
++ Non, c'est plutôt une amertume avec interrogation sur la vie future
+- Oui, toujours avec idées suicidaires
+- Oui, elle nécessite un internement
+- Elle n'existe pas
+= L'image de soi « amputée » se construit progressivement.
+? Pourquoi la prise en charge psychologique doit-elle être précoce ?
++ Le patient doit faire le deuil de l'image corporelle perdue
+- Parce que l'amputation est réversible
+- Pour retarder l'appareillage
+- Elle n'est pas nécessaire
+= Elle est assurée par une équipe pluridisciplinaire.
