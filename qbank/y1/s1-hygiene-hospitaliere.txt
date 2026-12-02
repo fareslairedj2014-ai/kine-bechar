@@ -1,0 +1,461 @@
+# 1re année · Hygiène hospitalière
+
+@ lc92b5a2496 Le monde microbien
+? Qu'est-ce que la période d'incubation ?
++ Le temps entre la contamination et l'apparition des premiers symptômes
+- Le temps de guérison
+- La durée du traitement antibiotique
+- Le temps de contagion après guérison
+= Elle est généralement silencieuse.
+? Comment appelle-t-on une infection transmise de l'animal à l'homme ?
++ Une zoonose
+- Une épidémie
+- Une infection nosocomiale
+- Une mycose
+= Exemples : kyste hydatique, rage.
+? Qu'est-ce que la contagion ?
++ La transmission d'une maladie d'un sujet malade vers un sujet sain
+- La pénétration du germe dans l'organisme
+- La multiplication du germe dans un tissu
+- La période silencieuse
+= La contamination est la pénétration du germe.
+? Quel élément de la bactérie lui donne sa forme ?
++ La paroi bactérienne, rigide
+- La capsule
+- Le flagelle
+- Le plasmide
+= La capsule est facultative et intervient dans la virulence.
+? Quel est le rôle de la sporulation chez certaines bactéries ?
++ Résister aux conditions défavorables (chaleur, UV, antiseptiques…)
+- Se déplacer
+- Se reproduire sexuellement
+- Produire des toxines
+= Exemple : Clostridium tetani (tétanos).
+? Comment appelle-t-on des micro-organismes vivant sur l'hôte sans lui nuire ?
++ Des commensaux
+- Des pathogènes stricts
+- Des opportunistes
+- Des parasites obligatoires
+= Exemple : flore commensale du tube digestif.
+? Quelle forme a le bacille de Koch ?
++ Allongée (bacille)
+- Arrondie (cocci)
+- En virgule
+- Spiralée
+= Le vibrion cholérique a une forme en virgule.
+? Qu'est-ce qu'une bactérie anaérobie stricte ?
++ Une bactérie qui ne survit pas en présence d'oxygène
+- Une bactérie qui exige l'oxygène
+- Une bactérie indifférente à l'oxygène
+- Un virus
+= Les aéro-anaérobies facultatives vivent avec ou sans oxygène.
+
+@ l52cbc3963d Les infections nosocomiales et les infections associées aux soins
+? Quel délai sépare classiquement une infection nosocomiale d'une infection communautaire ?
++ 48 heures après l'admission
+- 2 heures
+- 2 semaines
+- 6 mois
+= Ou un délai supérieur à la période d'incubation.
+? Quel taux d'infections nosocomiales a été retrouvé en Algérie (enquête 2005) ?
++ 14 % des patients hospitalisés
+- 1 %
+- 50 %
+- 0,1 %
+= L'OMS estime environ 8,7 % des hospitalisés dans le monde.
+? Quelle est la différence entre infection nosocomiale et infection associée aux soins (IAS) ?
++ L'IAS inclut aussi les soins hors hôpital (domicile, cabinet, consultation)
+- Il n'y a aucune différence
+- L'IAS ne concerne que l'hôpital
+- L'infection nosocomiale concerne seulement le personnel
+= L'infection nosocomiale est contractée dans un établissement de santé.
+? Une arthrite après une infiltration au cabinet d'un rhumatologue, sans hospitalisation, est…
++ Une infection associée aux soins
+- Une infection communautaire sans lien avec les soins
+- Une zoonose
+- Une infection nosocomiale hospitalière stricte
+= Le patient n'a pas été hospitalisé.
+? Que signifie le grec « nosos » ?
++ Maladie
+- Hôpital
+- Germe
+- Soin
+= « Komein » signifie soigner.
+? Quel est le seul moyen de limiter les infections associées aux soins ?
++ La prévention
+- Les antibiotiques systématiques
+- L'allongement des hospitalisations
+- L'augmentation des examens
+= Elles entraînent des coûts considérables.
+
+@ ld7ddbfbeb6 La transmission des infections associées aux soins
+? Combien de maillons compte la chaîne de transmission épidémiologique ?
++ Six
+- Deux
+- Trois
+- Dix
+= Réservoir, porte de sortie, mode de transmission, porte d'entrée, hôte réceptif, agent microbien.
+? Quel portage sain est le plus fréquent et le plus dangereux ?
++ Le portage cutané (mains, ongles, plis)
+- Le portage digestif
+- Le portage sanguin
+- Le portage vestimentaire
+= Les mains sont le principal vecteur.
+? Que sont les gouttelettes de Pflügge ?
++ Des gouttelettes de salive émises en parlant, toussant ou éternuant
+- Des gouttes de perfusion
+- Des gouttes de sueur
+- Des gouttes de collyre
+= Elles transmettent les maladies à transmission aérienne.
+? Qu'est-ce que la transmission endogène ?
++ Le patient s'infecte avec sa propre flore
+- Le germe vient d'un autre patient
+- Le germe vient du matériel
+- Le germe vient de l'air
+= On parle d'auto-contamination.
+? Quelle proportion des IAS est transmise par les mains du personnel ?
++ Environ 70 %
+- 5 %
+- 100 %
+- 20 %
+= On parle d'infections manuportées.
+? Quelles parties de la tenue professionnelle sont les plus contaminées ?
++ Les poignets et les poches
+- Le col uniquement
+- Le dos
+- Les chaussures uniquement
+= C'est le portage vestimentaire.
+? Quel type de savon peut être contaminé à l'hôpital ?
++ Le savon en morceau
+- Le savon liquide en distributeur fermé
+- La solution hydro-alcoolique
+- Aucun
+= Les produits pharmaceutiques et l'eau peuvent aussi être contaminés.
+
+@ l271c95c05f Hygiène des mains
+? Qui a démontré l'importance du lavage des mains en obstétrique en 1847 ?
++ Philippe Semmelweis
+- Louis Pasteur
+- Robert Koch
+- Florence Nightingale
+= La mortalité est passée de 12 % à 2,4 % avec l'hypochlorite de calcium.
+? Quelles régions de la main sont les plus riches en germes ?
++ Les ongles, les espaces interdigitaux, les plis et les poignets
+- Le dos de la main uniquement
+- La paume seule
+- Le coude
+= Il faut insister sur ces zones lors du lavage.
+? Quelle flore des mains est responsable des infections croisées ?
++ La flore transitoire
+- La flore résidente
+- La flore digestive
+- La flore vaginale
+= Elle est facile à éliminer par l'hygiène des mains.
+? Quelle est la durée minimale d'un lavage simple des mains ?
++ 30 secondes
+- 5 secondes
+- 5 minutes
+- 1 seconde
+= Il réduit la flore transitoire d'environ 90 %.
+? Comment fermer le robinet après le lavage simple ?
++ Avec l'essuie-main à usage unique
+- Avec la main propre
+- Avec le coude nu après séchage
+- Le laisser ouvert
+= Puis éliminer l'essuie-main sans toucher la poubelle.
+? Quand faut-il faire un lavage simple après le port de gants ?
++ Après le retrait des gants, car l'humidité favorise la multiplication des germes
+- Jamais
+- Avant de mettre les gants uniquement
+- Pendant le port des gants
+= Aussi en prise et fin de service et si les mains sont souillées.
+? Quelle bactérie compose surtout la flore résidente ?
++ Le staphylocoque epidermidis
+- Pseudomonas aeruginosa
+- Les entérobactéries
+- Les entérocoques
+= Elle est peu pathogène et se reforme vite.
+
+@ l07cf26f3db Le traitement des dispositifs médicaux (DM)
+? Qu'est-ce qu'un dispositif médical critique ?
++ Un DM introduit dans le système vasculaire ou une cavité stérile
+- Un DM en contact avec la peau intacte
+- Un DM sans contact avec le patient
+- Un DM en contact avec une muqueuse
+= Il doit être stérile (usage unique ou stérilisé).
+? Quel traitement pour un DM semi-critique (ex. fibroscope digestif) ?
++ Une désinfection entre deux utilisations
+- Un simple lavage à l'eau
+- Aucun traitement
+- Une stérilisation obligatoire par Poupinel
+= Il est en contact avec une muqueuse ou une peau lésée superficiellement.
+? Dans quelle classe se trouve le matériel de rééducation ?
++ Non critique (risque bas)
+- Critique
+- Semi-critique
+- Hors classification
+= Lavage seul ou désinfection de bas niveau.
+? Quelle est la première étape du traitement d'un DM réutilisable ?
++ La pré-désinfection (décontamination) juste après utilisation
+- La stérilisation directe
+- Le stockage
+- Le séchage
+= Puis nettoyage, rinçage, séchage, puis stérilisation ou désinfection.
+? Pourquoi ne faut-il pas restériliser un DM à usage unique ?
++ Ses matériaux se dégradent et peuvent devenir toxiques
+- Parce que c'est trop long
+- Parce qu'il est déjà stérile pour toujours
+- Ce n'est pas interdit
+= Il doit être jeté après utilisation.
+? Quel est un intérêt de la pré-désinfection ?
++ Protéger le personnel et faciliter le nettoyage ultérieur
+- Remplacer la stérilisation
+- Abîmer les instruments
+- Augmenter le nombre de germes
+= Elle se fait sur le lieu d'utilisation, dans un détergent-désinfectant.
+
+@ lbe8c7f38b1 La stérilisation en milieu de soins
+? Comment définit-on la stérilité ?
++ L'absence de micro-organismes viables
+- Une réduction de 90 % des germes
+- L'absence de salissures visibles
+- L'absence de virus seulement
+= Cet état doit être protégé par un conditionnement approprié.
+? Quelle règle s'applique avant toute stérilisation ?
++ On ne stérilise bien que ce qui est propre et sec
+- On stérilise le matériel encore souillé
+- On stérilise sans emballage
+- On stérilise avant d'utiliser le matériel une seule fois
+= Les étapes préliminaires sont capitales.
+? Quelle est la différence entre stérilisation et désinfection ?
++ La stérilisation donne un état permanent (si bien conditionné), la désinfection non
+- Elles sont identiques
+- La désinfection détruit tous les germes définitivement
+- La stérilisation est temporaire
+= Un DM stérile bien emballé peut être stocké.
+? Pourquoi le Poupinel (chaleur sèche) est-il proscrit à l'hôpital ?
++ Les bactéries sporulent et les hautes températures détériorent le matériel
+- Il est trop récent
+- Il utilise un gaz explosif
+- Il est radioactif
+= Il nécessitait 180 °C pendant 30 min ou 160 °C pendant 2 h.
+? Quel est l'inconvénient de l'oxyde d'éthylène ?
++ Il est explosif en présence d'air et toxique
+- Il nécessite de très hautes températures
+- Il n'a aucun pouvoir bactéricide
+- Il mouille le matériel
+= Son avantage : efficacité à basse température.
+? Quel gaz est utilisé pour la stérilisation par plasma ?
++ Le peroxyde d'hydrogène
+- L'oxyde d'éthylène
+- Le formaldéhyde
+- Le chlore
+= C'est le constituant actif de l'eau oxygénée.
+? Quels procédés de stérilisation sont exclusivement industriels ?
++ L'irradiation (rayons gamma, électrons accélérés)
+- L'autoclave à vapeur
+- Le formaldéhyde
+- Le plasma
+= Les articles sont stérilisés dans leur emballage définitif.
+
+@ lf52b101593 Gestion des déchets d’activités de soins (DAS)
+? Que signifie DASRI ?
++ Déchets d'activités de soins à risque infectieux
+- Déchets administratifs sans risque
+- Dispositifs à stériliser
+- Déchets alimentaires
+= Ils ne doivent pas être mélangés aux déchets ménagers.
+? Dans quel conteneur jeter les aiguilles et lames de bistouri ?
++ Le conteneur OPCT (objets piquants, coupants, tranchants)
+- Le sac noir
+- Le sac jaune ordinaire
+- La poubelle de cuisine
+= Les aiguilles ne doivent pas être recapuchonnées.
+? De quelle couleur sont les sacs des DASRI des unités de soins ?
++ Jaune
+- Noir
+- Bleu
+- Blanc
+= Épaisseur minimale 0,1 mm, sans dégagement de chlore à l'incinération.
+? Dans quelle filière éliminer les déchets assimilables aux ordures ménagères ?
++ La filière noire (sacs noirs)
+- Les sacs jaunes
+- Les conteneurs OPCT
+- La filière radioactive
+= Exemples : emballages, papiers, restes de repas.
+? Quel n'est pas un risque lié aux DAS ?
++ Le risque alimentaire nutritionnel
+- Le risque infectieux
+- Le risque chimique et toxique
+- Le risque radioactif
+= Les films de radiologie peuvent présenter un risque radioactif.
+? Quel est l'intérêt du tri des déchets ?
++ Sécurité des personnes, respect de la réglementation et réduction des coûts
+- Augmenter le volume de déchets
+- Mélanger les DASRI et les ordures ménagères
+- Aucun intérêt
+= Chaque déchet suit la filière appropriée.
+
+@ l608d043102 Accident exposant au sang (AES)
+? Qu'est-ce qu'un accident exposant au sang ?
++ Un contact percutané, muqueux ou sur peau lésée avec du sang ou un liquide biologique contenant du sang
+- Un contact avec la peau saine intacte
+- Une chute dans le service
+- Une brûlure électrique
+= Exemples : piqûre, coupure, projection dans l'œil.
+? Quel est l'AES le plus sévère ?
++ La piqûre, surtout par aiguille creuse venant d'un prélèvement sanguin
+- Le contact sur peau saine
+- La projection de salive sur un vêtement
+- Le contact avec de l'urine sur la peau saine
+= La profondeur et la charge virale augmentent le risque.
+? Que faire immédiatement après une piqûre ?
++ Ne pas faire saigner, laver à l'eau et au savon, rincer, puis désinfecter au moins 5 minutes
+- Faire saigner fortement et attendre
+- Ne rien faire
+- Mettre un pansement sans laver
+= Dakin ou Bétadine par trempage.
+? Dans quel délai évaluer le risque de transmission virale après un AES ?
++ Dans l'heure qui suit l'AES
+- Après une semaine
+- Après un mois
+- Seulement si des symptômes apparaissent
+= Auprès du médecin référent.
+? Dans quel délai déclarer l'AES comme accident de travail ?
++ Dans les 48 heures
+- Dans les 6 mois
+- Dans l'année
+- Ce n'est pas nécessaire
+= Déclaration à l'employeur et à la médecine du travail.
+? Quelle vaccination est recommandée aux soignants exposés ?
++ La vaccination contre l'hépatite B
+- La vaccination contre la rage
+- Aucune vaccination
+- La vaccination contre le tétanos uniquement
+= Elle fait partie des mesures de prévention des AES.
+? Quelle règle s'applique aux aiguilles usagées ?
++ Les éliminer immédiatement dans un conteneur adapté sans les recapuchonner
+- Les recapuchonner avant de les jeter
+- Les jeter dans un sac noir
+- Les réutiliser après désinfection
+= Le recapuchonnage est une cause fréquente de piqûre.
+
+@ l9a64746f64 Isolements et précautions d'hygiène
+? Quels sont les deux types d'isolement ?
++ L'isolement septique et l'isolement protecteur
+- L'isolement total et partiel
+- L'isolement familial et social
+- L'isolement aérien et digestif
+= L'isolement septique protège les autres d'un patient infecté.
+? À qui s'appliquent les précautions standards ?
++ À tout patient, pour tout soin, en tout lieu, quel que soit son statut infectieux
+- Seulement aux patients infectés connus
+- Seulement au bloc opératoire
+- Seulement aux visiteurs
+= Elles protègent patients et soignants.
+? Quand faire une friction hydro-alcoolique selon les précautions standards ?
++ Avant et après tout contact patient, entre deux activités, avant et après les gants
+- Uniquement en fin de journée
+- Uniquement si les mains sont sales
+- Jamais si on porte des gants
+= « 1 gant = 1 soin ».
+? Pour quel isolement la chambre individuelle porte fermée est-elle obligatoire ?
++ L'isolement « Air »
+- L'isolement « Contact »
+- Les précautions standards
+- Aucun
+= Exemple : tuberculose pulmonaire contagieuse.
+? Quand voir de préférence un patient en isolement septique ?
++ En dernier, si possible, en regroupant les soins
+- En premier dans la tournée
+- Au milieu de la tournée
+- Jamais
+= On individualise aussi le petit matériel (tensiomètre, thermomètre).
+? Quand faut-il porter masque, lunettes et sur-blouse ?
++ En cas de risque de projection ou d'aérosolisation de liquide biologique
+- Jamais en kinésithérapie
+- Uniquement pour les visites
+- Uniquement au domicile du patient
+= C'est une précaution standard.
+
+@ l49896d251b Les antiseptiques (ATS)
+? Qu'est-ce que l'antisepsie ?
++ Éliminer ou tuer les micro-organismes au niveau des tissus vivants
+- Stériliser le matériel
+- Nettoyer les sols
+- Empêcher tout apport de germes extérieurs
+= Ce dernier point correspond à l'asepsie.
+? Quels antiseptiques sont dits majeurs ?
++ Halogénés (Dakin, Bétadine), chlorhexidine et alcools
+- Éosine et eau oxygénée
+- Hexamédine uniquement
+- Le savon de Marseille
+= Les ammoniums quaternaires sont intermédiaires.
+? Quel produit est considéré à tort comme antiseptique ?
++ L'éosine aqueuse
+- La chlorhexidine
+- La Bétadine
+- L'alcool à 70°
+= L'eau oxygénée à 3 % aussi.
+? Pourquoi faire une détersion avant d'appliquer un antiseptique ?
++ Parce que les matières organiques (sang, pus) inactivent l'antiseptique
+- Pour diluer l'antiseptique
+- Pour sécher la peau
+- Ce n'est pas nécessaire
+= L'antisepsie en 5 temps commence par le nettoyage au savon.
+? Sur quel site ne faut-il pas utiliser un antiseptique alcoolique ?
++ Sur la peau lésée et les muqueuses
+- Sur la peau saine
+- Avant une injection
+- Avant un prélèvement sanguin
+= Il faut respecter la tolérance du site.
+? Pour quels actes utilise-t-on l'antisepsie en 2 temps ?
++ Prélèvements sanguins et injections sur peau visuellement propre
+- Interventions chirurgicales
+- Pose de cathéter central sur peau souillée
+- Pansement de brûlure
+= Application de l'antiseptique puis séchage.
+? Quelles sont les étapes de l'antisepsie en 5 temps ?
++ Détersion, rinçage, séchage, application de l'antiseptique, séchage
+- Application, attente, rinçage, séchage, pansement
+- Lavage, pansement, application, rinçage, séchage
+- Séchage, application, détersion, rinçage, séchage
+= Le séchage évite de diluer l'antiseptique.
+
+@ lb3afb07a69 Bio-Nettoyage dans les établissements de soins
+? Qu'est-ce que le bio-nettoyage ?
++ Un procédé destiné à réduire la contamination biologique des surfaces
+- Un nettoyage esthétique uniquement
+- Une stérilisation des sols
+- Le lavage des mains
+= Il prévient les contaminations croisées.
+? Quels sont les trois temps du bio-nettoyage ?
++ Nettoyage (détergence), rinçage, application d'un désinfectant
+- Balayage, cirage, séchage
+- Désinfection, stérilisation, emballage
+- Aspiration, lustrage, parfum
+= Il peut aussi se faire en 2 temps avec un détergent-désinfectant.
+? Dans quelle zone de risque se trouve la salle de rééducation fonctionnelle ?
++ Zone 2 (risques modérés)
+- Zone 1 (risques faibles)
+- Zone 3 (hauts risques)
+- Zone 4 (très hauts risques)
+= Entretien : nettoyage-désinfection quotidien.
+? Quels locaux sont en zone 4 (très hauts risques) ?
++ Bloc opératoire, brûlés, greffés, néonatologie
+- Halls et bureaux
+- Salles d'attente
+- Escaliers
+= Nettoyage-désinfection pluriquotidien.
+? Quel est le résultat d'une désinfection ?
++ Un résultat momentané, limité aux germes présents au moment de l'opération
+- Un état stérile permanent
+- Une absence définitive de germes
+- Une simple propreté visuelle
+= Elle utilise un produit désinfectant.
+? À quoi sert le rinçage ?
++ À éliminer les salissures et résidus de produits, et stopper l'action chimique
+- À désinfecter
+- À stériliser
+- À sécher
+= Il suit le nettoyage par détergent.
