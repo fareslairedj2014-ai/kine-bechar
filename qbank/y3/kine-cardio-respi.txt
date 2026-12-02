@@ -1,0 +1,561 @@
+# 3e année · Kinésithérapie des pathologies cardio-vasculaires et respiratoires
+
+@ l84118b1d44 Kinésithérapie en cardiologie et réadaptation cardiaque à l’effort
+? Quand et où l'OMS a-t-elle défini la réadaptation cardiaque ?
++ En 1993 à Copenhague
+- En 1948 à Genève
+- En 2000 à Paris
+- En 1978 à Alma-Ata
+= Ensemble des activités pour une condition physique, mentale et sociale optimale.
+? Quelle est une contre-indication à la réadaptation cardiaque ?
++ L'angor instable
+- L'angor stable
+- L'HTA contrôlée par traitement
+- L'après-pontage stabilisé
+= Aussi : insuffisance cardiaque non compensée, myocardite aiguë.
+? Quelles insuffisances cardiaques sont indiquées pour le réentraînement ?
++ NYHA II et III stabilisées depuis au moins 1 mois
+- NYHA IV non compensée
+- Toutes, même décompensées
+- Aucune
+= Si la VO2 max dépasse 10 ml/kg/min.
+? Quand débuter le réentraînement après une transplantation cardiaque ?
++ En dehors de la phase précoce des 3 premiers mois
+- Le jour même de la greffe
+- Après 5 ans
+- Jamais
+= La phase précoce est marquée par le rejet, les infections et une grande fatigabilité.
+? Quel est un critère de contre-indication en phase I d'infarctus ?
++ Une température supérieure à 38 °C
+- Une fréquence cardiaque de 70/min
+- Une tension de 120/80 mm Hg
+- Un patient apyrétique stable
+= Aussi : hypotension < 90 mm Hg, PAS > 200, PAD > 120 mm Hg.
+? Quelle place a l'entraînement physique dans l'HTA selon l'OMS ?
++ Un traitement de première intention
+- Une contre-indication absolue
+- Un traitement inutile
+- Un traitement réservé aux HTA sévères non contrôlées
+= Il aide aussi à contrôler poids, diabète, tabagisme.
+? À quels stades de Leriche et Fontaine l'artériopathie relève-t-elle de la réadaptation ?
++ Stades 2 et 3
+- Stade 4 uniquement
+- Stade 1 seulement
+- Aucun stade
+= Amélioration du périmètre de marche.
+? Quelle HTAP contre-indique la réadaptation ?
++ HTAP supérieure à 60 mm Hg
+- HTAP inférieure à 20 mm Hg
+- Une pression normale
+- HTAP à 25 mm Hg
+= Ainsi qu'un obstacle à l'éjection ventriculaire.
+
+@ lca4db03324 Introduction à la kinésithérapie respiratoire
+? Quelles sont les trois fonctions du larynx ?
++ Respiratoire, déglutition (protection des voies aériennes) et phonation
+- Digestive, hormonale et immunitaire
+- Uniquement la phonation
+- Olfaction, goût et audition
+= L'épiglotte participe à l'occlusion du larynx pendant la déglutition.
+? Quel cartilage forme la « pomme d'Adam » ?
++ Le cartilage thyroïde
+- Le cartilage cricoïde
+- L'épiglotte
+- Les aryténoïdes
+= Ses deux lames forment un angle d'environ 90°.
+? Que peut provoquer un défaut de structure du cartilage laryngé ?
++ Une laryngomalacie, source de détresse respiratoire
+- Une scoliose
+- Une otite
+- Une entorse
+= Elle peut persister et aboutir à un syndrome d'apnée du sommeil.
+? À quel niveau se situe la carène (division de la trachée) ?
++ Vers T5-T6
+- Vers C2
+- Vers L1
+- Vers T12
+= Chez le sujet debout.
+? Pourquoi un corps étranger va-t-il plus souvent dans la bronche droite ?
++ Elle est plus courte, plus large et plus verticale
+- Elle est plus longue et horizontale
+- Elle est fermée
+- Elle croise l'œsophage
+= La bronche gauche mesure 5 cm ou plus.
+? Comment s'appelle la bronche segmentaire 6 du lobe inférieur ?
++ La bronche de Nelson
+- La bronche lingulaire
+- La bronche culminale
+- La bronche apicale
+= Elle existe à droite comme à gauche.
+? Quels sont les rôles des voies aériennes supérieures ?
++ Filtrer, réchauffer et humidifier l'air
+- Échanger les gaz
+- Produire le surfactant
+- Contracter les bronches
+= Les échanges gazeux se font dans les alvéoles.
+
+@ l246440760c Protocole du bilan kinésithérapique
+? Quels indicateurs de déficience utilise-t-on dans la BPCO ?
++ EFR, gaz du sang, force des muscles respiratoires, dyspnée, test de marche de 6 min
+- Uniquement la radiographie
+- Le testing des doigts
+- La goniométrie du genou
+= Plus les épreuves d'effort.
+? Comment exprime-t-on la consommation de tabac à l'anamnèse ?
++ En paquets-années
+- En nombre de briquets
+- En litres
+- En kilogrammes
+= Profession exposée et habitudes de vie font aussi partie de l'anamnèse.
+? Quelle forme de thorax caractérise le patient BPCO emphysémateux ?
++ Le thorax en tonneau (diamètre antéro-postérieur augmenté)
+- Le thorax en entonnoir
+- Le thorax plat
+- Le thorax normal
+= Côtes horizontalisées, espaces intercostaux agrandis, faible ampliation.
+? Que reflète la cyanose ?
++ Un sang pauvre en oxygène (hypoxie)
+- Une hypercapnie uniquement
+- Une fièvre
+- Une anémie ferriprive
+= Elle apparaît d'abord aux extrémités et aux conjonctives.
+? Que reflète l'apparition de sueurs chez un patient BPCO ?
++ Une hypercapnie (accumulation de CO2)
+- Une hypoglycémie toujours
+- Une hypoxie isolée
+- Une déshydratation
+= L'hypercapnie est fréquente dans la BPCO.
+? Comment s'appelle la mesure des périmètres thoraciques au mètre ruban ?
++ La cyrtométrie
+- La spirométrie
+- La goniométrie
+- La dynamométrie
+= Mesurée en inspiration maximale et expiration forcée à plusieurs étages.
+? Quelle est l'expansion thoracique normale en inspiration forcée au niveau xiphoïdien ?
++ Entre 5 et 6,25 cm
+- 0,5 cm
+- 20 cm
+- 1 mm
+= En respiration calme, environ 1,90 cm.
+? Que montre un diaphragme parésié lors de l'inspiration ?
++ Un creux épigastrique aspiré ou qui se soulève mal
+- Un abdomen qui se gonfle fortement
+- Une toux
+- Une cyanose des doigts uniquement
+= Son testing se fait en décubitus dorsal, genoux fléchis.
+
+@ l162f78e101 Mobilisation des articulations du thorax et du rachis
+? Quel est le but de la mobilisation des articulations du thorax et du rachis ?
++ Conserver le plus longtemps possible leur souplesse
+- Fracturer les côtes ossifiées
+- Augmenter la cyphose
+- Immobiliser le thorax
+= Il est inutile de s'acharner chez un vieillard emphysémateux aux cartilages ossifiés.
+? Quels mouvements du rachis sont les mieux supportés par les personnes âgées ?
++ Les rotations et inclinaisons latérales
+- La flexion-extension forcée
+- Les sauts
+- L'hyperextension cervicale
+= Rythmés sur la respiration, ils localisent la ventilation à un hémithorax.
+? Lors de l'inclinaison latérale avec élévation du bras, quand le patient inspire-t-il ?
++ Pendant l'inclinaison et l'élévation du bras du côté de la convexité
+- Pendant l'abaissement du bras
+- Jamais
+- Uniquement au repos
+= L'expiration lente accompagne le retour.
+? Quel est l'intérêt de la respiration localisée ?
++ Diriger la ventilation vers un territoire pulmonaire défini pour le réexpandre
+- Ventiler uniquement les zones malades dilatées
+- Arrêter la respiration
+- Augmenter la toux
+= On bloque une région pour en mobiliser une autre (opposition manuelle).
+? Pour la mobilisation bilatérale des sommets, quel est le jeu costal principal ?
++ Antéro-postérieur
+- Transversal
+- Vertical uniquement
+- Aucun
+= Le kiné, derrière la tête, pose les mains sur la partie antéro-supérieure du thorax.
+? Que fait l'opposition manuelle lors de l'inspiration qui suit l'expiration ?
++ Elle diminue progressivement pour laisser l'expansion se faire
+- Elle augmente au maximum
+- Elle bloque totalement l'inspiration
+- Elle est supprimée brutalement avant l'expiration
+= L'expiration est accompagnée d'une pression progressive croissante.
+
+@ l56dbadc118 Rééducation du diaphragme
+? Quel est le principal muscle de la respiration ?
++ Le diaphragme
+- Le sterno-cléido-mastoïdien
+- Le grand pectoral
+- Le trapèze
+= Son insuffisance perturbe la mécanique thoraco-abdominale.
+? Quelle est la course diaphragmatique en respiration de repos ?
++ 1 à 2 cm
+- 10 cm
+- 20 cm
+- 1 mm
+= Elle peut atteindre 10 cm en inspiration maximale.
+? Quel mouvement font les côtes inférieures lors de la contraction du diaphragme ?
++ Un mouvement en anse de seau qui augmente le diamètre transversal
+- Un mouvement vers le bas
+- Aucun mouvement
+- Une rotation interne
+= Le diaphragme prend appui sur le contenu abdominal.
+? Qu'est-ce que le signe de Hoover ?
++ Un mouvement en dedans des côtes inférieures à l'inspiration chez le distendu au diaphragme plat
+- Une toux productive
+- Un bruit cardiaque
+- Une cyanose des lèvres
+= Fréquent dans la BPCO emphysémateuse.
+? Pendant quelle phase les muscles inspirateurs d'effort ne compensent-ils pas un diaphragme insuffisant ?
++ Pendant le sommeil paradoxal
+- Pendant la marche
+- Pendant l'éveil assis
+- Pendant le repas
+= La respiration paradoxale est plus coûteuse.
+? Que provoque une paralysie des inspirateurs d'effort (tétraplégie) avec diaphragme fonctionnel ?
++ Un mouvement paradoxal du gril costal supérieur
+- Une ventilation impossible
+- Une hyperventilation
+- Aucun effet
+= Par chute de la pression pleurale et perte de stabilisation du thorax supérieur.
+? Pourquoi une paralysie abdominale gêne-t-elle aussi l'inspiration ?
++ Le diaphragme ne peut plus prendre appui sur le contenu abdominal pour soulever les côtes
+- Les abdominaux sont les seuls inspirateurs
+- Elle bloque la trachée
+- Elle n'a aucun effet inspiratoire
+= Les abdominaux sont aussi indispensables à la toux.
+
+@ l82b0e62645 Rééducation de l’asthme bronchique
+? Comment l'American Thoracic Society définit-elle l'asthme ?
++ Une hypersensibilité trachéo-bronchique provoquant un rétrécissement diffus et variable des voies aériennes
+- Une infection bactérienne aiguë
+- Une destruction alvéolaire irréversible
+- Une maladie cardiaque
+= Le rétrécissement varie spontanément ou sous traitement.
+? Quels sont les trois facteurs d'obstruction bronchique dans l'asthme ?
++ Bronchospasme, épaississement inflammatoire de la paroi et sécrétions denses
+- Fracture, luxation et entorse
+- Fièvre, toux et sueurs
+- Emphysème, fibrose et cancer
+= L'obstruction des petites voies par du mucus épais fait la gravité.
+? Quelle est la caractéristique de l'asthme à dyspnée paroxystique ?
++ Des crises sifflantes totalement réversibles entre les crises
+- Une dyspnée permanente sans répit
+- Une absence totale de sifflement
+- Une fièvre constante
+= Entre les crises, les EFR sont généralement normales.
+? Quels gaz du sang observe-t-on pendant une crise d'asthme sans signe de gravité ?
++ Hypoxémie avec hypocapnie
+- Hyperoxie avec hypercapnie
+- Gaz du sang strictement normaux
+- Hypercapnie isolée
+= Une normo- puis hypercapnie est un signe de gravité.
+? Que peut devenir un asthme paroxystique insuffisamment soigné ?
++ Un asthme à dyspnée continue
+- Une guérison spontanée garantie
+- Une bronchectasie obligatoire
+- Un cancer
+= Avec un trouble ventilatoire obstructif permanent.
+? Quels signes de distension observe-t-on dans l'asthme à dyspnée continue ?
++ Aplatissement des coupoles, hyperclarté, augmentation du VR et de la CPT
+- Rétrécissement du thorax
+- Diminution du volume résiduel
+- Élévation des coupoles
+= Plus le signe de Hoover dans les asthmes vieillis.
+
+@ la5c0649d26 Rééducation des bronchectasies
+? Qu'est-ce qu'une bronchectasie ?
++ Une dilatation permanente et anormale des bronches avec accumulation de mucus
+- Un rétrécissement des bronches
+- Une fracture des côtes
+- Un épanchement pleural
+= Les cils sont souvent endommagés.
+? Où siègent le plus souvent les bronchectasies ?
++ Aux bases, au lobe moyen et à la lingula
+- Aux sommets uniquement
+- Dans la trachée
+- Dans le larynx
+= Les sommets sont le moins souvent touchés.
+? Quel est le principal symptôme de la bronchectasie ?
++ Une toux continue avec abondante expectoration
+- Une douleur du genou
+- Une fièvre isolée sans toux
+- Une perte de vision
+= La toux est souvent matinale et productive.
+? Quelle est la cause la plus courante de bronchectasie ?
++ L'infection chronique ou répétée
+- Le sport intensif
+- L'obésité
+- La chirurgie du genou
+= Aussi : causes génétiques (mucoviscidose), obstruction, immunodéficience.
+? Quels sont les trois types de bronchectasies selon Reid ?
++ Cylindriques, variqueuses et sacciformes (kystiques)
+- Aiguës, chroniques et subaiguës
+- Droites, gauches et centrales
+- Hautes, moyennes et basses
+= Les formes kystiques touchent la partie proximale de l'arbre bronchique.
+? Qu'est-ce qui explique les hémoptysies dans la bronchectasie ?
++ Les anomalies vasculaires (artères pulmonaires obstruées, suppléance)
+- Une fracture costale
+- Une hypertension intracrânienne
+- Une allergie alimentaire
+= L'épithélium cilié est remplacé par un épithélium non cilié.
+
+@ l5f6a75b4c5 Kinésithérapie du désencombrement bronchique des voies aériennes
+? Quels sont les mécanismes naturels de défense des voies aériennes ?
++ La toux, le système mucociliaire et les macrophages
+- Les globules rouges et les plaquettes
+- Le diaphragme seul
+- La salive
+= Quand ils sont altérés, le désencombrement facilite l'élimination des sécrétions.
+? Quelle couche du mucus attrape les particules inhalées ?
++ La phase « gel », superficielle et collante
+- La phase « sol », profonde
+- Le surfactant
+- Le cartilage
+= La phase sol, moins visqueuse, permet le battement des cils.
+? Quelle est la fréquence du battement ciliaire ?
++ 12 à 15 Hz (environ 1000 battements par minute)
+- 1 Hz
+- 100 Hz
+- 1 battement par heure
+= La vague se propage vers les voies proximales.
+? Comment définit-on l'encombrement bronchique ?
++ Une stase anormale de mucus due à un déséquilibre sécrétion/clairance mucociliaire
+- Un rétrécissement osseux de la trachée
+- Une inflammation de la plèvre
+- Une paralysie diaphragmatique
+= Il peut évoluer vers une décompensation respiratoire.
+? À quelle occasion les techniques de désencombrement ont-elles pris leur essor ?
++ L'épidémie de poliomyélite des années 1950
+- La grippe espagnole de 1918
+- La Covid-19
+- La peste
+= Elles sont devenues un pilier du traitement de l'hypersécrétion.
+? Où s'est tenue la conférence de consensus de physiothérapie respiratoire de 1994 ?
++ À Lyon
+- À Alger
+- À Genève
+- À Londres
+= Elle a classé les techniques selon leur mécanisme.
+? Que signifie ELTGOL ?
++ Expiration lente totale glotte ouverte en latérocubitus
+- Exercice lent de toux guidée
+- Évaluation de la ventilation
+- Expiration lente sans glotte
+= C'est une technique à flux expiratoire lent.
+? Quelle technique instrumentale utilise une pression expiratoire positive ?
++ La PEP au masque (ou le flutter)
+- Le clapping
+- Le drainage postural seul
+- La vibration manuelle
+= Elles sont peu utilisées en raison de leur coût.
+
+@ lb414799d68 Kinésithérapie respiratoire de la mucoviscidose
+? Quelle est la nature de la mucoviscidose ?
++ Une maladie génétique avec mucus trop épais chargé de sel
+- Une infection virale aiguë
+- Une maladie auto-immune articulaire
+- Une maladie cardiaque acquise
+= Aussi appelée « maladie du baiser salé » ou cystic fibrosis.
+? Quel gène et quelle protéine sont en cause dans la mucoviscidose ?
++ Un gène du chromosome 7 codant la protéine CFTR
+- Le chromosome 21
+- Le gène de l'insuline
+- La protéine dystrophine
+= La CFTR régule le transport du chlore.
+? Quelle est la première cause de morbidité et mortalité de la mucoviscidose ?
++ L'atteinte respiratoire
+- L'atteinte cutanée
+- L'atteinte articulaire
+- L'atteinte oculaire
+= Inflammation bronchique chronique avec surinfections.
+? Quel germe infecte souvent plus précocement les femmes atteintes ?
++ Pseudomonas aeruginosa
+- Streptococcus pneumoniae
+- Le virus de la grippe
+- Clostridium tetani
+= L'atteinte est souvent plus grave chez les femmes.
+? Quel signe néonatal peut révéler la mucoviscidose ?
++ Un iléus méconial (occlusion par méconium trop visqueux)
+- Une fièvre isolée
+- Une luxation de hanche
+- Une jaunisse simple
+= Il survient chez 10 à 20 % des enfants atteints.
+? Quelle triade clinique est la plus fréquente ?
++ Troubles respiratoires, digestifs et retard de croissance
+- Fièvre, éruption, douleurs articulaires
+- Céphalées, vertiges, vomissements
+- Toux, perte de vision, surdité
+= Avec stéatorrhée côté digestif.
+? Vers quoi évolue l'atteinte pulmonaire terminale ?
++ L'insuffisance respiratoire chronique
+- La guérison spontanée
+- L'asthme réversible
+- Une simple rhinite
+= Bronchectasies, abcès, kystes et fibrose.
+
+@ leee4564136 Désencombrement bronchique chez le nourrisson
+? Par quelle voie respire principalement le nourrisson avant 3 mois ?
++ Par le nez (naso-pharynx)
+- Par la bouche
+- Par la trachéotomie
+- Indifféremment
+= La respiration buccale apparaît vers 3 à 6 mois ; l'obstruction nasale peut être dramatique.
+? Jusqu'à quel âge le nombre d'alvéoles augmente-t-il ?
++ Jusqu'à 8 ans
+- Jusqu'à 1 mois
+- Jusqu'à 20 ans
+- Il ne change pas après la naissance
+= Ensuite, les structures grandissent en dimension.
+? Vers quel âge apparaissent les pores de Kohn (ventilation collatérale) ?
++ Vers 12 ans
+- À la naissance
+- À 1 an
+- À 30 ans
+= La ventilation collatérale est inexistante à la naissance.
+? Dans l'obstruction bronchique du nourrisson, quel mécanisme prédomine ?
++ L'hypersécrétion et l'inflammation plutôt que le spasme
+- Le bronchospasme seul
+- La fracture costale
+- La paralysie diaphragmatique
+= Les glandes à mucus sont plus nombreuses et plus grandes.
+? Quelle est la compliance de la paroi thoracique du nourrisson ?
++ Très élevée
+- Très basse
+- Nulle
+- Identique à l'adulte
+= Le kiné l'utilise pour vider les volumes passifs en abaissant le gril costal.
+? Pourquoi faire un lavage nasal chez le nourrisson ?
++ Il ne sait ni se moucher ni renifler, et les fosses nasales sont étroites
+- Pour le faire dormir
+- Pour traiter une fracture
+- Ce n'est jamais indiqué
+= Le lavage réhydrate et entraîne les sécrétions.
+
+@ lc12d19b3c4 Kinésithérapie des épanchements pleuraux liquidiens
+? Pourquoi l'atteinte de la plèvre est-elle douloureuse ?
++ La plèvre pariétale contient des cellules sensitives
+- La plèvre viscérale est très innervée
+- Le poumon est très sensible
+- Le liquide pleural est acide
+= La douleur augmente à l'inspiration et à la toux.
+? Qu'entend-on à l'auscultation au début d'une pleurésie ?
++ Un frottement pleural
+- Un souffle cardiaque
+- Des sibilants diffus
+- Un murmure vésiculaire augmenté
+= Ensuite, baisse du murmure vésiculaire à la base.
+? Quelle position antalgique adopte le patient atteint de pleurésie aiguë ?
++ Penché du côté atteint
+- Penché du côté sain
+- En hyperextension
+- Allongé sur le ventre
+= Cela peut entraîner une attitude scoliotique.
+? Quels épanchements laissent le plus de séquelles ?
++ Les épanchements purulents et hémorragiques
+- Les épanchements séreux minimes
+- Les épanchements résorbés rapidement
+- Aucun
+= Ils évoluent vers une pachypleurite fibro-calcique.
+? Quelle position d'immobilisation de la coupole est la plus favorable ?
++ Basse (inspiration maximale)
+- Haute (expiration maximale)
+- Moyenne
+- Peu importe
+= La position haute est défavorable.
+? Quel syndrome ventilatoire provoque la gangue pleurale ?
++ Un syndrome restrictif
+- Un syndrome obstructif
+- Aucun syndrome
+- Une hyperventilation
+= La base pulmonaire n'est plus attirée vers l'extérieur.
+? Combien dure environ la phase aiguë d'une pleurésie ?
++ Environ 3 semaines
+- 3 heures
+- 1 an
+- 3 jours
+= Elle est dominée par la douleur et l'hypocinésie de l'hémithorax.
+? Quelle complication de l'épaule peut survenir dans la pleurésie ?
++ Une capsulite rétractile
+- Une luxation antérieure
+- Une fracture de l'humérus
+- Une tendinite calcifiante obligatoire
+= Par limitation des mouvements de l'épaule.
+
+@ l9dae696f59 Kinésithérapie des abcès du poumon
+? Qu'est-ce qu'un abcès du poumon ?
++ Une collection purulente localisée dans le territoire pulmonaire
+- Un épanchement d'air dans la plèvre
+- Une tumeur bénigne
+- Une dilatation des bronches
+= Causes : traumatisme, bronchectasie, suppuration pleurale, cancer…
+? Qu'est-ce qu'une vomique ?
++ L'ouverture de l'abcès avec rejet à pleine bouche de 200 à 300 ml de pus
+- Un vomissement alimentaire
+- Une toux sèche
+- Une hémorragie digestive
+= Elle s'accompagne d'une chute de la tension artérielle.
+? Qu'appelle-t-on « entraînement à sec » ?
++ Enseigner au patient les positions de drainage avant la vomique
+- Faire du sport sans boire
+- Respirer sans eau
+- Un drainage chirurgical
+= Pendant la vomique, on draine immédiatement.
+? Combien de fois par jour répéter le drainage postural dans l'abcès ?
++ 4 à 5 fois par jour, une demi-heure à une heure
+- Une fois par semaine
+- Une fois par mois
+- Jamais
+= Associé à des vibrations et à la respiration localisée.
+? Pourquoi drainer aussi le poumon sain ?
++ Pour éviter l'infection des autres zones pulmonaires
+- Pour fatiguer le patient
+- Ce n'est pas nécessaire
+- Pour provoquer une vomique
+= Le trajet des expectorations doit être le plus direct possible.
+
+@ l0839cb76ff Kinésithérapie respiratoire de la bronchiolite aiguë du nourrisson
+? Quel virus est le principal responsable de la bronchiolite ?
++ Le virus respiratoire syncytial (VRS)
+- Le virus de la rage
+- Le VIH
+- Le virus de l'hépatite B
+= Il est responsable de 60 à 90 % des cas.
+? À quel âge la bronchiolite est-elle la plus fréquente ?
++ Entre 2 et 8 mois
+- Entre 5 et 10 ans
+- Chez l'adolescent
+- Chez l'adulte âgé
+= L'épidémie est automno-hivernale.
+? Comment se transmet la bronchiolite ?
++ De façon interhumaine (sécrétions, manuportage)
+- Par l'eau potable
+- Par les moustiques
+- Par l'alimentation
+= Le virus survit plus de 30 min sur la peau et des heures sur le linge.
+? Quel mécanisme joue un rôle mineur dans l'obstruction du nourrisson ?
++ Le spasme bronchique
+- Le bouchon muqueux
+- L'œdème de la paroi
+- La nécrose épithéliale
+= La musculature lisse bronchique est peu développée.
+? Par quoi débute habituellement la bronchiolite ?
++ Une rhinopharyngite peu fébrile
+- Une fracture
+- Une otite purulente
+- Une diarrhée sanglante
+= Puis toux, tachypnée et freinage expiratoire 2 à 3 jours plus tard.
+? Quel est un facteur de risque de bronchiolite sévère ?
++ Un âge inférieur à 6 mois ou une prématurité
+- Un âge de 2 ans en bonne santé
+- Un allaitement maternel
+- Une vaccination à jour
+= Aussi : cardiopathie, RGO, déficit immunitaire.
+? Quelle fréquence respiratoire est un signe de gravité chez le nourrisson ?
++ Supérieure à 60 cycles/min
+- 30 cycles/min
+- 20 cycles/min
+- 10 cycles/min
+= Aussi : apnées, signes de lutte (battement des ailes du nez).
