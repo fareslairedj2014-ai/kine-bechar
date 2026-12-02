@@ -1,0 +1,539 @@
+# 1re année · Technologie de base
+
+@ l63ef009c90 Introduction à la massothérapie
+? Qu'est-ce que le massage en kinésithérapie ?
++ Une manipulation des tissus mous dans un but thérapeutique, hygiénique ou sportif
+- Une mobilisation articulaire forcée
+- Une électrothérapie
+- Un traitement médicamenteux
+= Il prépare ou complète la rééducation.
+? Qui fut le premier, en 1818, à étudier les effets du massage ?
++ Piorry
+- Harvey
+- Cyriax
+- Kabat
+= Harvey avait découvert la circulation sanguine au XVIIe siècle.
+? Quelle manœuvre utilise-t-on toujours pour commencer et terminer un massage ?
++ L'effleurage
+- Le pétrissage
+- Le hachement
+- La friction
+= Il permet la prise de contact et la détente.
+? Dans quel sens se font les manœuvres d'effleurage profond ?
++ Dans le sens de la circulation de retour
+- En sens inverse du retour veineux
+- Au hasard
+- Uniquement en transversal
+= Elles augmentent la circulation sanguine et lymphatique.
+? Quel est l'effet du pétrissage profond ?
++ Élimination des déchets, nutrition du muscle et action défibrosante
+- Diminution de la circulation
+- Aucun effet
+- Paralysie musculaire
+= Le pétrissage léger relâche le muscle.
+? Comment se pratique le hachement ?
++ Avec le bord cubital des mains
+- Avec la pulpe des doigts immobiles
+- Avec les coudes
+- Avec un appareil vibrant uniquement
+= Les tapotements se font avec la paume.
+? Quelle règle s'applique à toutes les manœuvres de massage ?
++ Ne jamais réveiller ou entraîner la douleur
+- Toujours provoquer une douleur légère
+- Masser uniquement à froid
+- Masser toujours très vite
+= Le massage établit aussi un climat de confiance.
+? Dans les frictions, que font les doigts par rapport à la peau ?
++ Ils restent immobiles par rapport à la peau et entraînent les plans sous-jacents
+- Ils glissent rapidement sur la peau
+- Ils frappent la peau
+- Ils ne touchent pas la peau
+= Elles libèrent les adhérences et réduisent l'œdème local.
+
+@ l50db16d632 Massage
+? D'où vient étymologiquement le mot « massage » ?
++ De l'arabe « مس » (palper, toucher) et du grec « massein » (frotter)
+- Du latin « mater »
+- De l'anglais « mass »
+- Du chinois
+= La main est décrite comme le « cerveau périphérique ».
+? Quel est l'effet d'un effleurage lent ?
++ Calmant et relaxant
+- Excitant
+- Traumatisant
+- Aucun
+= Rapide, il devient stimulant.
+? Qu'est-ce que la pression glissée profonde (PGP) ?
++ Un effleurage très appuyé
+- Une percussion
+- Une vibration
+- Une mobilisation articulaire
+= Elle améliore le retour veineux.
+? Comment doit être appliquée une pression locale ?
++ Progressivement, avec un relâchement également progressif
+- Brutalement
+- En tapotant
+- Sans contact
+= Elle peut être étagée et accompagnée de vibrations.
+? Quel est l'effet des vibrations à fréquence élevée ?
++ Sédatif
+- Stimulant
+- Traumatisant
+- Défibrosant
+= À basse fréquence, elles sont stimulantes.
+? Quel est l'effet du roulement ?
++ Décontracturant (relâchement)
+- Excitant
+- Défibrosant violent
+- Mobilisation articulaire
+= Les masses musculaires roulent autour de la diaphyse, rythme lent.
+? À quoi s'adresse le massage transversal profond de Cyriax ?
++ Aux douleurs musculaires, tendineuses et capsulo-ligamentaires post-traumatiques
+- Aux œdèmes cardiaques
+- Aux brûlures récentes
+- Aux fractures non consolidées
+= C'est une technique particulière de massage.
+? Quel est l'effet principal des frictions ?
++ Libérer les adhérences et assouplir les cicatrices
+- Augmenter l'œdème
+- Provoquer une contracture
+- Immobiliser
+= Le plan superficiel est mobilisé sur le plan profond.
+
+@ l769fbd79d6 Introduction à la mobilisation passive
+? Qu'est-ce que la mobilisation passive ?
++ La mise en mouvement d'une articulation par une force externe sans participation active du patient
+- Un mouvement réalisé par le patient seul contre résistance
+- Une contraction statique
+- Un massage
+= La force peut être humaine ou mécanique.
+? Quels sont les trois types de déplacement des surfaces articulaires ?
++ Glissement, roulement et pivotation
+- Flexion, extension et rotation uniquement
+- Compression, traction et torsion
+- Abduction, adduction et circumduction
+= Les mouvements combinent souvent les trois.
+? Quelle règle est impérative en mobilisation passive ?
++ La règle de la non-douleur
+- Dépasser le seuil de la douleur
+- Mobiliser à froid
+- Mobiliser rapidement
+= La douleur déclenche des réactions de défense.
+? Pourquoi les mouvements de mobilisation passive doivent-ils être lents ?
++ Pour contrôler l'exécution, éviter les défenses musculaires et s'arrêter à temps
+- Pour fatiguer le patient
+- Pour gagner du temps
+- Parce que la vitesse augmente l'efficacité
+= Ils doivent aussi être faits à fond (derniers degrés).
+? Pourquoi ne pas intercaler d'articulation entre la prise et l'articulation mobilisée ?
++ Pour garder une mobilisation analytique efficace
+- Pour mobiliser plusieurs articulations à la fois
+- Pour aller plus vite
+- Pour éviter la contre-prise
+= Le segment proximal est stabilisé par une contre-prise.
+? Un déficit d'amplitude uniquement en actif oriente vers une origine…
++ Musculaire
+- Osseuse
+- Capsulo-ligamentaire
+- Cutanée
+= Un déficit actif et passif oriente vers le capsulo-ligamentaire.
+? Quelle sensation de fin de course évoque une limitation osseuse ?
++ Une fin de course dure, un contact dur
+- Une fin de course élastique
+- Une absence de fin de course
+- Une douleur musculaire diffuse
+= C'est une contre-indication de la mobilisation.
+? Quelle est une contre-indication de la mobilisation passive ?
++ Une fracture non consolidée ou une infection articulaire
+- Une raideur capsulaire
+- Une séquelle d'entorse ancienne
+- Une hémiplégie
+= Aussi : phlébite, traumatisme récent, fièvre.
+? Que faire avant de mobiliser une articulation ?
++ La réchauffer (massage, bains chauds, paraffine, infrarouge)
+- La refroidir avec de la glace
+- La mobiliser à froid
+- L'immobiliser
+= Pas de mobilisation à froid.
+
+@ l8b4f12e373 La mobilisation auto-passive
+? Qu'est-ce que la mobilisation auto-passive ?
++ Une mobilisation passive réalisée par le patient lui-même
+- Une mobilisation réalisée par une machine sans le patient
+- Une contraction isométrique
+- Un massage par le kinésithérapeute
+= La participation active se fait à un autre niveau que l'articulation concernée.
+? Quel est un avantage de la mobilisation auto-passive ?
++ Le patient peut répéter les exercices seul sans dépasser le seuil de la douleur
+- Elle est plus efficace que la mobilisation manuelle
+- Elle permet une localisation parfaite
+- Toutes les articulations s'y prêtent
+= Elle permet de poursuivre le travail à domicile.
+? Quelle est la technique auto-passive la plus utilisée ?
++ La suspension par poulie réciproque (va-et-vient)
+- L'auto-balancement
+- L'action directe de la main
+- Le vélo statique uniquement
+= Elle est plus précise et évite les compensations.
+? Dans un circuit de poulie asymétrique, que provoque l'extension d'un genou ?
++ La flexion de l'autre genou
+- L'extension de l'autre genou
+- Une rotation de hanche
+- Rien
+= Le membre sain mobilise le membre malade.
+? Comment fonctionne la mobilisation pendulaire (auto-balancement) ?
++ Le segment oscille comme un pendule, avec une légère traction axiale
+- Le kiné force le mouvement
+- Le patient contracte au maximum
+- Le membre reste immobile
+= Utilisée surtout pour l'épaule, le coude, la hanche et le genou.
+? Où placer la première poulie dans un montage auto-passif ?
++ Dans le plan du mouvement
+- Perpendiculaire au mouvement
+- Au sol
+- N'importe où
+= La suspension peut être axiale ou excentrée.
+
+@ l533d014f87 Les postures
+? Comment définit-on une posture ?
++ Le maintien passif d'un segment dans une attitude imposée, pendant un temps donné, dans un but thérapeutique
+- Une contraction musculaire maximale
+- Un massage profond
+- Une mobilisation rapide
+= Elle peut être préventive ou curative.
+? Quels sont les trois types de postures ?
++ De maintien, correctrice et fonctionnelle
+- Active, passive et résistée
+- Statique, dynamique et isocinétique
+- Manuelle, électrique et thermique
+= Elles peuvent être manuelles, mécaniques, par plâtre ou pesanteur.
+? Quel facteur privilégie la meilleure posture ?
++ Le facteur temps plutôt que l'intensité
+- L'intensité maximale
+- La vitesse
+- La douleur
+= Toujours avec la règle de la non-douleur.
+? Que dit la loi de Ducroquet ?
++ Un ligament maintenu en tension s'allonge et s'amincit ; maintenu rétracté, il se raccourcit et s'épaissit
+- Un muscle immobilisé devient plus fort
+- Le cartilage se régénère au repos
+- La douleur augmente la souplesse
+= Les éléments péri-articulaires s'adaptent à l'état où on les maintient.
+? Quel est le secteur utile de la mobilité articulaire ?
++ Le tiers le plus proche de la position de fonction
+- Le tiers extrême en fin d'amplitude
+- Toute l'amplitude
+- Le secteur de verrouillage seul
+= D'où l'intérêt des postures fonctionnelles.
+? Quel est un inconvénient de la posture correctrice manuelle ?
++ Elle est limitée dans le temps et fatigante pour le kinésithérapeute
+- Elle n'est pas adaptable
+- Elle est quantitative
+- Elle ne rassure pas le patient
+= La posture mécanique dure longtemps mais demande une surveillance.
+? En quelle position le poignet est-il efficace pour la préhension ?
++ En légère extension
+- En flexion maximale
+- En inclinaison cubitale forcée
+- En pronation complète
+= C'est un exemple de posture fonctionnelle.
+? Pourquoi les postures ont-elles un effet antalgique ?
++ Par diminution de la sensibilité des récepteurs et inhibition des réflexes nociceptifs
+- Par augmentation de l'inflammation
+- Par stimulation de la douleur
+- Elles n'ont aucun effet antalgique
+= L'immobilisation dans une attitude réduit la douleur.
+
+@ lcfd7ae073e Mobilisation active
+? Qu'est-ce que la kinésithérapie active ?
++ L'ensemble des exercices accomplis par le patient avec ses propres forces
+- Une mobilisation par le kiné sans participation du patient
+- Un massage
+- Une immobilisation
+= Elle exige des muscles capables de contraction volontaire.
+? Quel est l'effet du mouvement actif sur l'os ?
++ Stimulation des ostéoblastes par les tractions musculaires
+- Décalcification
+- Aucun effet
+- Fracture
+= Il prévient aussi les œdèmes, stases et phlébites.
+? Qu'est-ce que le tonus d'attitude (postural) ?
++ Le tonus des muscles qui luttent contre la pesanteur pour maintenir la rectitude
+- Le tonus pendant le sommeil
+- Une contraction volontaire maximale
+- Une paralysie
+= Le tonus de repos est le tonus de fond.
+? Quel principe décrit le relâchement des antagonistes lors de la contraction des agonistes ?
++ L'innervation réciproque de Sherrington
+- La loi de Ducroquet
+- Le principe d'Archimède
+- La loi de Wolff
+= Les antagonistes agissent comme freins.
+? Dans quelle course musculaire le rendement de la contraction est-il maximal ?
++ La course moyenne
+- La course interne
+- La course externe
+- Aucune
+= Les ponts actine-myosine y sont bien superposés.
+? Qu'est-ce que la course externe ?
++ Contraction incomplète avec étirement complet (muscle allongé)
+- Contraction complète avec étirement incomplet
+- Muscle à longueur moyenne
+- Absence de contraction
+= Les ponts actine-myosine y sont peu nombreux.
+? Comment développer la force musculaire ?
++ Exercices contre résistance, cadence lente, séries courtes
+- Étirements légers uniquement
+- Exercices très longs sans résistance
+- Repos complet
+= L'endurance s'acquiert par la répétition de l'effort.
+? Quelle n'est pas une cause de fatigue musculaire citée ?
++ L'hyperglycémie
+- La production de toxines de fatigue
+- L'acidification du muscle
+- Le manque de sommeil
+= La baisse de glycémie est une cause de fatigue.
+
+@ l6474a76778 Balnéothérapie
+? Quelle est la différence entre hydrothérapie et balnéothérapie ?
++ L'hydrothérapie utilise l'eau sous toutes ses formes ; la balnéothérapie concerne l'immersion et les exercices dans l'eau
+- Ce sont deux mots identiques
+- La balnéothérapie utilise uniquement la vapeur
+- L'hydrothérapie se fait sans eau
+= Elles s'appuient sur l'hydrostatique et l'hydrodynamique.
+? Que dit le principe d'Archimède ?
++ Tout corps plongé reçoit une poussée verticale vers le haut égale au poids du fluide déplacé
+- L'eau augmente le poids du corps
+- La pression diminue avec la profondeur
+- L'eau n'exerce aucune force
+= FA = densité × volume déplacé.
+? Qu'est-ce que le poids apparent ?
++ Le poids restant du sujet une fois immergé
+- Le poids hors de l'eau
+- Le poids de l'eau du bassin
+- Le poids des vêtements
+= Différence poids propre – poids apparent = poussée d'Archimède.
+? Comment varie la pression hydrostatique ?
++ Elle augmente avec la profondeur et la densité du liquide
+- Elle diminue avec la profondeur
+- Elle est nulle sous l'eau
+- Elle dépend de la couleur de l'eau
+= Environ 1 bar tous les 10 m.
+? Quelle est la première application du principe d'Archimède en rééducation ?
++ La remise en charge précoce et progressive
+- L'immobilisation stricte
+- Le renforcement contre charge lourde
+- La cryothérapie
+= La profondeur d'immersion règle la charge.
+? Pourquoi un mouvement de bras vers l'arrière fait-il avancer dans l'eau ?
++ Par la loi action-réaction de Newton
+- Par le principe d'Archimède
+- Par la pression hydrostatique seule
+- Par la température de l'eau
+= L'eau offre un appui pour la propulsion.
+? Quel sujet a un poids apparent plus élevé ?
++ Un sujet atteint de maladie de Paget
+- Un emphysémateux ostéoporotique
+- Tous ont le même
+- Un sujet en inspiration profonde
+= Les poumons agissent comme une bouée.
+
+@ ld195c121e9 Agents physiques
+? Où se situent les infrarouges dans le spectre électromagnétique ?
++ Juste au-delà du rouge du spectre visible (7 600 à 500 000 Å)
+- Entre le violet et les rayons X
+- Au-delà des rayons gamma
+- Dans les ultrasons
+= En thérapeutique, on utilise 7 600 à 15 000 Å.
+? Quel effet immédiat produit l'irradiation par infrarouges ?
++ Un érythème diffus qui disparaît après l'arrêt, sans pigmentation
+- Une pigmentation durable
+- Un érythème à contour net avec bronzage
+- Une baisse de température
+= Des doses fortes peuvent brûler.
+? Si on rapproche une source infrarouge de 60 cm à 20 cm, la dose reçue est multipliée par…
++ 9
+- 3
+- 2
+- 1 (inchangée)
+= L'intensité varie avec l'inverse du carré de la distance.
+? Comment protéger les yeux lors d'une irradiation infrarouge du visage ?
++ Avec du coton mouillé (l'eau absorbe les IR)
+- Avec des lunettes en verre ordinaire uniquement
+- Inutile de les protéger
+- Avec de la vaseline
+= Une exposition prolongée peut induire une cataracte.
+? Entre quelles longueurs d'onde se situent les ultraviolets ?
++ Entre 4 000 et 1 440 Å, entre la lumière visible et les rayons X
+- Entre 7 600 et 15 000 Å
+- Au-dessus de 500 000 Å
+- Entre 2 et 12 Hz
+= Ils ont un faible pouvoir de pénétration.
+? Quel effet métabolique important ont les ultraviolets ?
++ L'activation de la vitamine D
+- La destruction de la vitamine C
+- La baisse de l'hémoglobine
+- L'absence de pigmentation
+= Ils produisent aussi érythème et pigmentation protectrice.
+? Comment sont produits les ultrasons thérapeutiques ?
++ Par un générateur piézo-électrique (quartz)
+- Par une lampe à tungstène
+- Par un courant continu
+- Par une résistance chauffante
+= La puissance s'exprime en W/cm².
+? Pourquoi intercaler une couche d'huile ou de gel lors des ultrasons ?
++ Parce qu'une mince couche d'air arrête les ultrasons
+- Pour chauffer la peau
+- Pour conduire l'électricité
+- Pour colorer la peau
+= Le passage vers un milieu gazeux fait perdre presque toute l'énergie.
+? Quelle est la fréquence des infrasons utilisés en thérapie ?
++ Entre 2 et 12 Hz
+- 1 MHz
+- 10 000 Hz
+- 50 Hz exactement
+= Ils sont non audibles ; très utilisés pour les entorses.
+? Qu'est-ce que le courant galvanique ?
++ Un courant continu, unidirectionnel, de flux ininterrompu
+- Un courant alternatif de haute fréquence
+- Une vibration mécanique
+- Un rayonnement lumineux
+= Il est utilisé pour l'ionisation (médicaments ionisables).
+
+@ lb57cbf54c8 Mobilisation passive
+? Quand la mobilisation passive doit-elle être réservée ?
++ Lorsque la mobilisation active est impossible (sauf cas particuliers)
+- Toujours en premier, même si l'actif est possible
+- Uniquement chez le sportif
+- Jamais
+= La participation mentale du patient reste indispensable.
+? Comment appelle-t-on l'appareil de mobilisation passive instrumentale ?
++ L'arthromoteur
+- Le goniomètre
+- Le dynamomètre
+- Le stéthoscope
+= Le mouvement peut être manuel ou instrumental.
+? Quel est un facteur physiologique de limitation du mouvement articulaire ?
++ La butée osseuse ou la tension capsulo-ligamentaire
+- L'infection articulaire
+- L'œdème
+- L'hypertonie pathologique
+= Contact des masses musculaires et tension des antagonistes aussi.
+? Pourquoi demander au patient de suivre le mouvement des yeux et de penser au geste actif ?
++ Pour sa participation mentale, qui facilite le relâchement et l'intégration du mouvement
+- Pour le distraire de la douleur seulement
+- Pour fatiguer ses yeux
+- Ce n'est pas utile
+= Le patient doit être mentalement présent à sa mobilisation.
+? Que risque-t-on en forçant au-delà de la douleur ?
++ Une réaction inflammatoire et un œdème péri-articulaire
+- Un gain rapide d'amplitude sans risque
+- Une meilleure confiance du patient
+- Aucun risque
+= « La douleur paye rarement » ; les manœuvres brutales sont déconseillées.
+? Quel est l'objectif essentiel de la mobilisation passive ?
++ Maintenir, entretenir ou récupérer la mobilité articulaire
+- Renforcer le muscle au maximum
+- Améliorer l'endurance cardiaque
+- Réduire le poids
+= Elle peut être préventive ou curative.
+
+@ l7ba2685ea4 Kinésithérapie passive (document complémentaire)
+? Que sont les « red flags » à l'anamnèse ?
++ Des signes d'une possible pathologie grave nécessitant d'orienter vers le médecin ou les urgences
+- Des signes de bonne évolution
+- Des contre-indications au massage uniquement
+- Des drapeaux de sécurité du cabinet
+= Ils sont recherchés à l'anamnèse et à l'examen clinique.
+? Quel effet mécanique a la mobilisation articulaire passive ?
++ L'élongation du tissu collagène et la réduction de la pression intra-articulaire
+- La fracture des adhérences osseuses
+- L'augmentation de la pression intra-articulaire
+- La contraction musculaire
+= Elle a aussi des effets neurophysiologiques.
+? Par quel mécanisme la mobilisation diminue-t-elle la douleur au niveau spinal ?
++ Le gate control : les mécanorécepteurs inhibent les nocicepteurs
+- La destruction des nocicepteurs
+- L'augmentation de l'inflammation
+- La section des nerfs
+= Il existe aussi des mécanismes supraspinaux.
+? Qu'est-ce qu'un mouvement accessoire ?
++ Un mouvement de faible amplitude que le patient ne peut pas réaliser activement
+- Un mouvement actif complet
+- Une contraction isométrique
+- Un mouvement de tout le membre
+= Exemples : PA, AP, glissements, longitudinal caudal ou crânial.
+? Que signifie l'acronyme SIN pour adapter le dosage ?
++ Sévérité, irritabilité et nature
+- Signe, intensité, nombre
+- Sensibilité, inflammation, nerf
+- Statique, isométrique, neutre
+= À évaluer à chaque séance.
+? Chez un patient sévère et irritable, quel niveau de reproduction des symptômes choisir ?
++ Aucune reproduction des symptômes
+- Reproduction totale
+- Reproduction maximale volontaire
+- Peu importe
+= Commencer par des mobilisations accessoires très légères.
+? Que signifie MWM ?
++ Mouvement physiologique actif combiné à un mouvement accessoire
+- Manipulation à haute vélocité
+- Massage avec mobilisation
+- Mesure de la mobilité au goniomètre
+= La manipulation à haute vélocité et faible amplitude est la HVLA.
+
+@ l958b83c962 Bilan articulaire
+? Quand doit être réalisé le bilan articulaire ?
++ Avant, pendant et après le traitement
+- Uniquement à la fin du traitement
+- Uniquement le premier jour
+- Jamais si le patient va mieux
+= Il permet de suivre l'évolution et l'efficacité de la rééducation.
+? Quelle est la différence entre bilan analytique et bilan fonctionnel ?
++ L'analytique étudie chaque structure séparément ; le fonctionnel replace le patient dans son autonomie
+- Ils sont identiques
+- Le fonctionnel mesure uniquement les angles
+- L'analytique concerne seulement la peau
+= Le bilan articulaire est un bilan analytique.
+? Qu'est-ce qu'un degré de liberté ?
++ La faculté d'un levier osseux de se déplacer dans un plan autour d'un axe
+- Le nombre d'os d'une articulation
+- L'amplitude maximale en degrés
+- La force d'un muscle
+= Une trochléenne a 1 degré de liberté.
+? Combien de degrés de liberté a la hanche ?
++ Trois
+- Un
+- Deux
+- Zéro
+= Le coude en a un, le poignet deux.
+? Quelle est la position zéro de référence pour les mesures ?
++ La position du soldat au garde-à-vous, paumes en avant
+- La position assise jambes croisées
+- La position couchée en flexion
+- La position de repos fonctionnel
+= Toutes les mobilités y valent 0°.
+? Quel instrument mesure les angles articulaires ?
++ Le goniomètre
+- Le dynamomètre
+- Le mètre ruban
+- Le sphygmomanomètre
+= Le plus répandu a deux branches et un cadran gradué.
+? Qu'est-ce que le coefficient fonctionnel de mobilité (CFM) ?
++ Un score attribuant des coefficients plus élevés aux secteurs utiles à la fonction
+- Le nombre de degrés de liberté
+- La force maximale du muscle
+- Le périmètre du membre
+= 100 % représente la mobilité idéale.
+? Quelle boiterie est due à une faiblesse du moyen fessier ?
++ La boiterie de Trendelenburg
+- La boiterie en steppage
+- La boiterie d'esquive
+- La boiterie de l'épaule controlatérale seule
+= Le bassin chute du côté opposé au pas portant.
+? Comment sont classées les articulations selon Bichat ?
++ Immobiles (synarthroses), semi-mobiles (amphiarthroses), mobiles (diarthroses)
+- Petites, moyennes, grandes
+- Portantes et non portantes uniquement
+- Droites et gauches
+= Exemple d'amphiarthrose : la symphyse pubienne.
