@@ -115,6 +115,9 @@ L.forEach(l=>{if(!l.m)return;IDX.push({id:l.id,x:l,tt:l.t,h:"",hs:1,i:null,t:l.s
 CAT.forEach(c=>{if(!c.f)IDX.push({id:c.id,x:c,tt:c.t,h:"",i:null,t:c.t+" · "+modOf(c).n+(c.ch?" · "+c.ch:""),ti:1})});
 IDX.forEach(e=>{e.n=norm(e.tt+" "+e.h+" "+e.t);e.tn=norm(e.t);e.lt=norm(e.tt);e.hn=norm(e.h)});
 const toks=q=>norm(q).split(/[^a-z0-9؀-ۿ]+/).filter(w=>w.length>1&&!STOP.has(w));
+function qSearch(q,k){const b=bank(),T=toks(q);if(!b||!T.length)return[];
+  return b.Q.map(x=>{if(!x._n)x._n=norm(x.q+" "+x.o[x.a]+" "+(x.e||""));let sc=0;for(const w of T)if(x._n.includes(w))sc+=w.length>3?2:1;return{x,sc}})
+    .filter(y=>y.sc>=2).sort((a,b)=>b.sc-a.sc).slice(0,k).map(y=>y.x)}
 function search(q,k,all){const T=toks(q);if(!T.length)return[];
   return IDX.filter(e=>all||yOf(e.x)===st.year).map(e=>{let sc=0;for(const w of T){let i=-1,c=0;while((i=e.n.indexOf(w,i+1))>-1&&c<6)c++;sc+=c;if(e.lt.includes(w))sc+=2;if(e.hn.includes(w))sc+=2}if(!e.ti)sc+=.5;return{e,sc}})
     .filter(x=>x.sc>.5).sort((a,b)=>b.sc-a.sc).slice(0,k).map(x=>x.e)}
@@ -330,8 +333,6 @@ function renderBooks(){const bs=BOOKS;$("#books").innerHTML=`<h1>${t("books")}</
   :`<div class="empty"><b>${t("booksSoon")}</b><p class="mute">${t("booksSoonSub")}</p></div>`)}
 
 /* ---------- agent: online through the agent server when there is one, offline search otherwise ---------- */
-const SYS=()=>`Tu es « Prof Kiné », l'assistant d'étude d'une application de cours de kinésithérapie pour les étudiants paramédicaux en Algérie. L'étudiant est en ${YN[st.year]}.
-Règles : ${t("agLang")} ; appuie-toi d'abord sur les extraits de cours fournis et termine par « ${t("agSrc")} » ; tout ajout hors cours sur une ligne qui commence par « ➕ » ; si un cours semble contredire les références, écris « ${t("agWarn")} » ; n'invente jamais un chiffre ou une insertion ; sois court ; pour un vrai patient, la décision revient au kiné ou au médecin.`;
 const hist=[];let busy=false;
 const AGENT=CFG.agent||"";
 function netPill(){const el=$("#net");el.textContent=navigator.onLine?t("online"):t("offline");el.className="pill "+(navigator.onLine?"on":"off")}
@@ -348,10 +349,14 @@ async function ask(q){q=q.trim();if(!q||busy)return;$("#ag-in").value="";$("#sug
   addMsg("me",bd(q));const b=addMsg("bot",`<span class="dots" aria-label="${t("typing")}"><i></i><i></i><i></i></span>`);
   if(!AGENT||!navigator.onLine){offline(b,q);return}
   busy=true;$("#ag-send").disabled=true;hist.push({role:"user",content:q});
-  const ctx=search(q,5).concat(search(q,3,true)).slice(0,6).map(e=>({cours:e.tt,section:e.ti?"titre":e.h,texte:e.ti?"":e.t.slice(0,1500)}));
-  try{const r=await fetch(AGENT,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({system:SYS(),context:ctx,messages:hist.slice(-12)})});
+  const prev=hist.length>1?hist[hist.length-3]:null,qq=q+(toks(q).length<2&&prev?" "+prev.content:"");
+  const ctx=search(qq,5).concat(search(qq,3,true)).slice(0,6).map(e=>({cours:e.tt,section:e.ti?"titre":e.h,texte:e.ti?"":e.t.slice(0,1500)}))
+    .concat(qSearch(qq,4).map(x=>({cours:CI[x.l]?CI[x.l].t:"",section:"QCM",texte:x.q+" → "+x.o[x.a]+(x.e?" — "+x.e:"")})));
+  const ab=new AbortController(),tm=setTimeout(()=>ab.abort(),45000);
+  try{const r=await fetch(AGENT,{method:"POST",signal:ab.signal,headers:{"content-type":"application/json"},body:JSON.stringify({year:st.year,lang:st.lang,context:ctx,messages:hist.slice(-12)})});
     if(!r.ok)throw 0;const j=await r.json();const txt=j.text||"";b.innerHTML=fmt(txt);hist.push({role:"assistant",content:txt})}
   catch(err){hist.pop();b.innerHTML="<p>"+t("agFail")+"</p>"}
+  clearTimeout(tm);
   busy=false;$("#ag-send").disabled=false}
 $("#ag-form").addEventListener("submit",e=>{e.preventDefault();ask($("#ag-in").value)});
 $("#sugg").addEventListener("click",e=>{const b=e.target.closest("button");if(b)ask(b.textContent)});

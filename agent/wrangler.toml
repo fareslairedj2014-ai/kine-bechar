@@ -1,0 +1,7 @@
+name = "kine-agent"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# The Gemini key is a secret (GEMINI_API_KEY), set by the GitHub workflow — never written here.
+# To change models without touching the code, set GEMINI_MODELS (comma-separated, tried in order).

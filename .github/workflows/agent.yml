@@ -1,0 +1,56 @@
+name: Agent (Prof Kiné server)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'agent/**'
+      - '.github/workflows/agent.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: sec
+        name: Secrets
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GEMINI: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          missing=""
+          [ -n "$CF_TOKEN" ] || missing="$missing CLOUDFLARE_API_TOKEN"
+          [ -n "$CF_ACCOUNT" ] || missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          [ -n "$GEMINI" ] || missing="$missing GEMINI_API_KEY"
+          if [ -n "$missing" ]; then
+            echo "::warning::Secrets ناقصين:$missing — زيدهم في Settings > Secrets and variables > Actions، ومن بعد عاود شغّل هذا الـ workflow"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - id: deploy
+        if: steps.sec.outputs.ok == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: agent
+          secrets: |
+            GEMINI_API_KEY
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Check the server answers
+        if: steps.sec.outputs.ok == 'true'
+        env:
+          URL: ${{ steps.deploy.outputs.deployment-url }}
+        run: |
+          echo "Agent URL: $URL"
+          echo "### Prof Kiné: $URL" >> "$GITHUB_STEP_SUMMARY"
+          sleep 5
+          curl -sS "$URL" | tee /dev/stderr | grep -q '"ready":true'
+          code=$(curl -sS -o /tmp/a.json -w '%{http_code}' -X POST "$URL" -H 'content-type: application/json' \
+            --data '{"year":2,"lang":"fr","context":[],"messages":[{"role":"user","content":"En une phrase : qu’\''est-ce que le genu valgum ?"}]}')
+          echo "test question → HTTP $code"; head -c 400 /tmp/a.json; echo
+          [ "$code" = "200" ]
