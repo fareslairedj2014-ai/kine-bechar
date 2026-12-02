@@ -1,0 +1,343 @@
+# 1re année · Remédiation linguistique - Techniques d'expression
+
+@ lb735e01a29 Les étapes pour une recherche documentaire efficace
+? Quelle est la première étape d'une recherche documentaire ?
++ Cerner le sujet (questionner le sujet, identifier les mots-clés)
+- Rédiger la conclusion
+- Imprimer des documents au hasard
+- Faire la bibliographie
+= Cela évite le hors-sujet.
+? Combien de mots-clés faut-il identifier au maximum selon ce cours ?
++ 5
+- 1
+- 20
+- 50
+= Dans un moteur de recherche, on tape des mots-clés et non des phrases.
+? À quoi servent les guillemets dans une recherche ?
++ À rechercher une expression exacte
+- À supprimer un mot
+- À traduire le texte
+- À trier par date
+= Exemple : "rééducation du genou".
+? Quels critères évaluer avant d'utiliser un document ?
++ Sa fiabilité (auteur, intention, date) et sa pertinence
+- Sa couleur et sa taille
+- Le nombre d'images seulement
+- Sa longueur uniquement
+= Un site institutionnel diffère d'un blog personnel.
+? Quel outil de questionnement aide à explorer un sujet ?
++ Le QQQOCCP (qui, quoi, quand, où, comment, combien, pourquoi)
+- Le test de Lasègue
+- L'échelle EVA
+- Le CFM
+= Souvent présenté sous forme de carte mentale.
+
+@ l18604bad05 Accord des adjectifs composés
+? Comment s'accorde un adjectif composé de deux adjectifs qualifiant le nom ?
++ Les deux éléments s'accordent avec le nom
+- Aucun élément ne s'accorde
+- Seul le premier s'accorde
+- Seul le dernier s'accorde toujours
+= Exemple : des filles sourdes-muettes.
+? Que devient le premier élément terminé par -o ou -i (franco-, tragi-) ?
++ Il reste invariable
+- Il prend un s
+- Il prend un e
+- Il disparaît
+= Exemple : des accords franco-russes.
+? Comment écrit-on « des garçons nouveau-nés » ?
++ « Nouveau » reste invariable car il a un rôle adverbial
+- « Nouveaux-nés »
+- « Nouvelles-nées »
+- « Nouveau-né » sans accord
+= Nouveau = nouvellement.
+? Comment écrit-on une chemise de couleur composée « vert foncé » ?
++ Invariable : des chemises vert foncé
+- Des chemises vertes foncées
+- Des chemises verts foncés
+- Des chemises verte foncée
+= Les adjectifs de couleur composés restent invariables.
+? Dans « l'avant-dernière page », quel élément varie ?
++ Seulement l'adjectif « dernière »
+- Seulement « avant »
+- Les deux
+- Aucun
+= Préposition ou adverbe + adjectif : seul l'adjectif varie.
+
+@ l5aa3dbb3e8 Comment faire un bon exposé
+? Combien de temps dure environ un exposé en classe selon ce document ?
++ Environ 10 à 15 minutes
+- 1 minute
+- 2 heures
+- Une journée
+= On s'aide d'une affiche préparée.
+? Combien de grandes parties choisir pour le plan d'un exposé ?
++ 3 ou 4
+- 1
+- 15
+- Aucune
+= Il faut choisir l'ordre dans lequel on en parle.
+? À quelle distance l'affiche doit-elle pouvoir être lue ?
++ 2 à 3 mètres du mur
+- 10 cm
+- 20 mètres
+- Elle n'a pas besoin d'être lisible
+= Titres en grosses lettres (taille 28 pour les titres).
+? Que faut-il éviter le jour de l'exposé ?
++ Tourner le dos au public et lire tout son papier
+- Parler fort
+- Regarder la classe
+- Montrer des images
+= Il faut s'entraîner pour parler en regardant le public.
+
+@ lf35032ea72 Comment faire un exposé oral
+? Quel est le but d'un exposé ?
++ Se faire comprendre et transmettre un message de façon convaincante
+- Lire un texte le plus vite possible
+- Montrer le plus de diapositives
+- Parler le plus longtemps possible
+= La préparation est la meilleure garantie de réussite.
+? Que faut-il connaître avant de concevoir un exposé ?
++ Son auditoire (profil, motivations, nombre)
+- Uniquement la couleur de la salle
+- Le salaire des auditeurs
+- Rien
+= On adapte langue, style et contenu.
+? Pourquoi ne pas chercher à tout dire ?
++ L'assistance risque de se fatiguer et de perdre le fil
+- Parce que c'est interdit
+- Pour finir plus tôt
+- Parce que les auditeurs savent déjà tout
+= Se limiter à quelques idées principales, « simple mais pas simpliste ».
+? Que faut-il vérifier à l'avance au niveau matériel ?
++ Les connexions et l'état du matériel audiovisuel
+- La météo
+- Le menu du restaurant
+- Rien
+= Cette maîtrise donne un sentiment de sécurité.
+? Comment accrocher les auditeurs pendant l'exposé ?
++ Par la voix, le geste et le regard
+- En tournant le dos
+- En parlant très bas
+- En lisant sans lever les yeux
+= Il faut aussi lutter contre le trac.
+
+@ l70463c58e5 Comment rédiger une bibliographie
+? Quand rédige-t-on la bibliographie ?
++ À la fin, une fois les étapes de la recherche documentaire terminées
+- Avant de choisir le sujet
+- Jamais
+- Au milieu de l'introduction
+= Elle liste toutes les sources utilisées.
+? Que fournit une bibliographie ?
++ La liste de toutes les sources consultées et utilisées
+- Le résumé du travail
+- La conclusion
+- Les remerciements
+= Livres, articles, sites, documents audiovisuels…
+? Quels types de documents peut-on citer dans une bibliographie ?
++ Livres, périodiques, sites internet, documents audiovisuels
+- Uniquement des livres
+- Uniquement des sites internet
+- Aucun document électronique
+= Chaque type a sa notice bibliographique.
+
+@ l5b0f474a08 Les articulateurs logiques
+? Quel articulateur exprime une opposition ?
++ Néanmoins
+- De plus
+- Par exemple
+- Ensuite
+= Aussi : cependant, toutefois, pourtant, par contre.
+? Quel articulateur exprime une conséquence ?
++ Par conséquent
+- En outre
+- Notamment
+- D'abord
+= Aussi : donc, c'est pourquoi, d'où.
+? Quel articulateur introduit un exemple ?
++ Notamment / par exemple
+- Toutefois
+- En conclusion
+- Car
+= On parle d'illustration.
+? Quel articulateur ajoute une idée ?
++ En outre
+- Pourtant
+- Donc
+- En conclusion
+= Aussi : de plus, de surcroît, par ailleurs.
+? Quel articulateur introduit une explication ?
++ Car / en effet
+- Bref
+- Enfin
+- Ensuite
+= Aussi : puisque, c'est-à-dire.
+? Quel articulateur sert à conclure ou synthétiser ?
++ En somme / bref
+- D'abord
+- De plus
+- Car
+= Aussi : en définitive, tout compte fait.
+
+@ l184f2a3223 Les différents types de phrases
+? Par quoi se termine une phrase déclarative ?
++ Par un point
+- Par un point d'interrogation
+- Par un point d'exclamation
+- Par une virgule
+= Elle déclare, raconte, dit les choses.
+? Quel type de phrase ordonne ou interdit ?
++ La phrase impérative
+- La phrase déclarative
+- La phrase interrogative
+- La phrase exclamative
+= Exemple : « Taisez-vous ! »
+? « Qu'il fait mauvais aujourd'hui ! » est une phrase…
++ Exclamative
+- Interrogative
+- Impérative
+- Déclarative
+= Elle exprime l'étonnement, la joie, la peur…
+? « Quelle heure est-il ? » est une phrase…
++ Interrogative
+- Exclamative
+- Impérative
+- Déclarative
+= Elle se termine par un point d'interrogation.
+
+@ l2996d1501a Orthographe de la phrase On peut
+? Comment écrit-on correctement ?
++ On peut
+- On peux
+- On peu
+- Ont peut
+= « On » se conjugue comme il/elle (3e personne du singulier).
+? Avec quels sujets utilise-t-on « peux » ?
++ Je et tu
+- Il et elle
+- On
+- Ils et elles
+= Je peux, tu peux.
+? Que signifie le mot « peu » ?
++ Le contraire de beaucoup
+- Le verbe pouvoir
+- Le verbe avoir
+- Un pronom
+= Exemple : peu de monde, peu à peu.
+? Qu'est-ce que « ont » ?
++ Le verbe avoir au présent (ils ont, elles ont)
+- Le pronom on
+- Le verbe pouvoir
+- Un adverbe
+= Toujours avec un sujet au pluriel.
+
+@ lbaaa216d74 Prise de note
+? Pourquoi la prise de notes est-elle difficile ?
++ Le débit oral (~150 mots/min) est bien plus rapide que l'écriture (~27 mots/min)
+- On écrit plus vite qu'on ne parle
+- Il n'y a rien à noter
+- Les enseignants parlent trop lentement
+= Il faut s'attacher aux idées essentielles.
+? Quelles sont les méthodes non linéaires de prise de notes ?
++ La méthode Cornell et la carte mentale
+- La copie mot à mot
+- La dictée
+- La photocopie
+= La méthode linéaire est la voie classique.
+? Comment gagner du temps en prenant des notes ?
++ Utiliser des abréviations et symboles et ses propres mots
+- Recopier chaque phrase exactement
+- Écrire en très grosses lettres
+- Ne rien écrire
+= Exemples : supprimer les voyelles, utiliser =, +, ≥.
+? À qui convient la carte mentale ?
++ À ceux qui ont l'esprit de synthèse
+- À ceux qui veulent tout recopier
+- Uniquement aux enfants
+- À personne
+= Le sujet central est au milieu, avec des branches.
+
+@ l8829910682 Pronom interrogatif
+? Quel pronom interrogatif ne désigne que des personnes ?
++ Qui
+- Quoi
+- Lequel
+- Que
+= « Quoi » ne désigne que des choses.
+? Quelle est la différence entre pronom interrogatif et pronom relatif ?
++ Le pronom interrogatif n'a pas d'antécédent
+- Le pronom interrogatif a toujours un antécédent
+- Ils sont identiques
+- Le relatif ne remplace jamais un nom
+= Le relatif établit une relation avec un antécédent.
+? Quelle est la forme contractée de « de + lequel » ?
++ Duquel
+- Auquel
+- Desquels
+- Lequel
+= « À + lequel » donne auquel.
+? Quel pronom interrogatif est variable ?
++ Lequel
+- Qui
+- Quoi
+- Que
+= Lequel, laquelle, lesquels, lesquelles.
+
+@ lc227be39b7 Pronom possessif
+? Quel est le rôle du pronom possessif ?
++ Remplacer un déterminant possessif et un nom pour éviter la répétition
+- Poser une question
+- Introduire une subordonnée
+- Exprimer une conséquence
+= Exemple : ma lettre → la mienne.
+? Pourquoi « le nôtre » et « le vôtre » prennent-ils un accent circonflexe ?
++ Pour les distinguer des déterminants possessifs « notre » et « votre »
+- Par erreur
+- Pour indiquer le pluriel
+- Pour le féminin seulement
+= « Notre maison » / « la nôtre ».
+? Quelle est la forme contractée de « à + le mien » ?
++ Au mien
+- Du mien
+- Aux miens
+- À le mien
+= « De + le mien » donne du mien.
+? Quel pronom possessif correspond à « leur maison » ?
++ La leur
+- Le leur
+- Les leurs
+- La sienne
+= Plusieurs possesseurs, 3e personne, féminin singulier.
+
+@ l36ad327964 Pronom relatif
+? Quelle est la fonction habituelle du pronom relatif « qui » ?
++ Sujet
+- Complément direct
+- Complément du nom
+- Complément de lieu
+= « Que » est habituellement complément direct.
+? Quel pronom relatif remplace souvent « de qui » ou « de quoi » ?
++ Dont
+- Où
+- Que
+- Quoi
+= Exemple : la maison dont je parle.
+? Quels pronoms relatifs ne s'appliquent qu'à des choses ?
++ Quoi et où
+- Qui et que
+- Dont et lequel
+- Qui et dont
+= Exemple : la région où tu pêches.
+? Quel pronom relatif n'a jamais d'antécédent ?
++ Quiconque
+- Qui
+- Que
+- Dont
+= « Quiconque est loup agisse en loup ».
+? Qu'est-ce que l'antécédent d'un pronom relatif ?
++ Le nom ou pronom que le relatif remplace
+- Le verbe principal
+- La ponctuation finale
+- Le sujet de la phrase principale toujours
+= Le relatif introduit une subordonnée relative.
