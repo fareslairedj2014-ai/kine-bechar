@@ -1,0 +1,203 @@
+# 3e année · Pathologies cardiaques
+
+@ l7b5abe3f71 Hémodynamique cardiaque
+? Comment calcule-t-on le volume d'éjection systolique (VES) ?
++ VES = VTD − VTS (environ 70 mL)
+- VES = FC × VTD
+- VES = VTS − VTD
+- VES = débit / pression
+= VTD ≈ 120 mL ; VTS ≈ 50 mL.
+? Quelle est la formule du débit cardiaque ?
++ Qc = VES × FC (environ 5 L/min)
+- Qc = PA × FC
+- Qc = VTD + VTS
+- Qc = FC / VES
+= L'index cardiaque rapporte le débit à la surface corporelle.
+? À quoi correspond le premier bruit du cœur (B1) ?
++ La fermeture de la valve mitrale (et tricuspide)
+- La fermeture des sigmoïdes
+- Le remplissage rapide
+- La contraction auriculaire
+= B2 correspond à la fermeture des valves sigmoïdes.
+? Qu'est-ce que l'inotropisme ?
++ La force de contraction du cœur
+- La fréquence cardiaque
+- La conduction intracardiaque
+- La vitesse de relaxation
+= Chronotropisme : fréquence ; dromotropisme : conduction ; lusitropisme : relaxation.
+? Quelle part du sang est éjectée pendant la phase d'éjection rapide ?
++ Environ 80 %
+- 10 %
+- 100 %
+- 50 %
+= Puis vient la phase d'éjection lente.
+? Quelle part du remplissage ventriculaire assure la systole auriculaire ?
++ Environ 20 à 30 %
+- 80 %
+- 0 %
+- 100 %
+= Elle correspond à l'onde P de l'ECG.
+? Comment varie le débit cardiaque en orthostatisme ?
++ Il diminue d'environ 30 %
+- Il augmente de 300 %
+- Il ne change pas
+- Il s'annule
+= L'activité physique peut le multiplier par 4 à 5.
+
+@ l32f8c8b458 Sémiologie cardiovasculaire
+? Quel est le principal symptôme de l'insuffisance cardiaque ?
++ La dyspnée
+- La fièvre
+- La toux sèche isolée
+- La douleur abdominale
+= Sa gravité est classée selon la NYHA.
+? Qu'est-ce que l'orthopnée ?
++ Une dyspnée en position allongée, soulagée en position assise
+- Une dyspnée uniquement à l'effort intense
+- Une toux matinale
+- Une douleur thoracique d'effort
+= On évalue le nombre d'oreillers utilisés.
+? Quelles expectorations évoquent un œdème aigu du poumon ?
++ Mousseuses, blanchâtres ou rosées
+- Purulentes vertes
+- Noires
+- Absentes toujours
+= Avec râles crépitants fins à l'auscultation.
+? Quelle est la caractéristique de l'angor d'effort stable ?
++ Douleur rétrosternale constrictive qui cède à l'arrêt de l'effort en moins de 10 minutes
+- Douleur de plus de 30 minutes ne cédant pas à la trinitrine
+- Douleur modifiée par la respiration
+- Douleur uniquement au repos
+= Plus de 30 min sans effet de la TNT évoque un infarctus.
+? Quelle douleur thoracique est soulagée par la position penchée en avant ?
++ La douleur péricardique
+- L'angor d'effort
+- La douleur d'infarctus
+- La douleur d'embolie
+= Elle est aussi modifiée par la respiration.
+? Où se palpe normalement le choc de pointe ?
++ Au 4e-5e espace intercostal gauche, sur la ligne médio-claviculaire
+- Au 2e espace intercostal droit
+- Sous la clavicule
+- Dans le dos
+= Dévié et abaissé dans l'hypertrophie ventriculaire gauche.
+? Que recherche le signe de Harzer ?
++ Les battements du ventricule droit sous la xiphoïde
+- Une hépatomégalie
+- Une ascite
+- Un souffle carotidien
+= Il traduit une dilatation ou hypertrophie du VD.
+
+@ l7a8bf8ad83 Les valvulopathies
+? Qu'est-ce que l'insuffisance mitrale ?
++ Un reflux systolique du sang du ventricule gauche vers l'oreillette gauche
+- Un rétrécissement de l'orifice aortique
+- Un reflux diastolique de l'aorte vers le VG
+- Une communication entre les oreillettes
+= Défaut d'étanchéité de la valve mitrale.
+? Quelle est une étiologie classique de l'insuffisance mitrale ?
++ Le rhumatisme articulaire aigu (RAA)
+- La gonarthrose
+- L'asthme
+- La sclérose en plaques
+= Aussi : causes dégénératives (Barlow), endocardite, ischémie.
+? Comment est le souffle de l'insuffisance mitrale ?
++ Holosystolique, en jet de vapeur, apexo-axillaire
+- Diastolique roulant
+- Continu tunnelaire
+- Absent
+= Il n'est pas modifié par la respiration.
+? Quel trouble du rythme accompagne souvent l'insuffisance mitrale chronique ?
++ La fibrillation auriculaire (ACFA)
+- Le bloc de branche droit isolé
+- La bradycardie sinusale
+- Aucun
+= Retrouvée dans 3/4 des IM chroniques.
+? Quelle est la cause principale du rétrécissement mitral acquis ?
++ Le rhumatisme articulaire aigu
+- L'infarctus
+- L'hypertension artérielle
+- Le diabète
+= Il est 4 fois plus fréquent chez la femme.
+? À partir de quel âge la coronarographie est-elle systématique avant chirurgie valvulaire selon ce cours ?
++ À partir de 45 ans
+- Dès la naissance
+- À partir de 80 ans
+- Jamais
+= Des sténoses coronaires sont retrouvées dans 30 % des cas.
+
+@ l9d446d725a Les coronaropathies
+? D'où naissent les artères coronaires ?
++ Des sinus de Valsalva de l'aorte
+- De l'artère pulmonaire
+- Des veines caves
+- De l'oreillette gauche
+= Ce sont les premières branches collatérales de l'aorte.
+? Pendant quelle phase se fait essentiellement la perfusion coronaire ?
++ Pendant la diastole
+- Pendant la systole
+- Pendant l'inspiration
+- En continu de façon égale
+= D'où l'effet néfaste de la tachycardie.
+? Quelle est la principale cause de réduction du calibre coronaire ?
++ L'athérome
+- La syphilis
+- La radiothérapie
+- Les anomalies congénitales
+= Le spasme coronaire donne l'angor de Prinzmetal.
+? Quel est le dernier événement de la cascade ischémique ?
++ La douleur angineuse (parfois absente chez le diabétique)
+- Le passage en métabolisme anaérobie
+- La dysfonction diastolique
+- La dysfonction systolique
+= L'ischémie est un déséquilibre entre besoins et apports.
+? Qu'est-ce qu'un angor de classe III selon la CCS ?
++ Une limitation marquée de la vie quotidienne
+- Un angor seulement lors d'efforts prolongés
+- Un angor au moindre effort et au repos
+- Aucune douleur
+= La classe IV correspond à l'angor de repos.
+? Quel examen permet à la fois le diagnostic et la revascularisation (stent) ?
++ La coronarographie
+- La radiographie thoracique
+- L'ECG de repos
+- La spirométrie
+= La scintigraphie au thallium montre les zones bien perfusées.
+
+@ l07a1fa47ab Les cardiopathies congénitales
+? Quelle est la fréquence des cardiopathies congénitales ?
++ 4 à 10 cas pour 1000 naissances
+- 1 cas pour 1 million
+- 50 %
+- 1 cas pour 10
+= En Algérie : environ 3000 cas par an.
+? Quelles structures fœtales permettent au sang de contourner les poumons ?
++ Le foramen ovale et le canal artériel
+- Les veines pulmonaires
+- La valve mitrale et la tricuspide
+- Les artères coronaires
+= Elles se ferment après la première respiration.
+? Quand apparaissent les premiers battements cardiaques de l'embryon ?
++ Au début de la 3e semaine de vie intra-utérine
+- Au 3e mois
+- À la naissance
+- Au 6e mois
+= Le cœur dérive du mésoderme.
+? Quelle cardiopathie congénitale est cyanogène ?
++ La tétralogie de Fallot
+- La communication interauriculaire
+- La persistance du canal artériel
+- La coarctation de l'aorte
+= Elle associe obstacle et shunt droit-gauche.
+? Quelle cardiopathie est un shunt gauche-droit non cyanogène ?
++ La communication interventriculaire (CIV)
+- La transposition des gros vaisseaux
+- L'atrésie tricuspide
+- La tétralogie de Fallot
+= Aussi : CIA, PCA, canal atrio-ventriculaire.
+? Quelle proportion des cardiopathies congénitales est d'origine génétique connue ?
++ Environ 15 % (trisomie 21, Turner, Noonan…)
+- 100 %
+- 0 %
+- 90 %
+= La plupart des cas restent de cause inconnue.
