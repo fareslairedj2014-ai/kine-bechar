@@ -5,6 +5,9 @@ const CFG=window.KINE||{};
 const APP_VERSION=CFG.version||"dev";
 const NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 const BASE=NATIVE&&CFG.site?CFG.site:new URL(".",location.href).href;
+/* Android live update: confirm this version works right away, before any network wait, otherwise the phone rolls it back */
+const UPD=NATIVE&&window.Capacitor.Plugins?window.Capacitor.Plugins.CapacitorUpdater:null;
+if(UPD){try{UPD.notifyAppReady()}catch(e){}}
 const lp=p=>p.split("/").map(encodeURIComponent).join("/");
 const abs=p=>new URL(lp(p),BASE).href;
 const mb=b=>b<1048576?(b/1048576).toFixed(1).replace(/^0\.0$/,"0.1")+" MB":Math.round(b/1048576)+" MB";
@@ -372,10 +375,13 @@ if(!NATIVE&&"serviceWorker" in navigator&&window.isSecureContext){
     setInterval(()=>reg.update().catch(()=>{}),60*60*1000)}).catch(()=>{});
   let reloading=false;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!reloading){reloading=true;location.reload()}})}
 /* Android app: live update of the app files from the site, applied the next time the app opens */
-if(NATIVE){const U=window.Capacitor.Plugins&&window.Capacitor.Plugins.CapacitorUpdater;
-  if(U){try{U.notifyAppReady()}catch(e){}
-    (async()=>{try{const r=await fetchT(new URL("app/update.json",BASE).href+"?t="+Date.now(),8000);if(!r.ok)return;const j=await r.json();
-      if(j.version&&j.version!==APP_VERSION){const b=await U.download({url:new URL(j.url,BASE).href,version:j.version});await U.next({id:b.id});toast(t("updReady"))}}catch(e){}})()}}
+if(UPD){const U=UPD;
+  const ready=id=>{$("#upd-t").textContent=t("updReady");$("#upd-b").textContent=t("update");$("#upd-b").hidden=false;$("#upd").hidden=false;$("#upd-b").onclick=()=>{U.set({id}).catch(()=>{})}};
+  (async()=>{try{const r=await fetchT(new URL("app/update.json",BASE).href+"?t="+Date.now(),8000);if(!r.ok)return;const j=await r.json();
+    if(!j.version||j.version===APP_VERSION)return;
+    let b=null;try{const l=await U.list();b=(l.bundles||[]).find(x=>x.version===j.version&&x.status!=="error")||null}catch(e){}
+    if(!b)b=await U.download({url:new URL(j.url,BASE).href,version:j.version});
+    await U.next({id:b.id});ready(b.id)}catch(e){}})()}
 
 netPill();$("#splash").hidden=true;route();
 if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee")rerender()});

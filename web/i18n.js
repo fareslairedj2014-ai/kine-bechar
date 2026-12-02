@@ -63,7 +63,7 @@ window.KINE_I18N = {
       3: ["اشرحلي le désencombrement bronchique", "واش الفرق بين syndrome pyramidal و extra-pyramidal؟", "كيفاش نحضّر للامتحان تاع neuro-pathologies؟"] },
     install: "سطّب الأبليكاسيون في التلفون", installSub: "تولّي عندها أيقونة، وتتحل بلا نت.", installBtn: "سطّب",
     iosAdd: "زيدها للشاشة الرئيسية", iosSub: "في Safari: اضغط على زر المشاركة <bdi>⎋</bdi> ومن بعد «Sur l’écran d’accueil». هكا الدروس اللي تحمّلهم يبقاو في التلفون.",
-    updReady: "تحديث جديد تحمّل، يتطبّق كي تعاود تحل الأبليكاسيون"
+    updReady: "نسخة جديدة واجدة — اضغط «حدّث» باش تتطبّق دروك"
   },
   fr: {
     dir: "ltr", name: "Français", short: "FR",
@@ -127,7 +127,7 @@ window.KINE_I18N = {
       3: ["Explique-moi le désencombrement bronchique", "Différence entre syndrome pyramidal et extra-pyramidal ?", "Comment préparer l’examen de neuro-pathologies ?"] },
     install: "Installer l’application", installSub: "Elle aura une icône et s’ouvrira hors ligne.", installBtn: "Installer",
     iosAdd: "Ajoute-la à l’écran d’accueil", iosSub: "Dans Safari : touche le bouton Partager <bdi>⎋</bdi> puis « Sur l’écran d’accueil ». Les cours téléchargés restent sur le téléphone.",
-    updReady: "Mise à jour téléchargée, elle s’applique à la prochaine ouverture"
+    updReady: "Nouvelle version prête — touchez « Mettre à jour » pour l’appliquer"
   },
   en: {
     dir: "ltr", name: "English", short: "EN",
@@ -191,6 +191,6 @@ window.KINE_I18N = {
       3: ["Explain airway clearance (désencombrement bronchique)", "Difference between pyramidal and extrapyramidal syndrome?", "How should I prepare for the neuro-pathologies exam?"] },
     install: "Install the app on your phone", installSub: "It gets an icon and opens offline.", installBtn: "Install",
     iosAdd: "Add it to your Home Screen", iosSub: "In Safari: tap Share <bdi>⎋</bdi>, then “Add to Home Screen”. Lessons you download stay on your phone.",
-    updReady: "Update downloaded; it applies next time you open the app"
+    updReady: "New version ready — tap Update to apply it now"
   }
 };
