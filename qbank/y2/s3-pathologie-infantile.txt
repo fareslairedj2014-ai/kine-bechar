@@ -1,0 +1,585 @@
+# 2e année · S3 · Pathologie infantile
+
+@ lf296b00cb0 Le développement psychomoteur de l'enfant
+? Quel est le tonus normal du nouveau-né ?
++ Hypertonie des fléchisseurs des membres et hypotonie axiale
+- Hypotonie globale des membres
+- Hypertonie axiale et membres flasques
+- Tonus identique à celui de l'adulte
+= Une attitude à plat, sans flexion, est pathologique.
+? Quand les réflexes archaïques disparaissent-ils normalement ?
++ À la fin du 1er trimestre
+- À la naissance
+- Vers 3 ans
+- Jamais
+= Leur persistance après cette date est pathologique.
+? Quel est le réflexe archaïque le plus précoce, déjà observé chez le fœtus ?
++ Le réflexe de succion
+- Le réflexe de Moro
+- La marche automatique
+- Le grasping
+= Il peut persister jusqu'à la fin de la 1re année.
+? Que se passe-t-il au 1er temps du réflexe de Moro ?
++ Les bras s'écartent en extension avec ouverture des doigts (bras en croix)
+- Les bras se rapprochent en embrassement
+- Les jambes pédalent
+- La tête tourne vers le stimulus
+= Au 2e temps, les bras se rapprochent dans un geste d'embrassement.
+? Qu'est-ce que le grasping réflexe ?
++ La flexion intense des doigts autour d'un objet placé dans la paume
+- L'extension des orteils
+- La rotation de la tête vers le sein
+- La marche quand on tient l'enfant debout
+= Il permet de suspendre le nouveau-né à sa prise.
+? Une gesticulation limitée à un seul membre chez le nouveau-né est :
++ Pathologique
+- Normale
+- Un signe de maturité
+- Sans importance
+= Normalement, l'activité spontanée est bilatérale, globale et anarchique.
+? Quand apparaissent la poursuite oculaire et la convergence ?
++ Vers le 2e mois
+- À la naissance
+- Vers 1 an
+- Vers 3 ans
+= L'orientation vers la lumière et les réflexes photomoteurs existent dès la naissance.
+? À quel âge le tonus de type adulte est-il obtenu ?
++ Vers 3 ans
+- À 1 mois
+- À 6 mois
+- À 10 ans
+= L'hypotonie du nourrisson persiste jusqu'à environ 18 mois.
+
+@ l4a8b9be7d7 Arthrogrypose
+? Qu'est-ce que l'arthrogrypose ?
++ Un syndrome congénital associant des raideurs articulaires multiples
+- Une infection articulaire du nourrisson
+- Une maladie progressive des muscles
+- Une fracture néonatale
+= Maladie non progressive, mais les séquelles peuvent s'aggraver avec la croissance.
+? Comment sont les surfaces articulaires à la naissance dans l'arthrogrypose ?
++ Normales, puis elles se déforment avec le temps
+- Déjà ankylosées
+- Absentes
+- Toujours luxées
+= Elles perdent leur sphéricité jusqu'à l'ankylose à l'âge adulte.
+? Quelle est la position typique de l'épaule dans l'arthrogrypose ?
++ Adduction et rotation interne
+- Abduction et rotation externe
+- Flexion à 90°
+- Libre et mobile
+= L'antépulsion est absente par absence du deltoïde.
+? Quelle est la déformation la plus fréquente du pied dans l'arthrogrypose ?
++ Le pied bot varus équin
+- Le pied plat valgus
+- Le pied creux
+- Le pied talus
+= Les pieds sont souvent très déformés et raides.
+? Quel signe cutané caractérise l'arthrogrypose ?
++ L'absence des plis de flexion, remplacés par des fossettes
+- Des taches café au lait multiples
+- Des cicatrices de brûlure
+- Une peau très plissée
+= La peau est tendue, luisante, avec aspect tubulaire des membres.
+? Comment doivent être les mobilisations passives dans l'arthrogrypose ?
++ Pluriquotidiennes, douces et indolores
+- Brutales pour gagner vite
+- Une fois par mois
+- Uniquement sous anesthésie
+= On y associe postures manuelles et attelles plâtrées renouvelées.
+? Quelle complication fréquente impose la prudence dès la naissance ?
++ La fracture néonatale
+- L'infarctus
+- La goutte
+- L'ostéoporose post-ménopausique
+= Le potentiel de récidive des raideurs est aussi très grand.
+
+@ ladfd3b71bb Spina bifida
+? Qu'est-ce que le spina bifida ?
++ Un défaut de fermeture du tube neural et des arcs postérieurs vertébraux
+- Une fracture vertébrale du nouveau-né
+- Une scoliose congénitale
+- Une infection méningée
+= Il survient à la fin du 1er mois de la vie embryonnaire.
+? Quelle forme de spina bifida est purement osseuse et sans trouble clinique ?
++ Le spina bifida occulta
+- La myéloméningocèle
+- La méningocèle
+- Le spina lipome
+= La peau est saine au-dessus de l'arc non fermé.
+? Quelle est la forme la plus fréquente et la plus grave de spina bifida ?
++ La myéloméningocèle (spina aperta)
+- Le spina occulta
+- La méningocèle
+- Le spina lipome
+= La peau est souvent ouverte, avec fuite de LCR et risque d'infection méningée.
+? Quelles zones sont les plus anesthésiées dans le spina bifida ?
++ La plante des pieds et la région périnéale
+- Le visage
+- Les mains
+- Le thorax
+= Il faut prévenir les brûlures et les escarres.
+? Pourquoi un recurvatum du genou peut-il apparaître dans le spina bifida ?
++ Le quadriceps prédomine sur les ischio-jambiers paralysés
+- Les ischio-jambiers sont trop forts
+- Le genou est toujours fracturé
+- Par excès de marche
+= Les hanches se rétractent en flessum, adductum et rotation externe.
+? Avant l'âge de la marche, quel est un objectif majeur de la prise en charge ?
++ Prévenir les troubles cutanéo-trophiques et orthopédiques
+- Faire courir l'enfant
+- Renforcer le béquillage
+- Préparer la conduite automobile
+= Avec éducation des parents (bains trop chauds, radiateurs).
+
+@ lbd994bc010 Luxation congénitale de la hanche
+? Qui touche le plus souvent la luxation congénitale de la hanche ?
++ Les filles, souvent du côté gauche
+- Les garçons, toujours bilatérale
+- Uniquement les prématurés
+- Les adolescents
+= Diagnostic et traitement doivent être précoces, avant l'âge de la marche.
+? Quel est le maître symptôme de la LCH chez le nouveau-né ?
++ L'instabilité de la hanche
+- La boiterie
+- La fièvre
+- La douleur intense
+= Elle est recherchée par les manœuvres de Barlow et d'Ortolani.
+? Quel facteur mécanique favorise la LCH ?
++ Un conflit fœto-maternel (gros bébé, oligo-amnios, siège)
+- Un traumatisme à 2 ans
+- Une carence en vitamine D
+- Une infection virale
+= Il existe aussi un facteur familial.
+? Quelle est la direction habituelle de la luxation congénitale de la hanche ?
++ Postéro-supérieure
+- Antérieure pure
+- Inférieure
+- Centrale
+= La chambre de luxation se forme en haut et en arrière.
+? Comment marche un enfant avec une LCH unilatérale ?
++ Avec une démarche de Trendelenburg (insuffisance du moyen fessier)
+- Normalement
+- En steppage
+- En fauchage
+= Une LCH bilatérale donne une marche dandinante.
+? Quel examen recherche la dysplasie à 1 mois ?
++ L'échographie de la hanche
+- La radiographie du crâne
+- L'IRM du rachis
+- L'électromyogramme
+= La radiographie est utile après l'apparition des noyaux d'ossification.
+? Pourquoi toute agression de la tête fémorale est-elle dangereuse chez le nourrisson ?
++ Sa vascularisation est de type terminal : risque de nécrose (ostéochondrite)
+- Parce qu'elle est déjà ossifiée
+- Parce qu'elle n'a pas de cartilage
+- Parce qu'elle est très vascularisée
+= D'où la réduction douce et l'abduction raisonnable.
+? Quel appareil réalise une abduction progressive en cas d'hypertonie des adducteurs ?
++ Le harnais de Pavlik
+- Le corset de Milwaukee
+- Le plâtre pelvi-pédieux en adduction
+- L'attelle de Zimmer
+= La culotte d'abduction donne une abduction immédiate.
+
+@ lee050081c4 Malformations congénitales du pied chez l'enfant
+? Qu'est-ce que le pied bot convexe congénital ?
++ Un équin valgus irréductible de l'arrière-pied avec luxation dorsale du scaphoïde
+- Un simple metatarsus varus réductible
+- Un pied talus direct régressif
+- Un pied creux de l'adolescent
+= Malformation sévère, souvent secondaire (spina bifida, arthrogrypose).
+? Comment évolue le pied talus direct ?
++ Spontanément favorable
+- Vers l'ankylose
+- Vers la luxation du scaphoïde
+- Il nécessite toujours une chirurgie
+= Il s'agit d'une exagération de la posture fœtale en siège.
+? Qu'est-ce que le metatarsus varus congénital ?
++ Une adduction-supination de l'avant-pied avec arrière-pied normal
+- Un équin de l'arrière-pied
+- Un pied plat valgus
+- Une luxation du talus
+= Fréquent, souvent bilatéral, il évolue favorablement.
+? Quel muscle est puissant et souvent rétracté dans le metatarsus varus ?
++ L'adducteur du gros orteil
+- Le long fibulaire
+- Le triceps sural
+- Le tibial antérieur seul
+= On étire aussi le jambier antérieur en flexion plantaire.
+? Quand apparaît le plus souvent un pied serpentin (en Z) ?
++ Après un traitement orthopédique (plâtre pour metatarsus varus ou PBVE)
+- À la naissance dans la plupart des cas
+- Après une entorse de cheville
+- À l'âge adulte
+= Il associe éversion de l'arrière-pied et inversion de l'avant-pied.
+? Quels sont les 3 points d'appui de la voûte plantaire ?
++ Tête de M1, tête de M5 et tubérosités postérieures du calcanéum
+- Talus, scaphoïde et cuboïde
+- Malléoles interne et externe et talon
+- Les 5 orteils
+= L'arche interne est la plus haute et la plus longue.
+? Qu'est-ce qu'un pied creux ?
++ Une accentuation de la voûte plantaire avec griffe des orteils
+- Un effondrement de la voûte plantaire
+- Un pied en éversion pure
+- Une luxation du scaphoïde
+= Avec verticalisation du calcanéum.
+
+@ l5765665a5e Arthrite juvénile idiopathique
+? Quels critères définissent l'arthrite juvénile idiopathique ?
++ Arthrite débutant avant 16 ans, durant plus de 6 semaines, sans cause identifiée
+- Arthrite après 40 ans
+- Arthrite infectieuse de moins d'une semaine
+- Douleurs de croissance
+= C'est un groupe hétérogène de 7 catégories (classification d'Edmonton).
+? Quelle est la forme la plus fréquente d'AJI ?
++ L'oligoarthrite, chez la fille de 2 à 4 ans
+- La maladie de Still
+- La polyarthrite avec facteur rhumatoïde
+- L'arthrite psoriasique
+= Elle touche 1 à 4 articulations, surtout genoux et chevilles.
+? Qu'est-ce que la maladie de Still ?
++ La forme systémique de l'AJI, avec fièvre et atteintes viscérales
+- Une oligoarthrite du genou
+- Une enthésopathie du garçon
+- Une ostéochondrite de hanche
+= Elle touche l'enfant de 3 à 5 ans, autant les garçons que les filles.
+? Quel risque comporte une arthrite persistante du genou dans l'oligoarthrite ?
++ Une inégalité de longueur des membres
+- Une surdité
+- Une insuffisance cardiaque
+- Un diabète
+= On peut aussi voir un pied plat valgus.
+? Quel signe évoque une arthrite psoriasique ou une arthrite avec enthésopathie ?
++ Un doigt ou orteil « en saucisse »
+- Un doigt en col de cygne
+- Une main en griffe
+- Un pouce adductus
+= L'arthrite avec enthésopathie touche surtout le garçon vers 10 ans.
+? Pourquoi l'articulation enflammée se met-elle en attitude vicieuse ?
++ Par attitude antalgique de détente capsulo-ligamentaire, qui entraîne des rétractions
+- Par paralysie nerveuse
+- Par fracture associée
+- Par excès de force musculaire
+= Ces rétractions conduisent à la déformation puis à l'ankylose.
+? Quel est le rôle de la kinésithérapie au stade inflammatoire de l'AJI ?
++ Préventif (postures, lutte contre les attitudes vicieuses)
+- Renforcement contre forte résistance
+- Mobilisations forcées douloureuses
+- Aucun rôle
+= Puis récupération au stade de rémission, et réadaptation au stade séquellaire.
+
+@ l60f6cd820c Scoliose
+? Quel signe distingue une scoliose vraie d'une attitude scoliotique ?
++ La rotation vertébrale, avec déformation irréductible
+- Une inclinaison latérale réductible couché
+- L'absence de gibbosité
+- Une douleur aiguë
+= L'attitude scoliotique est réductible, souvent liée à une inégalité de longueur des membres.
+? Quelle est la forme la plus fréquente de scoliose ?
++ La scoliose idiopathique (70 %)
+- La scoliose neurologique
+- La scoliose malformative
+- La scoliose traumatique
+= C'est un diagnostic d'exclusion.
+? Qui touche surtout la scoliose idiopathique évolutive ?
++ Les filles en pleine croissance (6 filles pour 1 garçon)
+- Les hommes âgés
+- Les nourrissons garçons
+- Les adultes sédentaires
+= Le risque d'aggravation est maximal à la puberté.
+? Où apparaît la gibbosité dans une scoliose ?
++ Du côté convexe
+- Du côté concave
+- Au niveau du sacrum
+- Elle n'existe jamais
+= Elle est due à la saillie postérieure des côtes ; on la recherche tronc penché en avant.
+? Quelle scoliose infantile est souvent régressive ?
++ Celle de 0 à 1 an
+- Celle de 1 à 3 ans
+- Celle de l'adolescent
+- Celle de l'adulte
+= Entre 1 et 3 ans, elle est plutôt grave car l'enfant se met en charge.
+? Quel angle mesure la scoliose sur la radiographie ?
++ L'angle de Cobb
+- L'angle de Mikulicz
+- L'angle de Hilgenreiner
+- L'angle cervico-diaphysaire
+= Il se mesure entre les vertèbres limites supérieure et inférieure.
+? Quelle est la vertèbre sommet d'une courbure scoliotique ?
++ La plus éloignée de l'axe, avec la rotation maximale, horizontale
+- La vertèbre la plus inclinée
+- Toujours L5
+- Toujours C7
+= Sa topographie détermine la localisation de la scoliose.
+? Quel indice reflète la maturation osseuse vertébrale ?
++ Le test de Risser (ossification de la crête iliaque)
+- Le test de Schober
+- L'indice de Hirtz
+- La distance doigts-sol
+= Il fixe la fin du risque évolutif de la scoliose de l'adolescent.
+
+@ le712bd7f97 Paralysie obstétricale du plexus brachial
+? Quelles racines forment le plexus brachial ?
++ C5, C6, C7, C8, D1
+- C1 à C4
+- L2 à S1
+- D2 à D12
+= Il innerve le membre supérieur et la ceinture scapulaire.
+? Pourquoi les racines C8-D1 sont-elles fréquemment arrachées ?
++ Elles ne sont pas protégées par un ligament et ont une direction horizontale
+- Elles sont les plus courtes
+- Elles sont protégées par l'os
+- Elles n'ont pas de gaine
+= C5-C6 sont amarrées par un ligament protecteur.
+? Quel syndrome oculaire évoque une atteinte C8-D1 ?
++ Le syndrome de Claude Bernard-Horner (myosis, ptosis, énophtalmie)
+- Une mydriase bilatérale
+- Un nystagmus
+- Une cataracte
+= Lié à l'anastomose de D1 avec le sympathique cervical.
+? Quelle est la forme la plus fréquente de paralysie obstétricale ?
++ Le type Duchenne-Erb (C5-C6 ou C5-C6-C7)
+- L'atteinte totale de toutes les racines
+- L'atteinte isolée de D1
+- L'atteinte du nerf facial
+= Épaule en rotation interne, paralysie de l'abduction et de la flexion du coude.
+? Quel est le mécanisme de la paralysie obstétricale du plexus brachial ?
++ L'élongation du plexus par augmentation brutale de la distance menton-épaule
+- Une compression par le cordon
+- Une infection néonatale
+- Une fracture du crâne
+= Elle survient lors des manœuvres de dégagement.
+? Quel délai de récupération spontanée pour une neurapraxie ?
++ Environ 3 mois
+- 24 heures
+- 5 ans
+- Jamais
+= La repousse axonale se fait à 1 à 4 mm par jour.
+? Quelle est l'attitude habituelle du membre atteint ?
++ Bras en adduction et rotation interne, coude en extension, poignet en flexion
+- Bras en abduction et rotation externe
+- Coude fléchi à 90°, poignet en extension
+- Membre en hypertonie
+= Le membre est flasque, contrastant avec l'hypertonie physiologique du côté sain.
+? Quelle fracture faut-il rechercher à la palpation chez un nouveau-né avec paralysie du plexus brachial ?
++ Une fracture de la clavicule ou de l'humérus
+- Une fracture du fémur
+- Une fracture du bassin
+- Une fracture de la rotule
+= Les côtes peuvent aussi être fracturées.
+
+@ la18d9f00eb Brûlures de l'enfant
+? Comment se présente une brûlure du 1er degré ?
++ Érythème douloureux qui guérit en 3 à 4 jours sans cicatrice
+- Phlyctènes avec derme détruit
+- Peau cartonnée et insensible
+- Nécrose noirâtre
+= Exemple : le coup de soleil.
+? Quel signe caractérise la brûlure du 2e degré superficiel ?
++ Des phlyctènes sur une peau très sensible
+- Une peau cartonnée anesthésiée
+- Un simple érythème
+- Une nécrose noire
+= Cicatrisation en 1 à 2 semaines.
+? Quelle brûlure ne cicatrise pas spontanément ?
++ Le 3e degré
+- Le 1er degré
+- Le 2e degré superficiel
+- Toutes cicatrisent seules
+= Destruction totale de la peau, anesthésie : réparation chirurgicale.
+? Que dit la « règle des 15 » en urgence ?
++ Dans les 15 premières minutes, refroidir 15 minutes à l'eau à 15°
+- Attendre 15 heures avant de traiter
+- Appliquer de la glace 15 minutes
+- Donner 15 mg d'antalgique
+= Sans refroidir l'enfant.
+? Quelle est la méthode de choix contre l'hypertrophie cicatricielle ?
++ La pressothérapie
+- L'immobilisation stricte
+- La chaleur intense
+- Le repos sans pansement
+= Commencée précocement, poursuivie jusqu'à maturation (12 à 18 mois).
+? Comment lutte-t-on contre la rétraction des cicatrices de brûlure ?
++ Par mobilisations passives et postures manuelles et instrumentales
+- Par immobilisation en flexion
+- Par compression ischémiante
+- Par le repos au lit
+= Les brides entraînent une perte de mobilité articulaire.
+? Combien de temps dure la phase de maturation cicatricielle ?
++ Plus de 18 mois
+- 48 heures
+- 1 semaine
+- 1 mois
+= La phase proliférative dure plus de 3 mois.
+
+@ l946fab7760 Infirmité motrice cérébrale
+? Comment définit-on l'IMC (paralysie cérébrale) ?
++ Une conséquence permanente et non évolutive de lésions cérébrales survenues avant 2 ans
+- Une maladie neuromusculaire évolutive
+- Une lésion de la moelle épinière
+- Une infection cérébrale active
+= Le tableau clinique peut se modifier avec la croissance.
+? Quelle différence entre IMC et IMOC ?
++ L'IMOC associe des déficiences intellectuelles au déficit moteur
+- L'IMC est évolutive
+- L'IMOC ne touche que les membres inférieurs
+- Il n'y a aucune différence
+= On parle de polyhandicap si s'ajoutent d'autres déficiences.
+? À quel âge un enfant normal tient-il sa tête ?
++ 3 mois
+- 1 mois
+- 6 mois
+- 9 mois
+= Assis appuyé à 6 mois, marche seul vers 13-14 mois.
+? À quel âge apparaît le sourire social ?
++ 2 mois
+- 6 mois
+- 9 mois
+- 12 mois
+= Rire aux éclats à 4 mois.
+? Laquelle de ces causes est périnatale ?
++ L'asphyxie néonatale
+- La rubéole pendant la grossesse
+- La méningite à 1 an
+- Le traumatisme crânien à 18 mois
+= Autres causes périnatales : ictère nucléaire, prématurité, dystocie.
+? Quel signe d'inspection évoque une IMC spastique des membres inférieurs ?
++ Le croisement en X des membres inférieurs
+- Une hyperlaxité globale
+- Un membre supérieur flasque
+- Un pied plat souple isolé
+= On recherche aussi équinisme, opisthotonos et mouvements athétosiques.
+? Quand apparaît la pince pouce-index ?
++ Vers 10-11 mois
+- À 2 mois
+- À 4 mois
+- À 2 ans
+= Saisit un objet à 5 mois, le lâche à 7 mois.
+
+@ l5e120e8e90 Le pied bot varus équin
+? Quelles sont les composantes du pied bot varus équin ?
++ Équin, varus (supination) et adduction, avec torsion interne de jambe
+- Talus, valgus et abduction
+- Pied creux et griffe des orteils
+- Pied plat valgus
+= C'est une déformation tridimensionnelle permanente.
+? Quelle est la fréquence du PBVE ?
++ Environ 1 naissance sur 800
+- 1 sur 10
+- 1 sur 100 000
+- 1 sur 2
+= C'est la plus fréquente des déformations du pied (80 à 90 %).
+? Quelle est la prédominance de sexe du PBVE ?
++ 2 garçons pour 1 fille, bilatéral dans 50 % des cas
+- Uniquement les filles
+- 10 filles pour 1 garçon
+- Aucune prédominance et jamais bilatéral
+= Le plus souvent idiopathique.
+? Quel os est principalement déformé dans le PBVE ?
++ L'astragale (talus), avec varisation excessive du col
+- Le cuboïde seul
+- La fibula
+- Le 1er métatarsien
+= Le calcanéum tangue, vire et roule sous l'astragale.
+? Quand débute la rééducation d'un PBVE ?
++ En urgence, dès les premières heures de vie
+- À l'âge de la marche
+- À 5 ans
+- Après la chirurgie seulement
+= On profite de la réductibilité du pied.
+? Quel est l'aspect radiologique du PBVE ?
++ Les axes du talus et du calcanéum sont presque parallèles
+- Les axes forment un angle de 60°
+- La radio est toujours normale
+- Le scaphoïde est absent
+= Normalement ces axes divergent (angle > 30° ouvert en avant).
+? Quel est le but du traitement du PBVE ?
++ Un pied axé, souple et plantigrade
+- Un pied en talus
+- Un pied rigide
+- Un pied en valgus maximal
+= La rééducation intervient avant et après la chirurgie.
+
+@ l54ec78ff31 La cyphose pathologique
+? Qu'est-ce qu'une cyphose ?
++ Une courbure rachidienne à concavité antérieure
+- Une courbure à concavité postérieure
+- Une inclinaison latérale du rachis
+- Une rotation vertébrale isolée
+= La lordose est à concavité postérieure.
+? Comment se présente une cyphose « angulaire » ?
++ Courte et souvent importante, à la jonction brutale de deux segments en lordose
+- Accentuation harmonieuse de toute la courbure dorsale
+- Totalement réductible
+- Toujours lombaire basse
+= La cyphose « régulière » est une accentuation harmonieuse.
+? Quelle est la caractéristique d'une attitude cyphotique posturale ?
++ Elle est entièrement corrigible, activement et passivement
+- Elle est raide et irréductible
+- Elle est toujours douloureuse
+- Elle s'accompagne de vertèbres cunéiformes
+= Elle nécessite une surveillance tous les 6 mois pendant la croissance.
+? Quelle maladie est une dystrophie rachidienne de croissance donnant une cyphose douloureuse ?
++ La maladie de Scheuermann
+- La maladie de Paget
+- La maladie de Still
+- La maladie de Lobstein
+= On l'appelle aussi ostéochondrose spinale.
+? Comment évalue-t-on la rétraction des ischio-jambiers ?
++ Par la mesure de l'angle poplité
+- Par le test de Schober
+- Par la flèche cervicale
+- Par la distance menton-sternum
+= Le droit antérieur s'évalue par la flexion du genou en décubitus ventral.
+? Quel lien existe entre incidence pelvienne et courbures rachidiennes ?
++ Une incidence pelvienne élevée s'accompagne d'une lordose lombaire et d'une cyphose thoracique importantes
+- Elles sont sans rapport
+- Une incidence élevée efface les courbures
+- L'incidence pelvienne ne concerne que le genou
+= Une faible incidence s'accompagne de faibles courbures.
+
+@ l4df556c505 Manifestations musculaires, articulaires et osseuses de l'hémophilie
+? Quel facteur de coagulation manque dans l'hémophilie A ?
++ Le facteur VIII
+- Le facteur IX
+- Le facteur VII
+- Les plaquettes
+= L'hémophilie B correspond au déficit en facteur IX.
+? Pourquoi l'hémophilie touche-t-elle presque uniquement les garçons ?
++ Le déficit est récessif lié au chromosome X, transmis par les femmes conductrices
+- Parce qu'elle est due à un virus masculin
+- Parce que les filles meurent à la naissance
+- Parce qu'elle est liée au chromosome Y
+= Les femmes sont porteuses.
+? À quel âge apparaissent habituellement les hémarthroses chez l'hémophile ?
++ Vers 18 mois, à l'apprentissage de la marche et des chutes
+- À la naissance
+- Après 40 ans
+- Uniquement à l'adolescence
+= Les genoux, coudes et chevilles sont les plus touchés.
+? Comment est l'articulation lors d'une hémarthrose aiguë ?
++ Tuméfiée, chaude, très douloureuse, immobilisée en semi-flexion antalgique
+- Indolore et mobile
+- En hyperextension
+- Froide et cyanosée
+= Elle régresse en 8 à 10 jours avec une légère perte d'amplitude.
+? Quel est le traitement immédiat d'une hémarthrose chez l'hémophile ?
++ Facteur manquant, ponction, immobilisation en position de fonction, décharge et cryothérapie
+- Massage profond de l'articulation
+- Mobilisation forcée immédiate
+- Chaleur intense
+= Le bandage compressif est gardé 1 à 2 jours.
+? Quels hématomes musculaires ont un risque vital chez l'hémophile ?
++ Ceux des muscles à grande gaine lâche (psoas, fessiers, cuisses) et du cou ou plancher buccal
+- Ceux des muscles de la main uniquement
+- Ceux des muscles oculaires
+- Aucun
+= Risque d'anémie aiguë ou de compression des voies aériennes.
+? Comment prévient-on l'arthropathie hémophilique chronique ?
++ En traitant le plus tôt possible chaque hémarthrose et en évitant les activités traumatisantes
+- En immobilisant définitivement l'articulation
+- En pratiquant des sports de contact
+- En évitant toute rééducation
+= La rééducation douce entretient amplitude et équilibre musculaire.
