@@ -1,0 +1,171 @@
+# 1re année · Législation - Éthique professionnelle - Déontologie
+
+@ l09af276b6e Législation, éthique professionnelle et déontologie
+? Comment définit-on le droit ?
++ L'ensemble des règles qui régissent la conduite de l'homme en société
+- Un ensemble de conseils facultatifs
+- La morale personnelle
+- Les coutumes d'une famille
+= Il soustrait les rapports sociaux à l'arbitraire et à la violence.
+? Quelle est la loi fondamentale d'un État, au sommet du système juridique ?
++ La constitution
+- Le règlement intérieur
+- La coutume
+- Le contrat de travail
+= Elle définit les droits des citoyens et la séparation des pouvoirs.
+? Qu'est-ce que la coutume ?
++ Un usage général et prolongé considéré comme juridiquement obligatoire
+- Une loi votée par le parlement
+- Un décret présidentiel
+- Un jugement de tribunal
+= C'est la plus ancienne source de droit.
+? Quelles sont les sources fondamentales du droit musulman ?
++ Le Coran et la Sunna
+- Le code civil et le code pénal
+- La constitution et les décrets
+- Les conventions collectives
+= Sources secondaires : Ijma, Qiyas, Ijtihad.
+? Qu'est-ce que le secret professionnel ?
++ L'obligation de ne pas révéler à des tiers les informations médicales ou privées d'un patient
+- Le droit de tout dire à la famille
+- L'obligation de publier les dossiers
+- Une règle réservée aux médecins seulement
+= Il trouve son origine dans le serment d'Hippocrate.
+? Que couvre le secret professionnel ?
++ Ce que le patient confie et tout ce que le soignant découvre dans l'exercice de sa profession
+- Uniquement ce que le patient dit oralement
+- Uniquement le diagnostic écrit
+- Rien de ce qui est vu
+= On ne doit même pas confirmer au téléphone la présence d'un patient.
+? Dans le secteur public, qui paie les dommages-intérêts en cas de faute de service ?
++ L'établissement employeur
+- Le soignant de sa poche
+- Le patient
+- Le ministère de la justice
+= Sauf faute personnelle particulièrement grave.
+? Que doit souscrire le paramédical exerçant en libéral ?
++ Une assurance responsabilité civile professionnelle
+- Rien
+- Une assurance automobile seulement
+- Une carte syndicale
+= Elle couvre les risques de ses fautes.
+? En combien de degrés sont classées les sanctions disciplinaires (ordonnance 06-03) ?
++ Quatre degrés
+- Deux degrés
+- Dix degrés
+- Un seul degré
+= Du rappel à l'ordre jusqu'au licenciement.
+? Quelle sanction relève du 1er degré ?
++ L'avertissement écrit ou le blâme
+- Le licenciement
+- La rétrogradation
+- La mise à pied de 4 à 8 jours
+= Le 4e degré comprend la rétrogradation et le licenciement.
+? Quelle sanction relève du 3e degré ?
++ La mise à pied de 4 à 8 jours
+- Le rappel à l'ordre
+- Le licenciement
+- Le blâme
+= Aussi : abaissement d'échelons et déplacement d'office.
+? Quelle est la différence entre responsabilité civile et administrative ?
++ Civile : faute dans le secteur privé ; administrative : faute dans le secteur public
+- Elles sont identiques
+- La civile concerne uniquement les crimes
+- L'administrative concerne le secteur libéral
+= Les deux visent la réparation par dommages-intérêts.
+
+@ le3445d6bef القانون الأساسي العام للوظيفة
+? Quel texte porte le statut général de la fonction publique en Algérie ?
++ L'ordonnance n° 06-03 du 15 juillet 2006
+- Le décret 24-422 de 2024
+- La loi 85-05 de 1985
+- Le code civil
+= Publiée au Journal officiel n° 46 de 2006.
+? Quelle est la durée de la période de stage d'un fonctionnaire nouvellement recruté (art. 84) ?
++ Un an
+- Trois mois
+- Cinq ans
+- Une semaine
+= Elle peut comporter une formation préparatoire selon les corps.
+? Un fonctionnaire stagiaire peut-il être mis en détachement ou en disponibilité ?
++ Non, ce n'est pas possible pendant le stage
+- Oui, librement
+- Oui, après un mois
+- Seulement en détachement
+= Il ne peut pas non plus être élu dans une commission paritaire.
+? Combien de jours avant le conseil de discipline le fonctionnaire doit-il être convoqué ?
++ Au moins 15 jours
+- 1 jour
+- 3 mois
+- Aucune convocation n'est nécessaire
+= Par courrier recommandé avec accusé de réception.
+? Après combien de temps un fonctionnaire sanctionné au 1er ou 2e degré peut-il demander sa réhabilitation ?
++ Un an après la sanction
+- Dix ans
+- Jamais
+- Un jour
+= La demande est faite à l'autorité de nomination.
+? Quelle limite ne peuvent pas dépasser les heures supplémentaires ?
++ 20 % de la durée légale du travail
+- 50 %
+- 100 %
+- Aucune limite
+= Elles sont exceptionnelles, pour nécessité absolue du service.
+? Quelles sont les positions statutaires du fonctionnaire ?
++ Activité, détachement, hors cadre, disponibilité, service national
+- Stage, retraite et chômage uniquement
+- Titulaire et contractuel uniquement
+- Jour et nuit
+= Le congé annuel est une situation d'activité.
+
+@ l969b8e7063 القانون الأساسي الخاص بالموظف
+? Quel décret exécutif de 2011 fixe le statut particulier des paramédicaux de santé publique ?
++ Le décret exécutif n° 11-121 du 20 mars 2011
+- L'ordonnance 06-03
+- Le décret 24-422
+- La loi 18-11
+= Il précise les conditions d'accès aux différents grades.
+? Selon le statut de 2011, comment interviennent les kinésithérapeutes de santé publique ?
++ Conformément à la prescription médicale
+- Sans aucune prescription
+- Uniquement en chirurgie
+- Uniquement en laboratoire
+= Massage thérapeutique, kinésithérapie, hydrothérapie et physiothérapie.
+? Le corps des spécialistes en kinésithérapie fait partie de quelle catégorie de corps ?
++ Les corps paramédicaux de santé publique
+- Les corps administratifs
+- Les corps médicaux (médecins)
+- Les corps techniques de l'industrie
+= À côté des infirmiers, sages-femmes, manipulateurs, etc.
+? Quel corps paramédical comprend notamment les aides-soignants de santé publique ?
++ Le corps des aides-soignants de santé publique
+- Le corps des kinésithérapeutes
+- Le corps des médecins
+- Le corps des pharmaciens
+= Il comprend deux grades selon ce statut.
+
+@ l3fb8e4f4a4 القانون الأساسي الخاص بالموظف
+? Quel texte récent fixe le nouveau statut particulier des paramédicaux (2024) ?
++ Le décret exécutif n° 24-422 du 28 décembre 2024
+- L'ordonnance 06-03 de 2006
+- Le décret 11-121 de 2011
+- La constitution
+= Publié au Journal officiel n° 87 du 30 décembre 2024.
+? Combien de grades comprend le corps des spécialistes en kinésithérapie selon le statut de 2024 (art. 151) ?
++ Six grades
+- Un grade
+- Deux grades
+- Dix grades
+= Corps des spécialistes en kinésithérapie (العلاج الطبيعي والفيزيائي) de santé publique.
+? Sur quelle base le statut de 2024 est-il pris ?
++ Les articles 3 et 11 de l'ordonnance 06-03 (statut général de la fonction publique)
+- Le code pénal
+- Le code de la route
+- Une circulaire de l'hôpital
+= Le statut particulier précise le statut général pour chaque corps.
+? Quelle est une mission commune des paramédicaux citée par les statuts ?
++ Accueillir et assurer le suivi pédagogique des étudiants et stagiaires
+- Prescrire les médicaments
+- Réaliser les interventions chirurgicales
+- Juger les fautes disciplinaires
+= Les stagiaires en formation sont encadrés dans le service.
