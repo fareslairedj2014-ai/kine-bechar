@@ -1,0 +1,317 @@
+# 1re année · Santé publique - Démographie - Économie de santé
+
+@ l090ae60d6c Introduction à la santé publique
+? Comment l'OMS définit-elle la santé ?
++ Un état complet de bien-être physique, mental et social, pas seulement l'absence de maladie
+- L'absence de maladie uniquement
+- Le fait d'avoir un médecin
+- Un bon poids corporel
+= Le bien-être suppose la satisfaction des besoins fondamentaux.
+? Que regroupe la santé publique ?
++ Les aspects curatif, préventif, éducatif et social de la santé des populations
+- Uniquement les soins hospitaliers
+- Uniquement la chirurgie
+- Uniquement la pharmacie
+= C'est une action collective organisée.
+? Quelle est la différence entre un plan et un programme de santé publique ?
++ Le plan comporte une série de programmes ; le programme est un ensemble d'actions pour des objectifs précis
+- Ce sont des synonymes
+- Le programme contient plusieurs plans
+- Le plan est une seule action
+= Exemple de programme : lutte contre la tuberculose.
+? Que représentent les soins de santé primaires (SSP) ?
++ Le premier contact des individus avec le système de santé, accessible à tous
+- Les soins de réanimation
+- La chirurgie spécialisée
+- Les soins réservés aux riches
+= Ils impliquent aussi d'autres secteurs (éducation, logement…).
+? Qu'est-ce qu'une action de santé publique ?
++ La composante opérationnelle d'un programme
+- Un ensemble de plans nationaux
+- Une loi
+- Un hôpital
+= Elle définit un mode d'intervention particulier.
+? Quels sont des besoins fondamentaux pour être en bonne santé selon le cours ?
++ Nutritionnels, sanitaires, éducatifs, sociaux et affectifs
+- Uniquement financiers
+- Uniquement médicaux
+- Aucun
+= La santé dépend de nombreux déterminants.
+
+@ l8471b39079 Introduction à l'épidémiologie
+? Quelle est la différence entre épidémie et endémie ?
++ L'épidémie est une propagation rapide et limitée dans le temps ; l'endémie est une présence habituelle dans une région
+- Ce sont des synonymes
+- L'endémie touche le monde entier
+- L'épidémie est permanente
+= Exemple d'endémie : le paludisme.
+? Qu'est-ce qu'une pandémie ?
++ Une épidémie touchant un grand nombre de personnes sur une zone très étendue
+- Une maladie limitée à un village
+- Une maladie non infectieuse
+- Une maladie animale uniquement
+= Exemple : la Covid-19.
+? Comment l'OMS définit-elle l'épidémiologie ?
++ L'étude de la fréquence et de la répartition des maladies et de leurs facteurs déterminants dans les populations
+- Le traitement des maladies individuelles
+- L'étude des médicaments
+- La chirurgie des épidémies
+= Epi = sur, demos = peuple, logos = étude.
+? Qui est considéré comme le père de la surveillance épidémiologique ?
++ William Farr
+- John Snow
+- Hippocrate
+- Graunt
+= John Snow a étudié le choléra à Londres (méthode cas-témoins).
+? Quelle est la principale différence entre clinicien et épidémiologiste ?
++ Le clinicien s'occupe d'un patient, l'épidémiologiste d'un groupe ou d'une population
+- L'épidémiologiste ne fait jamais d'anamnèse
+- Le clinicien recommande des méthodes de prévention collective
+- Il n'y a aucune différence
+= L'épidémiologiste calcule des taux de survenue.
+? Quel est un but pratique de l'épidémiologie ?
++ Évaluer l'efficacité des programmes de santé
+- Opérer les patients
+- Vendre des médicaments
+- Construire des hôpitaux
+= Elle identifie aussi les groupes à risque et les causes des maladies.
+? Quel outil est privilégié par l'épidémiologie ?
++ La statistique
+- Le bistouri
+- Le goniomètre
+- Le stéthoscope uniquement
+= Elle partage ses méthodes avec les sciences sociales.
+
+@ lf4defd74bc Branches de l'épidémiologie et indicateurs
+? Quelles sont les trois branches de l'épidémiologie ?
++ Descriptive, analytique et évaluative
+- Clinique, chirurgicale et médicale
+- Animale, végétale et humaine
+- Primaire, secondaire et tertiaire
+= La descriptive observe, l'analytique cherche les causes.
+? À quelles questions répond l'épidémiologie descriptive ?
++ Quand ? Où ? Chez qui ?
+- Pourquoi ? Comment traiter ?
+- Combien coûte le traitement ?
+- Quel médicament donner ?
+= Temps, lieu et personne.
+? Quelle enquête représente classiquement l'épidémiologie descriptive ?
++ L'enquête transversale (de prévalence), une « photographie » à un moment donné
+- L'essai thérapeutique
+- L'étude cas-témoins
+- L'étude de cohorte prospective
+= Elle mesure le phénomène par des indicateurs.
+? Comment se calcule un taux ?
++ Numérateur / dénominateur × coefficient
+- Numérateur + dénominateur
+- Dénominateur / numérateur
+- Numérateur × dénominateur
+= Le coefficient peut être 100, 1000, 10 000 ou 100 000.
+? Tous les combien d'années est réalisé le recensement général de la population en Algérie ?
++ Tous les 10 ans
+- Chaque année
+- Tous les 50 ans
+- Tous les 2 ans
+= Les registres d'état civil fournissent les données routinières.
+? Qu'étudie l'histoire naturelle d'une maladie ?
++ Les différentes phases de la maladie de l'exposition jusqu'à la guérison, le handicap ou le décès
+- La date de découverte du microbe
+- Le coût du traitement
+- Les noms historiques de la maladie
+= C'est une application de l'épidémiologie.
+? Quel est le rôle des études expérimentales ?
++ Évaluer une action de santé, un médicament ou un vaccin
+- Décrire une population
+- Compter les naissances
+- Faire un recensement
+= Les études analytiques identifient les facteurs de risque.
+
+@ l131bfe1908 Mesures d’associations
+? Quelle mesure exprime la force de l'association dans une étude de cohorte ?
++ Le risque relatif (RR)
+- L'odds ratio uniquement
+- La prévalence
+- Le taux de natalité
+= RR = [a/(a+b)] / [c/(c+d)].
+? Que signifie un risque relatif de 1,9 ?
++ Les exposés ont près de 2 fois plus de risque de développer la maladie
+- Les exposés sont protégés
+- Il n'y a pas d'association
+- 1,9 % des exposés sont malades
+= Exemple : hypercholestérolémie et maladie coronarienne.
+? Quelle mesure utilise-t-on dans une étude cas-témoins ?
++ L'odds ratio (OR = ad/bc)
+- Le risque relatif direct
+- L'incidence cumulée
+- La différence de risque seule
+= L'OR est une bonne approximation du RR.
+? Qu'est-ce que la différence de risque (risque attribuable) ?
++ La différence entre le risque des exposés et celui des non-exposés
+- Le rapport des deux risques
+- Le nombre total de malades
+- Le risque chez les non-exposés uniquement
+= Exemple : 11,2 % − 6 % = 5,2 % d'excès de risque.
+? Que montre un OR de 4,6 entre sondage vésical et infection urinaire ?
++ Les patients sondés ont un risque environ 4,6 fois plus élevé d'infection urinaire
+- Le sondage protège contre l'infection
+- Il n'y a aucun lien
+- 4,6 % des patients sont sondés
+= C'est une étude cas-témoins.
+? Pourquoi ne peut-on pas calculer directement l'incidence dans une étude cas-témoins ?
++ Parce que les sujets sont choisis selon qu'ils sont malades ou non
+- Parce qu'il n'y a pas de malades
+- Parce que l'étude est trop longue
+- Parce que l'exposition n'est pas mesurée
+= On calcule la cote d'exposition chez les cas et les témoins.
+
+@ l98666ac3d5 Le système de santé en Algérie
+? Depuis quand la gratuité des soins existe-t-elle dans les structures publiques en Algérie ?
++ Depuis janvier 1974
+- Depuis 1962
+- Depuis 2000
+- Depuis 1990
+= Le droit à la protection de la santé est inscrit dans la constitution.
+? Combien de régions sanitaires compte l'Algérie ?
++ Cinq
+- Deux
+- Dix
+- Quarante-huit
+= Centre, Est, Ouest, Sud-Est et Sud-Ouest (avec CRS et ORS).
+? Qu'est-ce qu'un EPSP ?
++ Un ensemble de polycliniques et salles de soins assurant prévention, soins de base et proximité
+- Un hôpital universitaire de recherche
+- Un hôpital spécialisé en psychiatrie
+- Une pharmacie centrale
+= Établissement public de santé de proximité.
+? Quel établissement assure hospitalisation, soins, formation et recherche ?
++ Le CHU (centre hospitalo-universitaire)
+- L'EPSP
+- La salle de soins
+- L'officine privée
+= L'EPH assure hospitalisation, soins et formation.
+? Qu'est-ce qu'un EHS ?
++ Un établissement hospitalier spécialisé
+- Un établissement d'hygiène scolaire
+- Un service privé
+- Une école paramédicale
+= Exemple : EHS maladies infectieuses El Kettar.
+? Qui est au sommet du système de santé à l'échelon central ?
++ Le ministre de la santé
+- Le directeur de l'EPH
+- Le wali
+- Le chef de service
+= Il reste responsable de l'ensemble des services.
+? Quel est un but du système de santé ?
++ Identifier les besoins, définir les priorités et réaliser les objectifs avec équité et efficacité
+- Augmenter le prix des soins
+- Réduire le personnel
+- Fermer les hôpitaux
+= L'épidémiologie aide à identifier les besoins.
+
+@ lea273a91ba Le système de sante dans le monde
+? Quels sont les quatre moyens d'un système de santé ?
++ Des structures, des matériels, des hommes et une organisation
+- Des lois, des impôts, des banques et des écoles
+- Des médecins uniquement
+- Des médicaments uniquement
+= Il est un sous-système du système économique général.
+? Quelle composante relève de l'« offre de soins » ?
++ Médecins, pharmaciens et hôpitaux publics et privés
+- Les caisses d'assurance maladie
+- La population et les entreprises
+- Les flux de monnaie
+= Le financement et la demande sont d'autres « boîtes ».
+? Qu'est-ce que la promotion de la santé ?
++ L'ensemble des moyens destinés à augmenter le capital santé de la population
+- La distribution de soins au malade
+- La vente de médicaments
+- La publicité des cliniques
+= La prévention vise à réduire le nombre et la gravité des maladies.
+? Quelle caractéristique signifie qu'un système de santé a l'accord de la population ?
++ Acceptable
+- Efficace
+- Souple
+- Planifiable
+= Il doit aussi être accessible, efficace, évaluable et modifiable.
+? Pourquoi un système de santé doit-il être souple et modifiable ?
++ Pour s'adapter aux nouvelles morbidités, au progrès et aux conditions socio-économiques
+- Pour changer de ministre chaque année
+- Pour réduire les soins
+- Ce n'est pas nécessaire
+= Les systèmes varient selon l'histoire et la culture des pays.
+
+@ l998296f299 Le financement de la santé
+? Quelles sont les quatre sources de financement de la santé ?
++ Public, privé, assurance-maladie et ressources externes
+- Banques, impôts, dons et loterie
+- Uniquement l'État
+- Uniquement le patient
+= Les ressources externes sont les dons et aides (ONG).
+? Quel est l'effet négatif du financement privé direct ?
++ L'exclusion des pauvres et l'iniquité d'accès aux soins
+- Une charge plus lourde pour l'État
+- Un accès égal pour tous
+- Aucun effet négatif
+= Il allège cependant la charge de l'État.
+? Sur quel principe repose l'assurance-maladie ?
++ La solidarité de groupe par cotisations
+- Le paiement direct par chaque malade
+- Les dons étrangers
+- La gratuité sans cotisation
+= Les soins sont remboursés totalement ou partiellement.
+? Quels sont les trois critères d'évaluation d'un financement ?
++ Équité, efficacité et pérennité
+- Rapidité, couleur et taille
+- Prix, publicité et luxe
+- Nombre de lits, de médecins et de malades
+= La pérennité est la continuité du financement.
+? À quel niveau correspond l'analyse du coût d'une intervention dans un hôpital ?
++ Le niveau micro-économique (local)
+- Le niveau macro-économique
+- Le niveau mondial
+- Le niveau méso-économique uniquement
+= National : macro ; sectoriel : méso.
+
+@ le1ae55890e La sécurité sociale
+? Quel est l'objectif de la sécurité sociale ?
++ Protéger les travailleurs et leur famille contre les risques sociaux
+- Financer uniquement les hôpitaux privés
+- Remplacer le ministère de la santé
+- Gérer les écoles
+= Maladie, maternité, invalidité, décès, accidents du travail, chômage, vieillesse…
+? Quelle est la plus ancienne et la plus importante caisse de sécurité sociale ?
++ La CNAS
+- La CASNOS
+- La caisse des retraites
+- La caisse d'assurance chômage
+= Elle couvre les travailleurs salariés.
+? Quels assurés relèvent de la CASNOS ?
++ Les non-salariés : commerçants, artisans, agriculteurs, professions libérales
+- Les fonctionnaires salariés
+- Les étudiants uniquement
+- Les retraités salariés uniquement
+= Durée minimale d'affiliation de 15 jours.
+? À quel taux sont remboursées en règle générale les prestations de la CNAS ?
++ 80 %
+- 20 %
+- 50 %
+- 0 %
+= 100 % dans certains cas (maladies chroniques listées, petites pensions).
+? Qu'est-ce que le ticket modérateur ?
++ La part de 20 % restant à la charge de l'assuré
+- Un ticket de transport en ambulance
+- Une carte d'identité médicale
+- Le salaire minimum
+= Les mutuelles peuvent la prendre en charge.
+? Qu'est-ce que le système du tiers payant ?
++ Les malades chroniques reçoivent leurs médicaments sans avancer les frais, la pharmacie étant remboursée par la CNAS
+- Le patient paie trois fois
+- Le médecin paie les médicaments
+- Un système réservé aux étrangers
+= Les pharmacies doivent être conventionnées.
+? Sous quelle tutelle sont placées les caisses de sécurité sociale ?
++ Le ministère du Travail et de la Sécurité sociale
+- Le ministère de la Santé
+- Le ministère de l'Éducation
+- La présidence
+= Elles sont gérées par des conseils d'administration.

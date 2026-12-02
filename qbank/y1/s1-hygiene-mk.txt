@@ -1,0 +1,57 @@
+# 1re année · Hygiène en masso-kinésithérapie
+
+@ l2384712f02 Hygiène en masso-kinésithérapie
+? Quel est l'objectif central de l'hygiène hospitalière ?
++ Éviter la propagation des micro-organismes et des infections croisées
+- Rendre les locaux esthétiques
+- Réduire le nombre de patients
+- Augmenter la durée des soins
+= C'est une approche systémique centrée sur la sécurité des patients.
+? Comment organiser la rééducation d'un patient porteur de BMR ?
++ En chambre si possible, ou en salle réservée, ou en fin de journée
+- En salle commune aux heures de pointe
+- Avec le même matériel que les autres sans nettoyage
+- En refusant de le rééduquer
+= BMR : bactéries multirésistantes aux antibiotiques.
+? Quel est l'objectif de l'isolement protecteur ?
++ Protéger un patient immunodéprimé des infections
+- Protéger les autres d'un patient infecté
+- Isoler le kiné
+- Réduire le bruit
+= L'isolement septique évite la diffusion des germes du patient.
+? À quelle fréquence minimale changer la tenue professionnelle ?
++ Une tenue par jour, et immédiatement si souillée
+- Une fois par semaine
+- Une fois par mois
+- Seulement si elle est déchirée
+= Elle remplace les vêtements de ville au vestiaire.
+? Quel tissu préférer pour la tenue professionnelle ?
++ À dominante polyester
+- Coton pur
+- Laine
+- Soie
+= Le coton absorbe, fixe les taches et émet des particules.
+? Dans quel ordre voir les patients dans la journée ?
++ Des moins contaminés aux plus contaminés
+- Des plus contaminés aux moins contaminés
+- Au hasard
+- Par ordre alphabétique
+= Sinon, changer de tenue après un patient contaminé.
+? Où doit être lavée la tenue de travail ?
++ À l'hôpital, sans être transportée à l'extérieur par le soignant
+- À la maison avec le linge personnel
+- Jamais
+- Au pressing public
+= Elle doit être retirée dès qu'on quitte le service.
+? Quels accessoires sont à proscrire pendant les soins ?
++ Bagues, montres, bracelets et vernis à ongles
+- Le badge professionnel
+- Les chaussures fermées
+- Le stylo
+= Ce sont des réservoirs de germes.
+? Que faire du matériel lors de la rééducation d'un patient isolé ?
++ Privilégier l'usage unique et n'entrer que le matériel indispensable
+- Utiliser tout le matériel de la salle commune
+- Ne jamais nettoyer après la séance
+- Partager le matériel avec les autres patients
+= Nettoyer et désinfecter locaux et matériel après la séance.
