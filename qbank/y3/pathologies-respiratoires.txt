@@ -1,0 +1,581 @@
+# 3e année · Pathologies respiratoires
+
+@ l3ace5ca40f Abcès pulmonaire
+? Comment définit-on l'abcès pulmonaire ?
++ Une collection de pus dans une cavité néoformée du parenchyme, liée à une infection non tuberculeuse
+- Une collection de pus dans une cavité préexistante (bulle, kyste)
+- Une infection tuberculeuse cavitaire
+- Un épanchement purulent de la plèvre
+= Une collection dans une cavité préexistante est une suppuration.
+? Quel est le terrain le plus touché par l'abcès pulmonaire ?
++ L'homme adulte de 30 à 60 ans
+- Le nourrisson
+- La femme enceinte
+- L'adolescent sportif
+= Le sex-ratio est d'environ 4 hommes pour 1 femme.
+? Quel est le mécanisme de survenue le plus fréquent ?
++ La voie bronchique, par inhalation de particules septiques
+- La voie hématogène
+- La contiguïté à partir d'une dilatation des bronches
+- Le traumatisme thoracique
+= Les segments dorsaux sont les plus souvent atteints.
+? Quelles sont les trois phases évolutives de l'abcès pulmonaire ?
++ Foyer fermé, vomique, foyer ouvert
+- Incubation, invasion, guérison
+- Congestion, hépatisation, résolution
+- Aiguë, subaiguë, chronique
+= La vomique marque l'ouverture de l'abcès dans les bronches.
+? Qu'est-ce que la vomique ?
++ Le rejet brutal par la bouche, après une quinte de toux, d'une quantité de pus fétide
+- Un vomissement alimentaire
+- Une hémoptysie massive isolée
+- Une toux sèche nocturne
+= Elle s'accompagne d'une baisse de la température.
+? Quelle image radiologique caractérise le stade de foyer ouvert ?
++ Une image hydro-aérique avec un niveau horizontal
+- Une opacité triangulaire à sommet hilaire
+- Un épanchement pleural de grande abondance
+- Une image en verre dépoli diffuse
+= Au stade fermé, on voit une opacité dense à limites floues.
+? Quel est l'aspect de la fièvre dans l'abcès pulmonaire ?
++ Une fièvre élevée (38 à 40 °C) en dents de scie
+- Une absence de fièvre
+- Une fièvre en plateau à 37,5 °C
+- Une hypothermie
+= Associée à une asthénie et une anorexie marquées.
+? Quel résultat biologique est habituel dans l'abcès pulmonaire ?
++ Une hyperleucocytose supérieure à 15 000/mm³ à polynucléaires neutrophiles
+- Une leucopénie profonde
+- Une éosinophilie isolée
+- Une NFS toujours normale
+= Avec un syndrome inflammatoire.
+
+@ l812d73194c Asthme à l'état stable et éducation de l'asthmatique
+? Comment définit-on l'asthme ?
++ Un désordre inflammatoire chronique des voies aériennes avec hyperréactivité bronchique
+- Une infection bactérienne aiguë des bronches
+- Une destruction irréversible des alvéoles
+- Une tumeur bronchique bénigne
+= L'obstruction est variable et généralement réversible.
+? Quand surviennent typiquement les symptômes de l'asthme ?
++ Surtout la nuit ou au petit matin
+- Uniquement l'après-midi
+- Seulement après les repas
+- Jamais la nuit
+= Sifflements, dyspnée, oppression thoracique et/ou toux.
+? Qu'est-ce que l'hyperréactivité bronchique (HRB) ?
++ Une tendance excessive des bronches à se contracter face à des stimuli sans effet chez le sujet normal
+- Une dilatation permanente des bronches
+- Une hypersécrétion de surfactant
+- Une paralysie du diaphragme
+= Stimuli : histamine, métacholine, air froid, exercice…
+? Quelle est la prévalence de l'asthme en Algérie selon l'enquête AIRMAG ?
++ Environ 3,45 %
+- Environ 45 %
+- Environ 0,01 %
+- Environ 25 %
+= L'enquête ISAAC retrouvait 8,7 % chez les 13-14 ans.
+? Quelles cellules sont impliquées dans l'inflammation asthmatique ?
++ Mastocytes, éosinophiles et lymphocytes Th2
+- Uniquement les globules rouges
+- Les plaquettes seules
+- Les ostéoclastes
+= Elles libèrent histamine, leucotriènes et cytokines.
+? Qu'est-ce que le remodelage bronchique ?
++ Des changements structurels permanents des voies aériennes
+- Une guérison spontanée de l'asthme
+- Une crise d'asthme aiguë
+- Une bronchodilatation réversible
+= Il comprend notamment l'hypertrophie du muscle lisse bronchique.
+? Quelle voie d'administration a bouleversé la prise en charge de l'asthme ?
++ La voie inhalée
+- La voie intramusculaire
+- La voie rectale
+- La voie sous-cutanée
+= Il n'existe pas de traitement curatif ; l'éducation du patient est essentielle.
+
+@ lc493ef11e6 Bronchopneumopathie chronique obstructive (BPCO)
+? Quel est le principal facteur de risque de la BPCO ?
++ Le tabagisme
+- L'asthme de l'enfance
+- L'obésité
+- La sédentarité
+= Il est retrouvé dans environ 90 % des cas.
+? Quel est le principal signe physiopathologique de la BPCO ?
++ La limitation du débit aérien
+- L'augmentation de la compliance thoracique isolée
+- L'hypersécrétion de surfactant
+- La dilatation des bronches proximales
+= Due à l'obstruction et/ou à la perte d'élasticité pulmonaire.
+? Comment définit-on l'emphysème ?
++ Un élargissement anormal des espaces aériens au-delà des bronchioles terminales, avec destruction et sans fibrose évidente
+- Une inflammation aiguë de la trachée
+- Une accumulation de liquide dans la plèvre
+- Une fibrose pulmonaire diffuse
+= C'est une définition anatomique.
+? Quel type d'emphysème est l'apanage du fumeur ?
++ L'emphysème centrolobulaire
+- L'emphysème panlobulaire
+- L'emphysème sous-cutané
+- L'emphysème congénital
+= Il prédomine dans les parties supérieures et postérieures des poumons.
+? À quoi est associé l'emphysème panlobulaire pur ?
++ Au déficit en alpha-1-antitrypsine
+- À l'asthme allergique
+- À la tuberculose
+- Au cancer bronchique
+= Il prédomine dans les lobes inférieurs.
+? Quelle proportion des BPCO n'est pas diagnostiquée ?
++ Environ les trois quarts
+- Moins de 1 %
+- Aucune
+- La moitié exactement
+= Prévalence à Alger : 4,9 %, et 9,2 % après 40 ans.
+? Quelle exposition est un facteur de risque de BPCO surtout chez la femme ?
++ La pollution domestique par la biomasse
+- Le café
+- Le sport intense
+- L'exposition au soleil
+= Aussi : pollution professionnelle et atmosphérique.
+
+@ l0d5ab9475f Cancer bronchique
+? Quelle proportion des cancers bronchiques est liée au tabac ?
++ Environ 90 %
+- Environ 10 %
+- Environ 50 %
+- Aucune
+= Le risque dépend de l'âge de début et de la durée (paquets-années).
+? Quel est le principal cancérogène professionnel du cancer bronchique ?
++ L'amiante
+- La farine
+- Le coton
+- Le plâtre
+= Associé au tabac, son effet est fortement potentialisé.
+? Quel signe traduit l'atteinte du nerf récurrent gauche ?
++ La dysphonie
+- Le hoquet
+- La dysphagie
+- La diplopie
+= Le hoquet traduit l'atteinte du nerf phrénique.
+? Lequel est un syndrome paranéoplasique du cancer bronchique ?
++ L'hippocratisme digital
+- La dysphonie par atteinte récurrentielle
+- La dysphagie par compression œsophagienne
+- Les métastases cérébrales
+= Ces syndromes ne sont pas liés à l'envahissement local ou métastatique.
+? Que traduit l'hyponatrémie du syndrome de Schwartz-Bartter dans ce contexte ?
++ Un syndrome paranéoplasique
+- Une métastase osseuse
+- Un envahissement du médiastin
+- Un effet secondaire de la radiographie
+= Sa réapparition après traitement signe la rechute.
+? Une radiographie thoracique normale élimine-t-elle un cancer bronchique ?
++ Non, elle ne l'élimine pas
+- Oui, toujours
+- Oui, chez le non-fumeur
+- Oui, si le patient ne tousse pas
+= Toute anomalie doit faire réaliser une TDM.
+? Quand doit idéalement être faite la TDM thoracique ?
++ Avant l'endoscopie bronchique
+- Après la chirurgie seulement
+- Jamais avec produit de contraste
+- Uniquement en cas de métastases
+= Elle oriente topographiquement la fibroscopie.
+
+@ l87e4f9cb18 Conduite à tenir devant un épanchement pleural liquidien
+? Où s'accumule le liquide dans un épanchement pleural ?
++ Entre le feuillet viscéral et le feuillet pariétal de la plèvre
+- Dans les alvéoles
+- Dans le péricarde
+- Dans la lumière bronchique
+= La plèvre pariétale recouvre la paroi thoracique et le diaphragme.
+? Quel est le volume physiologique de liquide pleural ?
++ 7 à 14 mL
+- 500 mL
+- 1 à 2 litres
+- 0 mL
+= C'est un liquide clair, pauvre en protéines.
+? Quels sont les symptômes les plus fréquents d'un épanchement pleural ?
++ La douleur thoracique et la dyspnée
+- La fièvre isolée et les vomissements
+- L'hémoptysie et la dysphonie
+- Les céphalées et la diplopie
+= Ils sont peu spécifiques et d'installation souvent progressive.
+? Quel signe est retrouvé à la percussion d'un épanchement liquidien ?
++ Une matité
+- Un tympanisme
+- Une sonorité normale
+- Un clapotis
+= Avec diminution des vibrations vocales et du murmure vésiculaire.
+? Où peut-on entendre un frottement pleural ?
++ À la limite supérieure de l'épanchement
+- Au centre de l'épanchement
+- Sur le cœur uniquement
+- Dans le cou
+= Le syndrome pleurétique associe les signes d'inspection, percussion et auscultation.
+? Quel examen permet l'analyse du liquide pour orienter vers la cause ?
++ La ponction pleurale
+- L'électrocardiogramme
+- La spirométrie
+- Le fond d'œil
+= Une biopsie pleurale peut être nécessaire si le diagnostic reste incertain.
+
+@ l65fb6d3df0 Dilatation des bronches
+? Comment définit-on la dilatation des bronches (DDB) ?
++ Une augmentation anormale, permanente et irréversible du calibre des bronches sous-segmentaires
+- Une bronchoconstriction réversible
+- Une inflammation aiguë de la trachée
+- Un rétrécissement des bronches souches
+= Les bronches sous-segmentaires concernées ont un diamètre supérieur à 2 mm.
+? Quelle lésion histologique caractérise la DDB ?
++ La destruction de l'armature cartilagineuse de la bronche
+- L'hypertrophie isolée du cartilage
+- La fibrose alvéolaire diffuse
+- Une tumeur muqueuse
+= Elle fait suite à une inflammation sévère et prolongée.
+? Quelle complication fréquente est liée à l'hypervascularisation artérielle bronchique dans la DDB ?
++ L'hémoptysie
+- Le pneumothorax spontané systématique
+- L'épanchement péricardique
+- L'embolie pulmonaire
+= Les artères bronchiques augmentent de volume et s'anastomosent avec les artères pulmonaires.
+? Comment appelle-t-on l'hyperproduction de mucus dans la DDB ?
++ La bronchorrhée
+- L'hémoptysie
+- La vomique
+- La dysphonie
+= Elle est liée à l'augmentation de volume des glandes bronchiques.
+? Quels sont les trois types macroscopiques de DDB ?
++ Cylindrique, variqueuse et kystique (ampullaire)
+- Aiguë, subaiguë et chronique
+- Centrolobulaire, panlobulaire et paraseptale
+- Proximale, distale et intermédiaire
+= La destruction est maximale dans les DDB kystiques.
+? Quelle triade définit le syndrome de Kartagener ?
++ DDB, sinusite et situs inversus
+- Asthme, eczéma et rhinite
+- Fièvre, toux et hémoptysie
+- Emphysème, cyanose et œdème
+= C'est une cause congénitale de DDB diffuse (dyskinésie ciliaire).
+? Quelle cause de DDB est localisée ?
++ Un obstacle endobronchique (tumeur, corps étranger)
+- La mucoviscidose
+- La rougeole de l'enfance
+- Le syndrome de Kartagener
+= Les causes congénitales et post-infectieuses donnent des formes diffuses.
+
+@ lea08427661 Exacerbation de BPCO
+? Quelle SaO2 au repos fait classer une exacerbation de BPCO comme modérée ?
++ Une SaO2 inférieure à 92 % en air ambiant
+- Une SaO2 supérieure à 98 %
+- Une SaO2 de 100 %
+- La SaO2 n'est pas utilisée
+= Avec une FR ≥ 25/min et une FC ≥ 95/min.
+? Qu'est-ce qui distingue une exacerbation sévère d'une exacerbation modérée ?
++ Une hypercapnie nouvelle avec acidose (PaCO2 > 45 mmHg et pH < 7,35)
+- Une fréquence respiratoire inférieure à 25/min
+- Une CRP normale
+- L'absence de dyspnée
+= Les autres paramètres sont identiques à l'exacerbation modérée.
+? Quand les antibiotiques sont-ils recommandés dans une exacerbation légère ?
++ En cas de changement de couleur, de volume ou d'épaisseur de l'expectoration
+- Systématiquement chez tous les patients
+- Jamais
+- Uniquement si la SpO2 est normale
+= La durée de l'antibiothérapie est de 5 jours.
+? Quelle SpO2 cible vise l'oxygénothérapie dans une exacerbation hospitalisée ?
++ 88 à 92 %
+- 100 %
+- 70 à 75 %
+- 95 à 99 %
+= Contrôlée par les gaz du sang artériels.
+? Comment sont administrés les bronchodilatateurs à l'hôpital ?
++ En nébulisation de moins de 15 minutes, en position assise ou semi-assise
+- Uniquement par voie intraveineuse
+- En position couchée à plat
+- Une fois par semaine
+= En ambulatoire, on augmente la dose ou la fréquence des bronchodilatateurs de courte durée d'action.
+? Quel diagnostic différentiel doit être recherché devant une exacerbation de BPCO ?
++ L'embolie pulmonaire
+- L'entorse de cheville
+- La gonarthrose
+- La lombalgie commune
+= Aussi : pneumonie, insuffisance cardiaque, pneumothorax.
+
+@ l8336e2dccb Exploration fonctionnelle respiratoire
+? Qu'est-ce que le VEMS ?
++ Le volume expiré au cours de la première seconde d'une expiration forcée
+- Le volume restant après une expiration maximale
+- Le volume d'air courant au repos
+- La capacité pulmonaire totale
+= Il est mesuré à partir de la capacité pulmonaire totale.
+? Quelle est une contre-indication de l'EFR ?
++ Le mois qui suit un infarctus du myocarde
+- Un antécédent d'entorse de cheville
+- Une lombalgie ancienne
+- Un âge supérieur à 40 ans
+= Aussi : infection respiratoire en cours, pneumothorax, embolie.
+? Combien de temps doit durer au minimum une expiration forcée acceptable ?
++ Au moins 6 secondes
+- 1 seconde
+- 30 secondes
+- 2 minutes
+= Autres critères : bon départ, absence de toux, reproductibilité < 5 %.
+? Quelle est la composition de la capacité résiduelle fonctionnelle (CRF) ?
++ VRE + VR
+- VRI + VT
+- VT + VRE + VRI
+- VR seul
+= La capacité vitale CV = VRI + VT + VRE.
+? Quel test explore les échanges gazeux à l'effort ?
++ Le test de marche de 6 minutes avec oxymétrie
+- La radiographie thoracique
+- La spirométrie au repos seule
+- L'ECG de repos
+= L'épreuve fonctionnelle à l'exercice (EFX) en fait aussi partie.
+? Quelle est une indication de la spirométrie ?
++ Le bilan d'opérabilité avant une chirurgie thoracique
+- Le diagnostic d'une fracture de côte
+- Le suivi d'une entorse de genou
+- Le diagnostic d'une appendicite
+= Aussi : dépistage du fumeur, surveillance des maladies chroniques.
+
+@ l996af92887 La BPCO à l'état stable
+? Quelle est la définition fonctionnelle de la BPCO ?
++ Un trouble ventilatoire obstructif non ou peu réversible
+- Un trouble ventilatoire restrictif pur
+- Une obstruction totalement réversible
+- Une spirométrie normale
+= Ses répercussions sont systémiques.
+? Comment définit-on la bronchite chronique ?
++ Une toux avec expectoration au moins 3 mois par an pendant au moins 2 années consécutives
+- Une toux sèche de 3 jours
+- Une seule infection bronchique
+- Une dyspnée d'effort isolée
+= Elle doit faire rechercher une BPCO par spirométrie.
+? L'absence de toux exclut-elle une BPCO ?
++ Non, 26 à 90 % des patients BPCO ne toussent pas
+- Oui, toujours
+- Oui, chez la femme
+- Oui, avant 60 ans
+= La BPCO n'est pas synonyme de bronchite chronique.
+? Quel profil correspond au « pink puffer » (essoufflé rose) ?
++ Dyspnée importante, faible masse musculaire, emphysème panlobulaire
+- Obésité, cyanose et bronchite chronique
+- Asthme allergique de l'enfant
+- Absence de dyspnée
+= Peu de comorbidités cardiovasculaires et métaboliques.
+? Quel profil correspond au « blue bloater » (bouffi bleu) ?
++ Sujet bronchiteux avec IMC élevé et comorbidités cardiovasculaires
+- Sujet maigre très essoufflé avec emphysème panlobulaire
+- Jeune sportif sans symptôme
+- Enfant asthmatique
+= L'emphysème est plutôt centrolobulaire.
+? Quelle est l'évolution ultime de la BPCO ?
++ L'insuffisance respiratoire chronique
+- La guérison spontanée
+- L'asthme allergique
+- La tuberculose
+= Les exacerbations et comorbidités aggravent la maladie.
+
+@ lb869e5ee62 La radiographie thoracique
+? Pourquoi la radiographie thoracique est-elle l'examen à réaliser en premier ?
++ Facile à réaliser, peu coûteuse et riche en renseignements
+- Elle est la plus irradiante
+- Elle remplace toujours le scanner
+- Elle ne nécessite aucune interprétation
+= Elle s'interprète après l'interrogatoire et l'examen clinique.
+? Comment apparaît une opacité en imagerie standard ?
++ Blanche
+- Noire
+- Grise transparente
+- Invisible
+= Une clarté apparaît noire.
+? Que signe la présence d'un bronchogramme aérique ?
++ La nature alvéolaire de l'opacité
+- Un épanchement pleural
+- Un pneumothorax
+- Une fracture de côte
+= C'est un signe de syndrome parenchymateux.
+? Quelle paroi a une clarté de type bulle d'emphysème ?
++ Une paroi fine
+- Une paroi très épaisse
+- Aucune paroi visible jamais
+- Une paroi calcifiée
+= Les cavernes et DDB surinfectées ont une paroi épaisse.
+? Quels signes radiologiques évoquent un emphysème ?
++ Thorax quadrangulaire, coupoles abaissées et raréfaction de la trame vasculaire
+- Opacité rétractile avec attraction de la trachée
+- Image hydro-aérique unique à paroi épaisse
+- Opacité de la base avec ligne de Damoiseau
+= La distension est bien visible sur le cliché de profil.
+? Quelle image correspond à un pneumothorax ?
++ Une hyperclarté avasculaire avec poumon décollé et rétracté vers le médiastin
+- Une opacité dense de la base
+- Un bronchogramme aérique
+- Des micronodules diffus
+= Les espaces intercostaux peuvent être élargis du côté atteint.
+? Quel signe évoque une atélectasie ?
++ Une opacité rétractile attirant la trachée ou la coupole vers elle
+- Une hyperclarté avasculaire
+- Un refoulement du médiastin du côté opposé
+- Un niveau hydro-aérique
+= L'atélectasie réduit le volume du territoire atteint.
+
+@ l4d2e18ccae Le tabac et le tabagisme
+? Quelle est la place du tabagisme parmi les causes de décès évitables ?
++ La première cause de décès évitable
+- La dixième cause
+- Une cause négligeable
+- Une cause uniquement chez la femme
+= On lui attribue un cancer sur trois et environ 8 millions de morts par an dans le monde.
+? Comment calcule-t-on le nombre de paquets-années ?
++ Nombre de paquets de 20 cigarettes par jour × nombre d'années de tabagisme
+- Nombre de cigarettes par semaine ÷ âge
+- Nombre d'années de tabagisme seul
+- Nombre de paquets achetés par mois
+= À dose égale, une durée plus longue augmente davantage le risque de cancer.
+? Combien de personnes meurent chaque année en Algérie à cause du tabac selon ce cours ?
++ Environ 15 000
+- Environ 150
+- Environ 1 million
+- Aucune donnée
+= Dont environ 7000 par infarctus et 4000 par cancer du poumon.
+? Quel mode de consommation du tabac est le plus répandu en Algérie ?
++ La cigarette industrielle
+- Le snus
+- Le cigare
+- Le tabac à priser
+= Le tabac à chiquer vient ensuite, dans une moindre proportion.
+? Dans la chicha (narghilé), comment est l'inhalation ?
++ Plus longue et plus profonde
+- Nulle
+- Uniquement nasale
+- Plus faible que le cigare
+= La fumée barbote dans l'eau, ce qui ne la rend pas inoffensive.
+? Combien de composants chimiques contient la fumée de tabac ?
++ Plus de 4000
+- Moins de 10
+- Exactement 50
+- Un seul : la nicotine
+= C'est un aérosol de particules solides et liquides dans un mélange gazeux.
+? Où la nicotine du cigare est-elle surtout absorbée ?
++ Par la muqueuse buccale et nasale
+- Par les alvéoles pulmonaires en profondeur
+- Par la peau
+- Par l'estomac
+= L'inhalation de la fumée de cigare est faible.
+
+@ lc120831eef Les infections respiratoires aiguës basses de l'adulte
+? Que regroupent les infections respiratoires aiguës basses (IRAB) ?
++ Les atteintes infectieuses sous-glottiques, dont la bronchite aiguë et la pneumonie
+- Les rhinites et les sinusites
+- Les otites
+- Les angines
+= Elles sont communautaires, par opposition aux infections nosocomiales.
+? Quel est le principal germe bactérien des IRAB communautaires ?
++ Streptococcus pneumoniae (pneumocoque)
+- Escherichia coli
+- Clostridium tetani
+- Candida albicans
+= Suivi par Haemophilus influenzae.
+? Quelle part des infections respiratoires basses représentent les pneumonies ?
++ 5 à 10 %
+- 90 %
+- 50 %
+- 100 %
+= La bronchite aiguë est beaucoup plus fréquente.
+? Quel est un moyen de défense mécanique de l'appareil respiratoire ?
++ L'escalator muco-ciliaire
+- Le macrophage alvéolaire
+- Les immunoglobulines A
+- Les lymphocytes T
+= La toux est l'autre moyen mécanique.
+? Quels sont les deux facteurs qui concourent à la genèse d'une IRA ?
++ La contamination par un germe et une épuration microbienne défectueuse
+- Le froid et la fatigue seulement
+- L'âge et le sexe
+- Le sport et l'alimentation
+= Tabac, diabète, corticoïdes et immunodépression diminuent les défenses.
+? Combien d'alvéoles constituent environ un acinus pulmonaire ?
++ 5 à 6 alvéoles
+- Une seule
+- 1000 alvéoles
+- Aucune
+= Chaque acinus est desservi par une microbronchiole.
+
+@ lde4d27ce45 Sémiologie respiratoire
+? Pourquoi une douleur thoracique ne peut-elle pas venir du poumon lui-même ?
++ Parce que les poumons n'ont pas d'innervation sensitive
+- Parce que les poumons sont trop petits
+- Parce que les poumons ne bougent pas
+- Parce que la plèvre n'existe pas
+= Elle vient de la paroi, de la plèvre, du cœur, de l'œsophage ou d'organes sous-diaphragmatiques.
+? Quelle douleur est augmentée par l'inspiration profonde et la toux ?
++ La douleur de type pleural
+- La douleur de l'angor d'effort
+- La douleur de l'infarctus
+- La douleur œsophagienne
+= Retrouvée dans le pneumothorax et la pleurésie.
+? Comment décrit-on la douleur du pneumothorax ?
++ Brutale, unilatérale, en coup de poignard, bloquant l'inspiration profonde
+- Constrictive en barre rétrosternale à l'effort
+- Sourde, progressive sur des mois
+- Brûlure épigastrique après les repas
+= Avec dyspnée et parfois toux sèche.
+? Quelle douleur est rétrosternale, constrictive en étau et peut irradier à la mâchoire ?
++ La douleur de l'infarctus du myocarde
+- La douleur du pneumothorax
+- La douleur pariétale costale
+- La douleur de la pleurésie
+= Elle est prolongée, parfois au repos, avec malaise général.
+? Quel outil évalue l'intensité de la douleur thoracique ?
++ L'échelle visuelle analogique (EVA)
+- La spirométrie
+- Le score de Glasgow
+- Le testing musculaire
+= Il faut aussi apprécier son impact sur la qualité de vie.
+
+@ l88c2fdaa57 Syndrome d'épanchement aérien
+? Qu'est-ce qu'un pneumothorax ?
++ La présence d'air dans l'espace pleural avec collapsus du poumon
+- Du liquide dans l'espace pleural
+- Du pus dans une cavité pulmonaire
+- De l'air dans le médiastin uniquement
+= Il est spontané primitif sans cause apparente.
+? Qu'est-ce qu'un pneumothorax secondaire ?
++ Un pneumothorax survenant sur un poumon pathologique (BPCO, infection, traumatisme)
+- Un pneumothorax sans cause apparente chez le sujet sain
+- Un épanchement liquidien
+- Une récidive obligatoire
+= Le primitif survient sans cause apparente.
+? Quel signe trouve-t-on à la percussion dans un pneumothorax ?
++ Un tympanisme (hypersonorité)
+- Une matité franche
+- Une sonorité normale
+- Un frottement
+= Avec abolition des vibrations vocales et du murmure vésiculaire.
+? Quand peut-on s'abstenir d'évacuer un pneumothorax ?
++ Pneumothorax minime (décollement inférieur à 2 cm) bien toléré
+- Pneumothorax compressif
+- Pneumothorax bilatéral
+- Pneumothorax sous ventilation mécanique
+= Les autres situations nécessitent une évacuation.
+? Où se fait l'exsufflation d'un pneumothorax ?
++ Au 2e ou 3e espace intercostal, en dehors de la ligne médio-claviculaire
+- Au 8e espace intercostal postérieur
+- Dans l'aisselle uniquement
+- Sous la clavicule sur la ligne médiane
+= On évite ainsi l'artère mammaire interne.
+? Dans quel cas le drainage pleural est-il recommandé en première intention ?
++ Pneumothorax bilatéral ou sur pathologie pulmonaire associée
+- Pneumothorax minime asymptomatique
+- Décollement inférieur à 1 cm
+- Toujours, sans exception
+= Aussi : épanchement liquidien associé, ventilation mécanique.
+? Que surveille-t-on chez un patient drainé ?
++ Le bullage, le volume drainé, le niveau de dépression et la douleur
+- Uniquement la glycémie
+- La force du quadriceps
+- Rien de particulier
+= Recherche aussi des complications hémorragiques et infectieuses.
