@@ -338,7 +338,7 @@ const AGENT=CFG.agent||"";
 function netPill(){const el=$("#net");el.textContent=navigator.onLine?t("online"):t("offline");el.className="pill "+(navigator.onLine?"on":"off")}
 function agentStatus(){const el=$("#ag-st"),on=!!AGENT&&navigator.onLine;el.textContent=on?t("agOn"):AGENT?t("agOffNet"):t("agSoon");el.className="pill "+(on?"on":"off")}
 addEventListener("online",()=>{netPill();agentStatus()});addEventListener("offline",()=>{netPill();agentStatus()});
-const inl=t=>bd(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+const inl=t=>bd(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g,"$1<i>$2</i>");
 function fmt(t){const lines=String(t).split("\n");let out="",ul=false;
   for(const raw of lines){const ln=raw.replace(/^#{1,4}\s+(.+)$/,"**$1**"),m=ln.match(/^\s*(?:[-•*]|\d+[.)])\s+(.*)/);
     if(m){if(!ul){out+="<ul>";ul=true}out+="<li>"+inl(m[1])+"</li>"}else{if(ul){out+="</ul>";ul=false}if(ln.trim())out+="<p>"+inl(ln)+"</p>"}}
