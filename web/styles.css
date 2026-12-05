@@ -386,3 +386,23 @@ main{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
 /* app feel: interface text is not selectable; typing fields and the assistant's answers still are */
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input,textarea,select,.msg{-webkit-user-select:text;user-select:text}
+
+/* launch screen: the two tapes slide in and cross, the name rises, a thin line loads, then everything lifts away */
+#splash{transition:opacity .5s ease,scale .5s var(--ease),filter .5s ease;direction:ltr}
+#splash.out{opacity:0;scale:1.08;filter:blur(6px);pointer-events:none}
+.sp{display:grid;justify-items:center;gap:18px}
+.spm{position:relative;width:92px;height:56px;display:block}
+.spm i{position:absolute;left:6px;top:14px;width:70px;height:26px;border-radius:9px;background:var(--cy);rotate:-12deg;animation:sp-a .7s cubic-bezier(.2,1.2,.3,1) both}
+.spm i+i{left:22px;top:26px;width:60px;height:20px;background:var(--pk);z-index:-1;animation:sp-b .7s cubic-bezier(.2,1.2,.3,1) .12s both}
+.sp b{font-size:30px;font-weight:700;letter-spacing:-.01em;animation:sp-t .6s var(--ease) .32s both}
+.spl{width:120px;height:4px;border-radius:99px;background:var(--card);overflow:hidden;animation:sp-t .5s ease .5s both}
+.spl i{display:block;width:40%;height:100%;border-radius:99px;background:var(--cy);animation:sp-l 1s ease-in-out .5s infinite}
+@keyframes sp-a{from{opacity:0;translate:-70px 0;rotate:-40deg}}
+@keyframes sp-b{from{opacity:0;translate:70px 0;rotate:20deg}}
+@keyframes sp-t{from{opacity:0;translate:0 14px}}
+@keyframes sp-l{from{translate:-110% 0}to{translate:260% 0}}
+#v-annee .startb{animation:rise .5s var(--ease) both}
+#v-annee h1{animation:rise .5s var(--ease) .06s both}
+#v-annee>.mute{animation:rise .5s var(--ease) .1s both}
+#v-annee .year{animation:rise .5s var(--ease) .16s both}
+#v-annee .year:nth-child(2){animation-delay:.24s}#v-annee .year:nth-child(3){animation-delay:.32s}
