@@ -126,10 +126,20 @@ function snip(e,q){let p=-1;for(const w of toks(q)){p=e.tn.indexOf(w);if(p>-1)br
 const resHTML=(e,q)=>`<button class="res" type="button" data-l="${esc(e.id)}" data-s="${e.i==null?"":e.i}"><span class="tape ${modOf(e.x).c} sm" lang="fr" dir="ltr">${esc(e.tt)}</span><b dir="auto">${e.ti?t("lessonTitle")+" · <bdi>"+esc(YN[yOf(e.x)])+"</bdi>":e.hs?t("summary"):esc(e.h)}</b><span class="snip" dir="auto">${esc(e.ti?e.t:snip(e,q))}</span></button>`;
 
 /* ---------- routing ---------- */
+/* tab bar bubble: slides from the old tab to the new one, swelling while it travels */
+let indAt=null,indT=0;
+function moveInd(){const ind=$(".tabind"),on=$(".tabs button.on");if(!ind)return;if(!on||!on.offsetWidth){ind.style.opacity=0;indAt=null;return}
+  const x=on.offsetLeft,w=on.offsetWidth,first=indAt==null;
+  if(first)ind.style.transition="none";
+  ind.style.width=w+"px";ind.style.translate=x+"px 0";ind.style.opacity=1;
+  if(first){ind.offsetWidth;ind.style.transition=""}
+  else if(indAt!==x){ind.classList.add("mv");clearTimeout(indT);indT=setTimeout(()=>ind.classList.remove("mv"),260)}
+  indAt=x}
+addEventListener("resize",()=>{indAt=null;moveInd()});
 let picked=false; /* the year screen opens the app on every launch */
 const VIEWS=["annee","set","home","cours","lesson","rev","books","agent"];
 function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",v==="annee");$("#langs0").hidden=!!st.year;syncBars();
-  $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));window.scrollTo(0,0)}
+  $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));moveInd();window.scrollTo(0,0)}
 let pendingSec=null,curView="home";
 function route(){const h=location.hash.slice(1)||"home";
   if(h==="pdf"){if(pdfCur){showPdf();return}location.replace("#cours");return}
@@ -159,7 +169,7 @@ function confirmRm(btn){if(btn.dataset.sure)return true;btn.dataset.sure=1;btn.t
 /* Android app: give the phone's system bars the app's own colours (top = page, bottom = tab bar) */
 function syncBars(){const N=window.KineNative;if(!N||!N.setBars)return;
   const hex=c=>{const m=(c||"").match(/\d+(\.\d+)?/g);return m&&m.length>=3?"#"+m.slice(0,3).map(x=>Math.round(+x).toString(16).padStart(2,"0")).join(""):null};
-  const top=hex(getComputedStyle(document.body).backgroundColor),tabs=$(".tabs"),bot=document.body.classList.contains("noyear")?top:hex(getComputedStyle(tabs).backgroundColor);
+  const top=hex(getComputedStyle(document.body).backgroundColor),tabs=$(".tabs"),bot=top;
   if(top&&bot)try{N.setBars(top,bot)}catch(e){}}
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>setTimeout(syncBars,50));
 function applyTheme(){const h=document.documentElement,v=st.theme||"auto";if(v==="auto")delete h.dataset.theme;else h.dataset.theme=v;$$("#themes button").forEach(b=>b.classList.toggle("on",b.dataset.th===v));syncBars()}

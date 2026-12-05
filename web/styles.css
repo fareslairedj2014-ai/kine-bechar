@@ -352,3 +352,17 @@ details.modd[open]::details-content{block-size:auto;opacity:1}
 .banner:not([hidden]),.prog:not([hidden]){animation:rise .3s var(--ease)}
 .pill:not([hidden]){animation:pop .3s var(--ease)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* floating tab bar with a sliding bubble */
+main{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+.tabs{inset-inline:14px;bottom:calc(12px + env(safe-area-inset-bottom));padding:5px;border-radius:99px;box-shadow:0 10px 30px -8px rgba(0,0,0,.45);border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);background:color-mix(in srgb,var(--card) 78%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);direction:ltr}
+[dir=rtl] .tabs{direction:rtl}
+.tabs button{position:relative;z-index:1;min-height:52px;padding:7px 0 6px;border-radius:99px;transition:color .25s}
+.tabs button.on{color:var(--cy)}
+.tabs button svg{transition:scale .3s var(--ease)}
+.tabs button:active svg{scale:.86}
+.tabind{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:99px;opacity:0;pointer-events:none;background:color-mix(in srgb,var(--ink) 9%,transparent);border:1px solid transparent;
+  transition:translate .46s cubic-bezier(.3,1.35,.5,1),scale .3s var(--ease),background-color .3s,border-color .3s,box-shadow .3s,opacity .2s}
+.tabind.mv{scale:1.12 1.28;background:color-mix(in srgb,var(--ink) 5%,transparent);border-color:color-mix(in srgb,var(--ink) 55%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--bg) 60%,transparent),inset 0 0 14px color-mix(in srgb,var(--ink) 12%,transparent)}
+.banner{bottom:calc(86px + env(safe-area-inset-bottom))}
+.composer{bottom:calc(84px + env(safe-area-inset-bottom))}
