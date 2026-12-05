@@ -103,7 +103,7 @@ async function removeFiles(files){if(!HAS_CACHE)return;const c=await caches.open
 function toast(t){$("#upd-t").textContent=t;$("#upd-b").hidden=true;$("#upd").hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>{$("#upd").hidden=true;$("#upd-b").hidden=false},3500)}
 function alertBox(t){toast(t)}
 const dlBtn=(ls,label)=>{const all=ls.flatMap(c=>c.p);if(!all.length||!HAS_CACHE)return"";const miss=missing(ls),sz=miss.reduce((a,x)=>a+x[2],0);
-  return miss.length?`<button class="dlbtn" type="button" data-dl="${esc(label)}">${t("dlBtn")} · <bdi>${mb(sz)}</bdi></button>`:`<span class="dlbtn done">${t("dlHave")}</span><button class="dlbtn del" type="button" data-rm="${esc(label)}">${t("remove")}</button>`};
+  return miss.length?`<button class="dlbtn" type="button" data-dl="${esc(label)}">${t("dlBtn")} · <bdi>${mb(sz)}</bdi></button>`:`<span class="dlbtn done">${t("dlHave")}</span>`};
 const GROUPS={};const grp=(key,ls)=>{GROUPS[key]=ls;return key};
 
 /* ---------- search (offline): fiche sections + every lesson title ---------- */
