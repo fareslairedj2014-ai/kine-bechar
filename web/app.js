@@ -27,7 +27,7 @@ function applyLang(){T=I18N[st.lang];const h=document.documentElement;h.lang=st.
   $$("[data-i18n-ph]").forEach(e=>{e.placeholder=t(e.dataset.i18nPh)});
   $$("[data-i18n-aria]").forEach(e=>{e.setAttribute("aria-label",t(e.dataset.i18nAria))});
   $$(".arw").forEach(e=>{e.textContent=t("arrow")});
-  $("#lang").value=st.lang;$$("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===st.lang))}
+  $$("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===st.lang))}
 applyLang();
 
 /* ---------- data: network first, then the copy saved on the phone, then the copy inside the app ---------- */
@@ -127,7 +127,7 @@ const resHTML=(e,q)=>`<button class="res" type="button" data-l="${esc(e.id)}" da
 
 /* ---------- routing ---------- */
 const VIEWS=["annee","home","cours","lesson","rev","books","agent"];
-function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);$("#yr").textContent=st.year?YN[st.year]+" ▾":"";$("#langs").hidden=!!st.year&&v!=="annee";
+function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);
   $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));window.scrollTo(0,0)}
 let pendingSec=null,curView="home";
 function route(){const h=location.hash.slice(1)||"home";
@@ -158,7 +158,6 @@ function renderYears(){$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter
   return `<button class="year${st.year===y?" on":""}" type="button" data-y="${y}"><span class="tape ${YC[y]}" lang="fr" dir="ltr">${YN[y]}</span><b lang="fr" dir="ltr">Kinésithérapie</b><span class="m">${nD(ls.length)} · <bdi>${ms} modules</bdi> · <bdi>${mb(sizeOf(ls))}</bdi>${f?` · <bdi>${f} fiches</bdi>`:""}</span></button>`}).join("")}
 $("#years").addEventListener("click",e=>{const b=e.target.closest("[data-y]");if(!b)return;st.year=+b.dataset.y;save();run=null;loadBank(st.year).then(()=>rerender());go("home")});
 function setLang(l){if(!I18N[l]||l===st.lang)return;st.lang=l;save();applyLang();route();netPill();if(curView!=="agent")agentStatus()}
-$("#lang").addEventListener("change",e=>setLang(e.target.value));
 $("#langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b)setLang(b.dataset.lang)});
 $("#yr").addEventListener("click",()=>go("annee"));
 
@@ -173,8 +172,9 @@ async function storeInfo(){const el=$("#home-store");if(!HAS_CACHE){el.hidden=tr
   el.innerHTML=`<b>${t("offline")}</b><div class="mute">${t("onPhone",have.length,files.length,mb(hs),mb(ts))}${free}</div><div class="dlbar" style="margin:8px 0 0">${dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy))}</div>`}
 function renderHome(){const ly=LY(),cy=CY(),s=stats(),last=CI[st.last]&&yOf(CI[st.last])===st.year?CI[st.last]:null,c=last||ly[0]||cy[0];
   const b=bank(),un=b?b.Q.filter(q=>!st.qs[q.i]).length:0,hasQ=!!(b&&b.Q.length),er=hasQ?b.Q.filter(isErr).length:0,pc=s.tq?Math.round(100*s.done/s.tq):0;
-  $("#home-stats").innerHTML=`<div class="hcard"><span class="hl">${t("stDone")} · <bdi>${YN[st.year]}</bdi></span><b class="hn" dir="ltr">${s.done}<small>/${s.tq}</small></b><div class="hbar"><i style="width:${pc}%"></i></div>
-    <div class="hrow"><div><b dir="ltr">${s.nRead}<small>/${s.nl}</small></b><span>${t("stRead")}</span></div><div><b dir="ltr">${s.pct==null?"—":s.pct+"%"}</b><span>${t("stOk")}</span></div>${hasQ?`<button class="hbtn" type="button" id="b-qcm">${t("qcmStart")}</button>`:""}</div></div>`;
+  const td=today(),gd=td>=GOAL,sk=streak();
+  $("#home-stats").innerHTML=`<div class="hcard"><span class="hl">${gd?"✓ "+t("goalDone"):t("goalToday")}</span><b class="hn" dir="ltr">${td}<small>/${GOAL}</small></b><div class="hbar"><i style="width:${Math.min(100,Math.round(100*td/GOAL))}%"></i></div>
+    <div class="hrow"><div><b dir="ltr">🔥 ${sk}</b><span>${t("streak")}</span></div><div><b dir="ltr">${s.done}<small>/${s.tq}</small></b><span>${t("stDone")}</span></div>${hasQ?`<button class="hbtn" type="button" id="b-qcm">${gd?t("again"):t("qcmStart")}</button>`:""}</div></div>`;
   const IC={qcm:'<path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="4"/>',fc:'<rect x="8" y="3" width="12" height="14" rx="3"/><path d="M16 17v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h1"/>',err:'<path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/>',ag:'<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>'};
   const qa=(k,lab,attr,badge)=>`<button type="button" class="qa" ${attr}><span class="qi"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${badge?`<em>${badge}</em>`:""}</span><span class="ql">${lab}</span></button>`;
   $("#home-qcm").innerHTML=`<div class="qas">${qa("qcm",t("mQcm"),`data-qa="qcm"${hasQ?"":" disabled"}`)}${qa("fc",t("mFc"),`data-qa="fc"${hasQ?"":" disabled"}`)}${qa("err",t("mErr"),`data-qa="err"${er?"":" disabled"}`,er||"")}${qa("ag",t("tabAgent"),`data-go="agent"`)}</div>`
@@ -237,6 +237,12 @@ function scopePool(sc){const b=bank();if(!b)return[];sc=sc||st.rs||{};
   if(sc.l&&sc.l!=="all")return b.byL[sc.l]||[];
   if(sc.m&&sc.m!=="all")return b.Q.filter(q=>CI[q.l].m===sc.m);
   return b.Q}
+/* daily goal: st.day={d:local date,n:answers today}; st.sk={d:last day the goal was reached,n:days in a row} */
+const GOAL=10,dayKey=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const today=()=>st.day&&st.day.d===dayKey()?st.day.n:0;
+const streak=()=>st.sk&&(st.sk.d===dayKey()||st.sk.d===dayKey(-1))?st.sk.n:0;
+function bumpDay(){const k=dayKey();if(!st.day||st.day.d!==k)st.day={d:k,n:0};st.day.n++;
+  if(st.day.n===GOAL)st.sk={d:k,n:st.sk&&st.sk.d===dayKey(-1)?st.sk.n+1:1}}
 const isErr=q=>{const s=st.qs[q.i];return s&&!s[1]};
 function pickQ(pool,n,mode){const sn=q=>st.qs[q.i];
   if(mode==="err")return shuffle(pool.filter(isErr)).slice(0,n);
@@ -293,7 +299,7 @@ $("#rev").addEventListener("click",e=>{const tg=e.target;
   if(tg.closest("#r-again")){startRun(r.mode);return}
   const o=tg.closest("[data-o]");if(o&&r.pick==null){const q=r.items[r.i],j=+o.dataset.o,ok=j===q.a;r.pick=j;if(ok)r.score++;
     const s=st.quiz[q.l]||(st.quiz[q.l]={ok:0,n:0});s.n++;if(ok)s.ok++;
-    const prev=st.qs[q.i];st.qn=(st.qn||0)+1;st.qs[q.i]=[(prev?prev[0]:0)+1,ok?1:0,st.qn];save();drawRun();return}
+    const prev=st.qs[q.i];st.qn=(st.qn||0)+1;bumpDay();st.qs[q.i]=[(prev?prev[0]:0)+1,ok?1:0,st.qn];save();drawRun();return}
   if(tg.closest("#r-next")){r.i++;r.pick=null;drawRun();window.scrollTo(0,0);return}
   if(tg.closest("#r-flip")){r.flip=true;drawRun();return}
   const k=tg.closest("[data-k]");if(k){const c=r.items[r.i];if(k.dataset.k==="1"){st.box[c.id]=Math.min(4,(st.box[c.id]||0)+1);r.known++}else st.box[c.id]=0;save();r.i++;r.flip=false;drawRun()}});
@@ -339,7 +345,7 @@ function renderBooks(){const bs=BOOKS;$("#books").innerHTML=`<h1>${t("books")}</
 /* ---------- agent: online through the agent server when there is one, offline search otherwise ---------- */
 const hist=[];let busy=false;
 const AGENT=CFG.agent||"";
-function netPill(){const el=$("#net");el.textContent=navigator.onLine?t("online"):t("offline");el.className="pill "+(navigator.onLine?"on":"off")}
+function netPill(){const el=$("#net");el.textContent=t("offline");el.hidden=navigator.onLine}
 function agentStatus(){const el=$("#ag-st"),on=!!AGENT&&navigator.onLine;el.textContent=on?t("agOn"):AGENT?t("agOffNet"):t("agSoon");el.className="pill "+(on?"on":"off")}
 addEventListener("online",()=>{netPill();agentStatus()});addEventListener("offline",()=>{netPill();agentStatus()});
 const inl=t=>bd(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g,"$1<i>$2</i>");
