@@ -27,7 +27,7 @@ function applyLang(){T=I18N[st.lang];const h=document.documentElement;h.lang=st.
   $$("[data-i18n-ph]").forEach(e=>{e.placeholder=t(e.dataset.i18nPh)});
   $$("[data-i18n-aria]").forEach(e=>{e.setAttribute("aria-label",t(e.dataset.i18nAria))});
   $$(".arw").forEach(e=>{e.textContent=t("arrow")});
-  $$("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===st.lang))}
+  $$("[data-lang]").forEach(b=>b.classList.toggle("on",b.dataset.lang===st.lang))}
 applyLang();
 
 /* ---------- data: network first, then the copy saved on the phone, then the copy inside the app ---------- */
@@ -126,14 +126,16 @@ function snip(e,q){let p=-1;for(const w of toks(q)){p=e.tn.indexOf(w);if(p>-1)br
 const resHTML=(e,q)=>`<button class="res" type="button" data-l="${esc(e.id)}" data-s="${e.i==null?"":e.i}"><span class="tape ${modOf(e.x).c} sm" lang="fr" dir="ltr">${esc(e.tt)}</span><b dir="auto">${e.ti?t("lessonTitle")+" · <bdi>"+esc(YN[yOf(e.x)])+"</bdi>":e.hs?t("summary"):esc(e.h)}</b><span class="snip" dir="auto">${esc(e.ti?e.t:snip(e,q))}</span></button>`;
 
 /* ---------- routing ---------- */
-const VIEWS=["annee","home","cours","lesson","rev","books","agent"];
-function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);syncBars();
+let picked=false; /* the year screen opens the app on every launch */
+const VIEWS=["annee","set","home","cours","lesson","rev","books","agent"];
+function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",v==="annee");$("#langs0").hidden=!!st.year;syncBars();
   $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));window.scrollTo(0,0)}
 let pendingSec=null,curView="home";
 function route(){const h=location.hash.slice(1)||"home";
   if(h==="pdf"){if(pdfCur){showPdf();return}location.replace("#cours");return}
   closePdf();
-  if(!st.year||h==="annee"){renderYears();show("annee");curView="annee";return}
+  if(!st.year||!picked||h==="annee"){renderYears();show("annee");curView="annee";return}
+  if(h==="set"){applyTheme();storeInfo();show("set");curView="set";return}
   if(h.startsWith("l-")){const id=h.slice(2);
     if(CI[id]){renderLesson(id);show("lesson");curView="lesson";if(pendingSec!=null){const el=$("#s-"+pendingSec);pendingSec=null;if(el)el.scrollIntoView()}return}}
   const v=VIEWS.includes(h)&&h!=="lesson"&&h!=="annee"?h:"home";curView=v;
@@ -162,12 +164,13 @@ function syncBars(){const N=window.KineNative;if(!N||!N.setBars)return;
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>setTimeout(syncBars,50));
 function applyTheme(){const h=document.documentElement,v=st.theme||"auto";if(v==="auto")delete h.dataset.theme;else h.dataset.theme=v;$$("#themes button").forEach(b=>b.classList.toggle("on",b.dataset.th===v));syncBars()}
 $("#themes").addEventListener("click",e=>{const b=e.target.closest("[data-th]");if(b){st.theme=b.dataset.th;save();applyTheme()}});
-function renderYears(){applyTheme();storeInfo();$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter(c=>yOf(c)===y),f=L.filter(l=>l.m&&yOf(l)===y).length,ms=MODS.filter(m=>m.y===y).length;
+function renderYears(){$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter(c=>yOf(c)===y),f=L.filter(l=>l.m&&yOf(l)===y).length,ms=MODS.filter(m=>m.y===y).length;
   return `<button class="year${st.year===y?" on":""}" type="button" data-y="${y}"><span class="tape ${YC[y]}" lang="fr" dir="ltr">${YN[y]}</span><b lang="fr" dir="ltr">Kinésithérapie</b><span class="m">${nD(ls.length)} · <bdi>${ms} modules</bdi> · <bdi>${mb(sizeOf(ls))}</bdi>${f?` · <bdi>${f} fiches</bdi>`:""}</span></button>`}).join("")}
-$("#years").addEventListener("click",e=>{const b=e.target.closest("[data-y]");if(!b)return;st.year=+b.dataset.y;save();run=null;loadBank(st.year).then(()=>rerender());go("home")});
+$("#years").addEventListener("click",e=>{const b=e.target.closest("[data-y]");if(!b)return;st.year=+b.dataset.y;picked=true;save();run=null;loadBank(st.year).then(()=>rerender());go("home")});
 function setLang(l){if(!I18N[l]||l===st.lang)return;st.lang=l;save();applyLang();route();netPill();if(curView!=="agent")agentStatus()}
 $("#langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b)setLang(b.dataset.lang)});
-$("#yr").addEventListener("click",()=>go("annee"));
+$("#yr").addEventListener("click",()=>go("set"));
+$("#langs0").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b)setLang(b.dataset.lang)});
 
 /* ---------- lists ---------- */
 const row=c=>{const f=!!FI[c.id],off=lesDL(c);const sz=c.p.reduce((a,x)=>a+x[2],0);
@@ -415,5 +418,5 @@ if(UPD){const U=UPD;
 
 $("#app-ver").textContent="Kiné Béchar · v"+APP_VERSION;
 applyTheme();netPill();$("#splash").hidden=true;route();
-if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee")rerender()});
+if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee"&&curView!=="set")rerender()});
 })();

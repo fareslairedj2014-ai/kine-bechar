@@ -305,3 +305,8 @@ details.modd{margin-bottom:12px}details.modd>summary{padding:16px 18px}
 #themes{margin-bottom:6px}
 .srcs button{border:0;border-radius:99px;background:var(--bg);justify-content:center}
 .apk{border:1.5px solid var(--cy)}.apk p{margin:4px 0 12px;font-size:14px}.apk .btn{display:inline-flex;align-items:center;text-decoration:none;min-height:44px}
+.startb{padding:26px 0 18px}.startb .brand{font-size:22px}
+#v-annee h1{font-size:28px;margin-top:8px}#v-annee .year{width:100%}
+#langs0[hidden]{display:none}
+.noyear .top{display:none}
+.year.on{box-shadow:inset 0 0 0 2px var(--cy)}
