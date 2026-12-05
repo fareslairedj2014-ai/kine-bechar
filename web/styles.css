@@ -310,3 +310,45 @@ details.modd{margin-bottom:12px}details.modd>summary{padding:16px 18px}
 #langs0[hidden]{display:none}
 .noyear .top{display:none}
 .year.on{box-shadow:inset 0 0 0 2px var(--cy)}
+
+/* ---------- motion: soft, short, and off when the phone asks for reduced motion ---------- */
+:root{interpolate-size:allow-keywords;--ease:cubic-bezier(.2,.8,.2,1)}
+@keyframes vin{from{opacity:0;translate:0 14px}}
+@keyframes pop{from{opacity:0;scale:.94}}
+@keyframes rise{from{opacity:0;translate:0 10px}}
+@keyframes grow{from{width:0}}
+@keyframes shake{20%{translate:-5px 0}40%{translate:5px 0}60%{translate:-3px 0}80%{translate:3px 0}}
+@keyframes pulse{50%{scale:1.025}}
+@keyframes tabpop{40%{scale:1.22;translate:0 -2px}}
+/* screens: each one fades and rises in instead of appearing at once */
+main>section:not([hidden]){animation:vin .28s var(--ease)}
+#v-home .hcard{animation:pop .36s var(--ease)}
+#v-home .qa{animation:rise .34s var(--ease) both}
+#v-home .qa:nth-child(2){animation-delay:.04s}#v-home .qa:nth-child(3){animation-delay:.08s}#v-home .qa:nth-child(4){animation-delay:.12s}
+#v-home .cont{animation:rise .36s var(--ease) .14s both}
+#v-annee .year{animation:rise .36s var(--ease) both}
+#v-annee .year:nth-child(2){animation-delay:.06s}#v-annee .year:nth-child(3){animation-delay:.12s}
+.hbar i,.mbar i{animation:grow .7s var(--ease);transition:width .5s var(--ease)}
+/* modules: lessons slide open and closed under the title, with a turning arrow */
+details.modd>summary{position:relative;padding-inline-end:46px}
+details.modd>summary::after{content:"";position:absolute;inset-inline-end:20px;top:22px;width:9px;height:9px;border:solid var(--mute);border-width:0 2px 2px 0;rotate:45deg;transition:rotate .28s var(--ease),top .28s var(--ease)}
+details.modd[open]>summary::after{rotate:225deg;top:27px}
+details.modd::details-content{block-size:0;overflow:clip;opacity:0;transition:block-size .34s var(--ease),opacity .26s ease,content-visibility .34s allow-discrete}
+details.modd[open]::details-content{block-size:auto;opacity:1}
+/* touch feedback */
+.btn,.hbtn,.dlbtn,.opt,.mode,.year,.cont,.more,.res,.gear,.seg button,.sizes button,.langs button,.sugg button,.srcs button,.lessons a,details.modd>summary,.composer button{transition:scale .16s var(--ease),background-color .2s,color .2s,border-color .2s,opacity .2s;-webkit-tap-highlight-color:transparent}
+.btn:active,.hbtn:active,.dlbtn:active,.gear:active,.seg button:active,.sizes button:active,.langs button:active,.sugg button:active,.srcs button:active,.composer button:active{scale:.95}
+.opt:active,.mode:active,.year:active,.cont:active,.more:active,.res:active{scale:.98}
+.qa .qi,.la .qi{transition:scale .16s var(--ease),background-color .25s,color .25s}
+.qa:active .qi,.la:active .qi{scale:.9}
+.tabs button{transition:color .2s;-webkit-tap-highlight-color:transparent}
+.tabs button.on svg{animation:tabpop .34s var(--ease)}
+/* QCM: the answer reacts, the explanation slides in, flashcards pop */
+.opt.right{animation:pulse .4s var(--ease)}
+.opt.wrong{animation:shake .38s ease}
+.fbk{animation:rise .3s var(--ease)}
+.card{animation:pop .3s var(--ease)}
+.msg{animation:rise .28s var(--ease)}
+.banner:not([hidden]),.prog:not([hidden]){animation:rise .3s var(--ease)}
+.pill:not([hidden]){animation:pop .3s var(--ease)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
