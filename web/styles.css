@@ -304,3 +304,4 @@ details.modd{margin-bottom:12px}details.modd>summary{padding:16px 18px}
 #v-annee h1{font-size:24px;line-height:1.3;margin-top:16px}
 #themes{margin-bottom:6px}
 .srcs button{border:0;border-radius:99px;background:var(--bg);justify-content:center}
+.apk{border:1.5px solid var(--cy)}.apk p{margin:4px 0 12px;font-size:14px}.apk .btn{display:inline-flex;align-items:center;text-decoration:none;min-height:44px}

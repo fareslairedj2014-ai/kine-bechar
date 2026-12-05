@@ -387,7 +387,12 @@ let installEvt=null;
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;if(curView==="home")installCard()});
 const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
-function installCard(){const el=$("#home-install");if(NATIVE||standalone){el.innerHTML="";return}
+/* Android: the native part (APK) cannot update itself. When this web version needs a newer APK than the one installed, show how to get it. */
+const APK_BUILD=2,APK_URL="https://github.com/fareslairedj2014-ai/kine-bechar/releases/download/apk/kine-bechar.apk";
+function apkBuild(){const N=window.KineNative;try{return N?(N.getBuild?N.getBuild():1):0}catch(e){return 0}}
+function apkCard(){const el=$("#home-apk");if(!NATIVE||apkBuild()>=APK_BUILD){el.innerHTML="";return}
+  el.innerHTML=`<div class="card2 apk"><b>${t("apkTitle")}</b><p class="mute">${t("apkSub")}</p><a class="btn pri" href="${APK_URL}" target="_blank" rel="noopener">${t("apkBtn")}</a></div>`}
+function installCard(){apkCard();const el=$("#home-install");if(NATIVE||standalone){el.innerHTML="";return}
   if(installEvt)el.innerHTML=`<div class="card2"><b>${t("install")}</b><div class="mute">${t("installSub")}</div><button class="btn pri" type="button" id="b-inst">${t("installBtn")}</button></div>`;
   else if(ios)el.innerHTML=`<div class="card2"><b>${t("iosAdd")}</b><div class="mute">${t("iosSub")}</div></div>`;else el.innerHTML=""}
 document.addEventListener("click",async e=>{const qb=e.target.closest(".qa");if(qb&&!qb.disabled){if(qb.dataset.go){go(qb.dataset.go);return}st.rs={y:st.year,m:"all",l:"all"};run=null;startRun(qb.dataset.qa);return}if(e.target.closest("#b-qcm")){st.rs={y:st.year,m:"all",l:"all"};run=null;startRun("qcm");return}if(e.target.closest("#b-inst")&&installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;installCard()}});

@@ -56,7 +56,16 @@ public class MainActivity extends BridgeActivity {
         }
     }
 
+    /** Number of this native build. Raise it (and APK_BUILD in web/app.js) whenever the native part changes,
+     *  so the app can tell people on an older APK to install the new one. */
+    private static final int BUILD = 2;
+
     private class Bars {
+
+        @JavascriptInterface
+        public int getBuild() {
+            return BUILD;
+        }
 
         @JavascriptInterface
         public void setBars(String topHex, String bottomHex) {
