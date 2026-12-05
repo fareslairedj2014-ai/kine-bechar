@@ -437,6 +437,6 @@ if(UPD){const U=UPD;
 $("#app-ver").textContent="Kiné Béchar · v"+APP_VERSION;
 applyTheme();netPill();
 /* launch: let the logo finish its entrance, then the splash lifts away while the first screen rises in */
-setTimeout(()=>{const sp=$("#splash");route();sp.classList.add("out");setTimeout(()=>{sp.hidden=true},520)},Math.max(0,1150-performance.now()));
+setTimeout(()=>{const sp=$("#splash");route();sp.classList.add("out");setTimeout(()=>{sp.hidden=true},520)},Math.max(0,3000-performance.now()));
 if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee"&&curView!=="set")rerender()});
 })();
