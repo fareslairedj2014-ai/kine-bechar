@@ -127,7 +127,7 @@ const resHTML=(e,q)=>`<button class="res" type="button" data-l="${esc(e.id)}" da
 
 /* ---------- routing ---------- */
 const VIEWS=["annee","home","cours","lesson","rev","books","agent"];
-function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);
+function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",!st.year);syncBars();
   $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));window.scrollTo(0,0)}
 let pendingSec=null,curView="home";
 function route(){const h=location.hash.slice(1)||"home";
@@ -154,7 +154,13 @@ document.addEventListener("click",e=>{
 function confirmRm(btn){if(btn.dataset.sure)return true;btn.dataset.sure=1;btn.textContent=t("sure");setTimeout(()=>{if(btn.isConnected){delete btn.dataset.sure;btn.textContent=t("remove")}},3000);return false}
 
 /* ---------- years ---------- */
-function applyTheme(){const h=document.documentElement,v=st.theme||"auto";if(v==="auto")delete h.dataset.theme;else h.dataset.theme=v;$$("#themes button").forEach(b=>b.classList.toggle("on",b.dataset.th===v))}
+/* Android app: give the phone's system bars the app's own colours (top = page, bottom = tab bar) */
+function syncBars(){const N=window.KineNative;if(!N||!N.setBars)return;
+  const hex=c=>{const m=(c||"").match(/\d+(\.\d+)?/g);return m&&m.length>=3?"#"+m.slice(0,3).map(x=>Math.round(+x).toString(16).padStart(2,"0")).join(""):null};
+  const top=hex(getComputedStyle(document.body).backgroundColor),tabs=$(".tabs"),bot=document.body.classList.contains("noyear")?top:hex(getComputedStyle(tabs).backgroundColor);
+  if(top&&bot)try{N.setBars(top,bot)}catch(e){}}
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>setTimeout(syncBars,50));
+function applyTheme(){const h=document.documentElement,v=st.theme||"auto";if(v==="auto")delete h.dataset.theme;else h.dataset.theme=v;$$("#themes button").forEach(b=>b.classList.toggle("on",b.dataset.th===v));syncBars()}
 $("#themes").addEventListener("click",e=>{const b=e.target.closest("[data-th]");if(b){st.theme=b.dataset.th;save();applyTheme()}});
 function renderYears(){applyTheme();storeInfo();$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter(c=>yOf(c)===y),f=L.filter(l=>l.m&&yOf(l)===y).length,ms=MODS.filter(m=>m.y===y).length;
   return `<button class="year${st.year===y?" on":""}" type="button" data-y="${y}"><span class="tape ${YC[y]}" lang="fr" dir="ltr">${YN[y]}</span><b lang="fr" dir="ltr">Kinésithérapie</b><span class="m">${nD(ls.length)} · <bdi>${ms} modules</bdi> · <bdi>${mb(sizeOf(ls))}</bdi>${f?` · <bdi>${f} fiches</bdi>`:""}</span></button>`}).join("")}
