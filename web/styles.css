@@ -383,3 +383,6 @@ main{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
 .tabs button{place-items:center;place-content:center;min-height:54px;padding:0}
 .tabs svg{width:27px;height:27px;stroke-width:1.9}
 .tabs button.on svg{fill:color-mix(in srgb,var(--cy) 24%,transparent)}
+/* app feel: interface text is not selectable; typing fields and the assistant's answers still are */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,.msg{-webkit-user-select:text;user-select:text}
