@@ -29,7 +29,7 @@ details.modd .dlbar{padding:0 14px}
    PICTURE: the working app itself; cyan, pink and black tape strips carry modules and headers
    COLOUR and TYPE: white / night ink, kinesio cyan + kinesio pink + ink tape; Thmanyah Sans for Arabic, Readex Pro for Latin
    LAYOUT: one phone column (max 760px), bottom tab bar, stacked cards, tables stack under 600px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1215);--ink:light-dark(#14191d,#e9eff2);--mute:light-dark(#5d6872,#97a4ad);--line:light-dark(#e2e7ea,#252d33);--card:light-dark(#f4f6f7,#161c20);--cy:#0091d5;--pk:#e0007a;--ik:light-dark(#1d2328,#d7dfe4);--ikt:light-dark(#ffffff,#0e1215);--warn:#c77d00}
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#0b0e11);--ink:light-dark(#14191d,#e9eff2);--mute:light-dark(#5d6872,#97a4ad);--line:light-dark(#e6e9ec,#232a30);--card:light-dark(#ffffff,#171c21);--cy:#0091d5;--pk:#e0007a;--ik:light-dark(#1d2328,#d7dfe4);--ikt:light-dark(#ffffff,#0e1215);--warn:#c77d00}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Readex Pro",system-ui,"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;overflow-x:clip}
@@ -224,3 +224,51 @@ details.modd .lessons{border:0;border-radius:0;padding:0}
 @media (max-width:420px){.top{gap:6px;padding-inline:12px}.brand{font-size:15px;gap:6px}.topr{gap:5px}.topl{gap:6px}.pill{padding:3px 8px;font-size:12px}.yr{padding:3px 9px;font-size:12px}.langsel select{padding:2px 4px;font-size:12px}}
 
 .lh .tape{font-size:14px;font-weight:600;color:var(--mute)}
+
+/* soft look: borderless rounded cards on a quiet background, one accent colour, a balance-style card and quick actions on home */
+.hero{padding:10px 0 2px}.hero h1{font-size:22px;line-height:1.3;margin:6px 0 0}.hero p{display:none}
+.stats{display:block;margin:14px 0 0}
+.hcard{display:grid;gap:6px;padding:20px;border-radius:24px;color:#fff;background:linear-gradient(135deg,#0aa3ea 0%,#0077c2 55%,#0a5fa8 100%);box-shadow:0 14px 30px -14px rgba(0,119,194,.7)}
+.hcard .hl{font-size:14px;opacity:.85}
+.hcard .hn{font-size:clamp(40px,12vw,52px);line-height:1.05;font-weight:700;justify-self:start}
+.hcard small{font-size:.42em;font-weight:500;opacity:.8}
+.hbar{height:6px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden;margin:4px 0 8px}.hbar i{display:block;height:100%;border-radius:99px;background:#fff;min-width:6px}
+.hrow{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.hrow div{display:grid}.hrow div b{font-size:18px;line-height:1.2}.hrow div small{font-size:.7em}.hrow div span{font-size:12px;opacity:.85}
+.hbtn{margin-inline-start:auto;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:#fff;color:#0a5fa8;font-weight:700;cursor:pointer}
+.qas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:20px 0 6px}
+.qa{display:grid;justify-items:center;gap:8px;border:0;background:none;padding:0;cursor:pointer}
+.qa .qi{position:relative;width:58px;height:58px;border-radius:20px;background:var(--card);display:grid;place-items:center;color:var(--cy)}
+.qa svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.qa em{position:absolute;top:-5px;inset-inline-end:-5px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:var(--pk);color:#fff;font:700 11px/20px inherit;text-align:center}
+.qa .ql{font-size:12.5px;font-weight:500;line-height:1.25;text-align:center}
+.qa:disabled{opacity:.45;cursor:default}
+.hwait{font-size:13px;color:var(--mute);margin:8px 0 18px;text-align:center}
+.card2,details.modd,.lessons,.mode,.year,.empty,.more,.cont{border:0;background:var(--card);border-radius:20px}
+.card2{padding:16px 18px;margin:12px 0}
+.cont{padding:16px 18px;margin:0 0 14px}.cont b{font-size:19px}
+.more{padding:14px}.mode{padding:18px}.year{padding:20px}
+.mode:first-child,.mode:nth-child(2){border:0}
+.lessons a{border-top-color:var(--line)}.lessons a:hover{background:none}
+details.modd{margin-bottom:12px}details.modd>summary{padding:16px 18px}
+.card2 .lessons,details.modd .lessons{background:none;border-radius:0}
+.btn{border:0;border-radius:99px;background:var(--bg);padding:10px 18px}
+.acts .btn{background:var(--card);border-radius:18px}
+.btn.pri,.acts .btn.pri{background:var(--cy);color:#fff}
+.btn.no{background:color-mix(in srgb,var(--pk) 12%,var(--card))}.btn.yes{background:var(--cy)}
+.dlbtn{border-radius:99px;padding:6px 16px;background:none}
+.search input{border:0;border-radius:16px;padding:14px 16px}
+.res,.msg .res{border-radius:16px}
+.opt{border:1.5px solid transparent;background:var(--card);border-radius:16px;padding:14px 16px}
+.sizes button,.sugg button,.langs button{border:0;background:var(--bg);border-radius:99px}
+.sugg button,.langs button{background:var(--card)}
+.sizes button.on,.langs button.on{background:var(--cy);color:#fff}
+.yr,.langsel select{border:0;background:var(--card)}
+.pill{border:0;background:var(--card)}.pill.on{color:var(--cy)}
+.scope2 select{border:0;border-radius:16px;background:var(--card)}
+.card{border:0;background:var(--card);border-radius:24px}.card::before{display:none}
+.tabs{border-top:0;box-shadow:0 -1px 0 var(--line);background:var(--card)}
+.tabs button.on{color:var(--cy)}
+.orig,.soon{border:0;background:var(--card);border-radius:20px}
+.composer button,.srcs button:first-child{background:var(--cy);color:#fff;border-radius:99px}
+.composer input{border:0;border-radius:99px;background:var(--card)}

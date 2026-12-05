@@ -172,9 +172,13 @@ async function storeInfo(){const el=$("#home-store");if(!HAS_CACHE){el.hidden=tr
   let free="";try{if(navigator.storage&&navigator.storage.estimate){const e=await navigator.storage.estimate();if(e.quota)free=` · ${t("freeSpace")}: <bdi>${mb(Math.max(0,e.quota-e.usage))}</bdi>`}}catch(e){}
   el.innerHTML=`<b>${t("offline")}</b><div class="mute">${t("onPhone",have.length,files.length,mb(hs),mb(ts))}${free}</div><div class="dlbar" style="margin:8px 0 0">${dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy))}</div>`}
 function renderHome(){const ly=LY(),cy=CY(),s=stats(),last=CI[st.last]&&yOf(CI[st.last])===st.year?CI[st.last]:null,c=last||ly[0]||cy[0];
-  $("#home-stats").innerHTML=`<div class="stat"><b>${s.nRead}<small>/${s.nl}</small></b><span>${t("stRead")}</span></div><div class="stat"><b>${s.pct==null?"—":s.pct+"%"}</b><span>${t("stOk")}</span></div><div class="stat"><b>${s.done}<small>/${s.tq}</small></b><span>${t("stDone")}</span></div>`;
-  const b=bank(),un=b?b.Q.filter(q=>!st.qs[q.i]).length:0;
-  $("#home-qcm").innerHTML=b&&b.Q.length?`<div class="card2 qcmcard"><b>${un?t("qcmWaiting",un):t("qcmAllDone")}</b><button class="btn pri" type="button" id="b-qcm">${t("qcmStart")}</button></div>`:"";
+  const b=bank(),un=b?b.Q.filter(q=>!st.qs[q.i]).length:0,hasQ=!!(b&&b.Q.length),er=hasQ?b.Q.filter(isErr).length:0,pc=s.tq?Math.round(100*s.done/s.tq):0;
+  $("#home-stats").innerHTML=`<div class="hcard"><span class="hl">${t("stDone")} · <bdi>${YN[st.year]}</bdi></span><b class="hn" dir="ltr">${s.done}<small>/${s.tq}</small></b><div class="hbar"><i style="width:${pc}%"></i></div>
+    <div class="hrow"><div><b dir="ltr">${s.nRead}<small>/${s.nl}</small></b><span>${t("stRead")}</span></div><div><b dir="ltr">${s.pct==null?"—":s.pct+"%"}</b><span>${t("stOk")}</span></div>${hasQ?`<button class="hbtn" type="button" id="b-qcm">${t("qcmStart")}</button>`:""}</div></div>`;
+  const IC={qcm:'<path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="4"/>',fc:'<rect x="8" y="3" width="12" height="14" rx="3"/><path d="M16 17v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h1"/>',err:'<path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/>',ag:'<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>'};
+  const qa=(k,lab,attr,badge)=>`<button type="button" class="qa" ${attr}><span class="qi"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${badge?`<em>${badge}</em>`:""}</span><span class="ql">${lab}</span></button>`;
+  $("#home-qcm").innerHTML=`<div class="qas">${qa("qcm",t("mQcm"),`data-qa="qcm"${hasQ?"":" disabled"}`)}${qa("fc",t("mFc"),`data-qa="fc"${hasQ?"":" disabled"}`)}${qa("err",t("mErr"),`data-qa="err"${er?"":" disabled"}`,er||"")}${qa("ag",t("tabAgent"),`data-go="agent"`)}</div>`
+    +(hasQ?`<p class="hwait">${un?t("qcmWaiting",un):t("qcmAllDone")}</p>`:"");
   const nw=cy.filter(x=>NEW.has(x.id));
   $("#home-new").innerHTML=nw.length?`<div class="card2"><b>${t("newLessons",nw.length)}</b><ul class="lessons" style="margin-top:8px">${nw.slice(0,5).map(row).join("")}</ul></div>`:"";
   if(!c)$("#home-cont").innerHTML="";
@@ -370,7 +374,7 @@ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
 function installCard(){const el=$("#home-install");if(NATIVE||standalone){el.innerHTML="";return}
   if(installEvt)el.innerHTML=`<div class="card2"><b>${t("install")}</b><div class="mute">${t("installSub")}</div><button class="btn pri" type="button" id="b-inst">${t("installBtn")}</button></div>`;
   else if(ios)el.innerHTML=`<div class="card2"><b>${t("iosAdd")}</b><div class="mute">${t("iosSub")}</div></div>`;else el.innerHTML=""}
-document.addEventListener("click",async e=>{if(e.target.closest("#b-qcm")){st.rs={y:st.year,m:"all",l:"all"};run=null;startRun("qcm");return}if(e.target.closest("#b-inst")&&installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;installCard()}});
+document.addEventListener("click",async e=>{const qb=e.target.closest(".qa");if(qb&&!qb.disabled){if(qb.dataset.go){go(qb.dataset.go);return}st.rs={y:st.year,m:"all",l:"all"};run=null;startRun(qb.dataset.qa);return}if(e.target.closest("#b-qcm")){st.rs={y:st.year,m:"all",l:"all"};run=null;startRun("qcm");return}if(e.target.closest("#b-inst")&&installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;installCard()}});
 /* web: service worker keeps the app itself offline and brings new versions */
 if(!NATIVE&&"serviceWorker" in navigator&&window.isSecureContext){
   navigator.serviceWorker.register("sw.js").then(reg=>{
