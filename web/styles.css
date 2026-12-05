@@ -378,3 +378,8 @@ main{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
 ::view-transition-old(tabs),::view-transition-old(top){display:none}
 ::view-transition-new(tabs),::view-transition-new(top){animation:none}
 ::view-transition-group(tabs),::view-transition-group(top){animation:none}
+/* tab bar: icons only (the names stay for screen readers) */
+.tabs button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tabs button{place-items:center;place-content:center;min-height:54px;padding:0}
+.tabs svg{width:27px;height:27px;stroke-width:1.9}
+.tabs button.on svg{fill:color-mix(in srgb,var(--cy) 24%,transparent)}
