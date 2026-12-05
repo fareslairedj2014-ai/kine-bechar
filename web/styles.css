@@ -366,3 +366,15 @@ main{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
 .tabind.mv{scale:1.12 1.28;background:color-mix(in srgb,var(--ink) 5%,transparent);border-color:color-mix(in srgb,var(--ink) 55%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--bg) 60%,transparent),inset 0 0 14px color-mix(in srgb,var(--ink) 12%,transparent)}
 .banner{bottom:calc(86px + env(safe-area-inset-bottom))}
 .composer{bottom:calc(84px + env(safe-area-inset-bottom))}
+
+/* page slide between screens (the header and the tab bar stay in place) */
+.vt main>section:not([hidden]),.vt #v-home .hcard,.vt #v-home .qa,.vt #v-home .cont{animation:none}
+.vt .tabs{view-transition-name:tabs}.vt .top{view-transition-name:top}
+::view-transition{background:var(--bg)}
+@keyframes vt-in{from{translate:calc(var(--vtd,1)*100%) 0;opacity:.3}}
+@keyframes vt-out{to{translate:calc(var(--vtd,1)*-55%) 0;opacity:0}}
+::view-transition-old(root){animation:vt-out .36s cubic-bezier(.3,.7,.2,1) both}
+::view-transition-new(root){animation:vt-in .36s cubic-bezier(.3,.7,.2,1) both}
+::view-transition-old(tabs),::view-transition-old(top){display:none}
+::view-transition-new(tabs),::view-transition-new(top){animation:none}
+::view-transition-group(tabs),::view-transition-group(top){animation:none}

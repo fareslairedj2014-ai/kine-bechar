@@ -141,7 +141,15 @@ const VIEWS=["annee","set","home","cours","lesson","rev","books","agent"];
 function show(v){VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});document.body.classList.toggle("noyear",v==="annee");$("#langs0").hidden=!!st.year;syncBars();
   $$(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===(v==="lesson"?"cours":v)));moveInd();window.scrollTo(0,0)}
 let pendingSec=null,curView="home";
-function route(){const h=location.hash.slice(1)||"home";
+/* page change: the new screen slides in from the side of its tab while the old one slides away */
+const ORD={annee:-1,home:0,cours:1,lesson:1.5,rev:2,books:3,agent:4,set:5},VT=!!document.startViewTransition&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
+let lastKey=null;if(VT)document.documentElement.classList.add("vt");
+function vkey(){const h=location.hash.slice(1)||"home";if(!st.year||!picked||h==="annee")return"annee";if(h.startsWith("l-"))return CI[h.slice(2)]?"lesson":"home";return h in ORD?h:h==="pdf"?"pdf":"home"}
+function route(){const k=vkey(),p=lastKey;lastKey=k;
+  if(!VT||p==null||p===k||k==="pdf"||p==="pdf"){routeNow();return}
+  const fwd=ORD[k]>=ORD[p]?1:-1;document.documentElement.style.setProperty("--vtd",fwd*(document.documentElement.dir==="rtl"?-1:1));
+  try{document.startViewTransition(()=>routeNow())}catch(e){routeNow()}}
+function routeNow(){const h=location.hash.slice(1)||"home";
   if(h==="pdf"){if(pdfCur){showPdf();return}location.replace("#cours");return}
   closePdf();
   if(!st.year||!picked||h==="annee"){renderYears();show("annee");curView="annee";return}
