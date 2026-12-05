@@ -154,7 +154,9 @@ document.addEventListener("click",e=>{
 function confirmRm(btn){if(btn.dataset.sure)return true;btn.dataset.sure=1;btn.textContent=t("sure");setTimeout(()=>{if(btn.isConnected){delete btn.dataset.sure;btn.textContent=t("remove")}},3000);return false}
 
 /* ---------- years ---------- */
-function renderYears(){$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter(c=>yOf(c)===y),f=L.filter(l=>l.m&&yOf(l)===y).length,ms=MODS.filter(m=>m.y===y).length;
+function applyTheme(){const h=document.documentElement,v=st.theme||"auto";if(v==="auto")delete h.dataset.theme;else h.dataset.theme=v;$$("#themes button").forEach(b=>b.classList.toggle("on",b.dataset.th===v))}
+$("#themes").addEventListener("click",e=>{const b=e.target.closest("[data-th]");if(b){st.theme=b.dataset.th;save();applyTheme()}});
+function renderYears(){applyTheme();storeInfo();$("#years").innerHTML=[1,2,3].map(y=>{const ls=CAT.filter(c=>yOf(c)===y),f=L.filter(l=>l.m&&yOf(l)===y).length,ms=MODS.filter(m=>m.y===y).length;
   return `<button class="year${st.year===y?" on":""}" type="button" data-y="${y}"><span class="tape ${YC[y]}" lang="fr" dir="ltr">${YN[y]}</span><b lang="fr" dir="ltr">Kinésithérapie</b><span class="m">${nD(ls.length)} · <bdi>${ms} modules</bdi> · <bdi>${mb(sizeOf(ls))}</bdi>${f?` · <bdi>${f} fiches</bdi>`:""}</span></button>`}).join("")}
 $("#years").addEventListener("click",e=>{const b=e.target.closest("[data-y]");if(!b)return;st.year=+b.dataset.y;save();run=null;loadBank(st.year).then(()=>rerender());go("home")});
 function setLang(l){if(!I18N[l]||l===st.lang)return;st.lang=l;save();applyLang();route();netPill();if(curView!=="agent")agentStatus()}
@@ -166,7 +168,7 @@ const row=c=>{const f=!!FI[c.id],off=lesDL(c);const sz=c.p.reduce((a,x)=>a+x[2],
   return `<li><a href="#l-${esc(c.id)}"><span class="dot${st.read[c.id]?" ok":""}" aria-hidden="true"></span><span lang="fr" dir="ltr" style="text-align:start">${esc(c.t)}${NEW.has(c.id)?'<span class="newb">'+t("newB")+'</span>':""}</span><span class="cnt">${f?'<span class="ok-b">Fiche ✓</span>':""}${nq(c.id)?(f?" · ":"")+`<bdi>${nq(c.id)} QCM</bdi>`:""}${c.p.length?(f||nq(c.id)?" · ":"")+`<bdi>PDF · ${mb(sz)}</bdi>`+(off?' · <span class="off">'+t("offOk")+'</span>':""):""}</span></a></li>`};
 function stats(){const cy=CY(),nRead=cy.filter(c=>st.read[c.id]).length;let ok=0,n=0;cy.forEach(c=>{const q=st.quiz[c.id];if(q){ok+=q.ok;n+=q.n}});
   const b=bank(),tq=b?b.Q.length:0,done=b?b.Q.filter(q=>st.qs[q.i]).length:0;return{nRead,nl:cy.length,pct:n?Math.round(ok/n*100):null,done,tq}}
-async function storeInfo(){const el=$("#home-store");if(!HAS_CACHE){el.hidden=true;return}
+async function storeInfo(){const el=$("#home-store");if(!HAS_CACHE||!st.year){el.hidden=true;return}el.hidden=false;
   const cy=CY(),files=cy.flatMap(c=>c.p),have=files.filter(x=>isDL(x[0])),hs=have.reduce((a,x)=>a+x[2],0),ts=files.reduce((a,x)=>a+x[2],0);
   let free="";try{if(navigator.storage&&navigator.storage.estimate){const e=await navigator.storage.estimate();if(e.quota)free=` · ${t("freeSpace")}: <bdi>${mb(Math.max(0,e.quota-e.usage))}</bdi>`}}catch(e){}
   el.innerHTML=`<b>${t("offline")}</b><div class="mute">${t("onPhone",have.length,files.length,mb(hs),mb(ts))}${free}</div><div class="dlbar" style="margin:8px 0 0">${dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy))}</div>`}
@@ -177,29 +179,30 @@ function renderHome(){const ly=LY(),cy=CY(),s=stats(),last=CI[st.last]&&yOf(CI[s
     <div class="hrow"><div><b dir="ltr">🔥 ${sk}</b><span>${t("streak")}</span></div><div><b dir="ltr">${s.done}<small>/${s.tq}</small></b><span>${t("stDone")}</span></div>${hasQ?`<button class="hbtn" type="button" id="b-qcm">${gd?t("again"):t("qcmStart")}</button>`:""}</div></div>`;
   const IC={qcm:'<path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="4"/>',fc:'<rect x="8" y="3" width="12" height="14" rx="3"/><path d="M16 17v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h1"/>',err:'<path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/>',ag:'<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>'};
   const qa=(k,lab,attr,badge)=>`<button type="button" class="qa" ${attr}><span class="qi"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${badge?`<em>${badge}</em>`:""}</span><span class="ql">${lab}</span></button>`;
-  $("#home-qcm").innerHTML=`<div class="qas">${qa("qcm",t("mQcm"),`data-qa="qcm"${hasQ?"":" disabled"}`)}${qa("fc",t("mFc"),`data-qa="fc"${hasQ?"":" disabled"}`)}${qa("err",t("mErr"),`data-qa="err"${er?"":" disabled"}`,er||"")}${qa("ag",t("tabAgent"),`data-go="agent"`)}</div>`
-    +(hasQ?`<p class="hwait">${un?t("qcmWaiting",un):t("qcmAllDone")}</p>`:"");
+  $("#home-qcm").innerHTML=`<div class="qas">${qa("qcm",t("mQcm"),`data-qa="qcm"${hasQ?"":" disabled"}`)}${qa("fc",t("mFc"),`data-qa="fc"${hasQ?"":" disabled"}`)}${qa("err",t("mErr"),`data-qa="err"${er?"":" disabled"}`,er||"")}${qa("ag",t("tabAgent"),`data-go="agent"`)}</div>`;
   const nw=cy.filter(x=>NEW.has(x.id));
   $("#home-new").innerHTML=nw.length?`<div class="card2"><b>${t("newLessons",nw.length)}</b><ul class="lessons" style="margin-top:8px">${nw.slice(0,5).map(row).join("")}</ul></div>`:"";
   if(!c)$("#home-cont").innerHTML="";
   else{const m=modOf(c);$("#home-cont").innerHTML=`<a class="cont" href="#l-${esc(c.id)}"><span class="tape ${m.c} sm" lang="fr" dir="ltr">${esc(m.n)}</span><b lang="fr" dir="ltr">${esc(c.t)}</b><span class="mute">${last?t("cont"):t("start")}</span></a>`}
-  $("#home-fsect").hidden=!ly.length;
-  $("#home-mods").innerHTML=(ly.length?`<ul class="lessons">${ly.map(l=>row(CI[l.id])).join("")}</ul>`:"")
-    +`<a class="more" href="#cours">${t("allLessons")}: ${nD(cy.length)}</a>`;
-  installCard();storeInfo()}
+  installCard()}
 function renderCours(){const cy=CY(),f=LY().length;
   const b=bank();$("#cours-sub").innerHTML=`<bdi>${YN[st.year]}</bdi> · ${nD(cy.length)}${f?` · <bdi>${f} fiches</bdi>`:""}${b&&b.Q.length?` · <bdi>${b.Q.length} QCM</bdi>`:""}`;
   $("#cours-dl").innerHTML=dlBtn(cy,grp(YN[st.year]+"|y"+st.year,cy));
-  const sems=[...new Set(MY().map(m=>m.s))];
-  $("#cours-mods").innerHTML=sems.map(s=>{const k=st.year+"-"+s.slice(1);return `<h2 class="semh"><span lang="fr" dir="ltr">${semN(s)}</span>${PROG[k]?`<a href="#pdf" data-pdf="${esc(PROG[k])}" data-t="Programme ${semN(s)}">${t("prog")}</a>`:""}</h2>`
-    +MY().filter(m=>m.s===s).map(m=>{const ls=CAT.filter(c=>c.m===m.id),nf=ls.filter(c=>FI[c.id]).length,chs=[...new Set(ls.map(c=>c.ch))],open=ls.some(c=>c.id===st.last),nn=ls.filter(c=>NEW.has(c.id)).length,nqm=ls.reduce((a,c)=>a+nq(c.id),0),off=ls.filter(c=>c.p.length).every(lesDL)&&ls.some(c=>c.p.length);
-      return `<details class="modd" data-m="${m.id}"${open?" open":""}><summary><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)}</span><span class="cnt">${nD(ls.length)}${nf?` · <bdi>${nf} fiche${nf>1?"s":""}</bdi> ✓`:""}${nn?` · <span class="newb">${nn} ${t("newB")}</span>`:""}${nqm?` · <bdi>${nqm} QCM</bdi>`:""}${off?' · <span class="off">'+t("offOk")+'</span>':""}</span></summary><div class="dlbar" style="padding-top:10px">${dlBtn(ls,grp(m.n+"|"+m.id,ls))}</div>${chs.map(ch=>(ch?`<div class="chh" lang="fr" dir="ltr">${esc(ch)}</div>`:"")+`<ul class="lessons">${ls.filter(c=>c.ch===ch).map(row).join("")}</ul>`).join("")}</details>`}).join("")}).join("");
+  const sems=[...new Set(MY().map(m=>m.s))],lastS=CI[st.last]&&yOf(CI[st.last])===st.year?modOf(CI[st.last]).s:null;
+  st.sem=st.sem||{};let cur=st.sem[st.year];if(!sems.includes(cur))cur=sems.includes(lastS)?lastS:sems[0];
+  const k=st.year+"-"+(cur||"").slice(1);
+  $("#cours-mods").innerHTML=(sems.length>1?`<div class="seg" role="group">${sems.map(x=>`<button type="button" data-sem="${x}" class="${x===cur?"on":""}" lang="fr" dir="ltr">${semN(x)}</button>`).join("")}</div>`:"")
+    +(PROG[k]?`<p class="progl"><a href="#pdf" data-pdf="${esc(PROG[k])}" data-t="Programme ${semN(cur)}">${t("prog")} · <span lang="fr" dir="ltr">${semN(cur)}</span></a></p>`:"")
+    +MY().filter(m=>m.s===cur).map(m=>{const ls=CAT.filter(c=>c.m===m.id),nf=ls.filter(c=>FI[c.id]).length,chs=[...new Set(ls.map(c=>c.ch))],open=ls.some(c=>c.id===st.last),nn=ls.filter(c=>NEW.has(c.id)).length,nqm=ls.reduce((a,c)=>a+nq(c.id),0),off=ls.filter(c=>c.p.length).every(lesDL)&&ls.some(c=>c.p.length);
+      const qd=b?ls.reduce((a,c)=>a+(b.byL[c.id]||[]).filter(q=>st.qs[q.i]).length,0):0,rd=ls.filter(c=>st.read[c.id]).length,pc=Math.round(100*(nqm?qd/nqm:rd/Math.max(1,ls.length)));
+      return `<details class="modd" data-m="${m.id}"${open?" open":""}><summary><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)}</span><span class="cnt">${nD(ls.length)}${nf?` · <bdi>${nf} fiche${nf>1?"s":""}</bdi> ✓`:""}${nn?` · <span class="newb">${nn} ${t("newB")}</span>`:""}${nqm?` · <bdi>${qd}/${nqm} QCM</bdi>`:""}${off?' · <span class="off">'+t("offOk")+'</span>':""}</span><span class="mbar"><i style="width:${pc}%"></i></span></summary><div class="dlbar" style="padding-top:10px">${dlBtn(ls,grp(m.n+"|"+m.id,ls))}</div>${chs.map(ch=>(ch?`<div class="chh" lang="fr" dir="ltr">${esc(ch)}</div>`:"")+`<ul class="lessons">${ls.filter(c=>c.ch===ch).map(row).join("")}</ul>`).join("")}</details>`}).join("");
   doSearch()}
 function doSearch(){const q=$("#q").value.trim(),box=$("#results");
   if(q.length<2){box.hidden=true;box.innerHTML="";$("#cours-mods").hidden=false;return}
   let r=search(q,10),other=false;if(!r.length){r=search(q,10,true);other=r.length>0}box.hidden=false;$("#cours-mods").hidden=true;
   box.innerHTML=r.length?(other?`<p class="mute">${t("otherYears",YN[st.year])}</p>`:"")+r.map(e=>resHTML(e,q)).join(""):`<p class="mute">${t("noResults",esc(q))}</p>`}
 $("#q").addEventListener("input",doSearch);
+$("#cours-mods").addEventListener("click",e=>{const b=e.target.closest("[data-sem]");if(b){st.sem[st.year]=b.dataset.sem;save();renderCours()}});
 
 /* ---------- lesson ---------- */
 const srcBtns=c=>c.p.map((x,i,a)=>{const lab=x[1]==="schémas"?"Schémas":t("openLesson");const k=a.filter(y=>y[1]===x[1]).length>1?" "+(a.slice(0,i+1).filter(y=>y[1]===x[1]).length):"";
@@ -216,7 +219,8 @@ function renderLesson(id){const c=CI[id],l=FI[id],m=modOf(c);st.last=id;save();
   const head=`<a class="back" href="#cours">${t("arrow")} ${t("tabCours")}</a><div class="lh"><span class="tape ${m.c}" lang="fr" dir="ltr">${esc(m.n)} · ${m.s}</span><h1 lang="fr" dir="ltr">${esc(c.t)}</h1><p class="mute" lang="fr" dir="ltr">${esc([c.ch,l&&l.prof,l&&l.origin].filter(Boolean).join(" · "))}</p></div>`;
   $("#lesson").dataset.id=id;
   const files=c.p.length?`<div class="srcs">${srcBtns(c)}</div><div class="dlbar" style="margin-top:10px">${dlBtn([c],grp(c.t+"|"+c.id,[c]))}</div>`:"";
-  const nQ=nq(id),readB=`<button class="btn pri" type="button" id="b-read">${st.read[id]?t("read"):t("markRead")}</button>`,qB=nQ?`<button class="btn" type="button" data-go="qcm">QCM (${nQ})</button><button class="btn" type="button" data-go="fc">Flashcards</button>`:"",askB=`<button class="btn" type="button" data-go="ask">${t("askAgent")}</button>`;
+  const nQ=nq(id),la=(ic,lab,attr,on)=>`<button class="la${on?" on":""}" type="button" ${attr}><span class="qi"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></span><span class="ql">${lab}</span></button>`;
+  const readB=la('<path d="M5 12.5l4.5 4.5L19 7.5"/>',t("readShort"),'id="b-read"',st.read[id]),qB=nQ?la('<path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="4"/>',`QCM <bdi>(${nQ})</bdi>`,'data-go="qcm"')+la('<rect x="8" y="3" width="12" height="14" rx="3"/><path d="M16 17v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h1"/>',"Flashcards",'data-go="fc"'):"",askB=la('<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>',t("tabAgent"),'data-go="ask"');
   if(!l){$("#lesson").innerHTML=head+`<div class="empty"><b>${t("fullLesson")}</b><p class="mute">${t("opensHere")}${nQ?"":" "+t("noQcmYet")}</p>${files}</div><div class="acts">${readB}${qB}${askB}</div>`;return}
   $("#lesson").innerHTML=head+`<div class="sum"><b>${t("summary")}</b><p>${bd(l.sum)}</p></div>
   <nav class="chips scroll" aria-label="${t("sections")}">${l.S.map((s,i)=>`<button type="button" data-s="${i}" dir="auto">${esc(s.h)}</button>`).join("")}</nav>
@@ -225,7 +229,7 @@ function renderLesson(id){const c=CI[id],l=FI[id],m=modOf(c);st.last=id;save();
   <div class="acts">${readB}${qB}${askB}</div>`}
 $("#lesson").addEventListener("click",e=>{const id=$("#lesson").dataset.id,c=CI[id];if(!c)return;
   const ch=e.target.closest(".chips button");if(ch){const el=$("#s-"+ch.dataset.s);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});return}
-  const br=e.target.closest("#b-read");if(br){st.read[id]=!st.read[id];save();br.textContent=st.read[id]?t("read"):t("markRead");return}
+  const br=e.target.closest("#b-read");if(br){st.read[id]=!st.read[id];save();br.classList.toggle("on",!!st.read[id]);return}
   const g=e.target.closest("[data-go]");if(!g)return;
   if(g.dataset.go==="ask"){go("agent");const i=$("#ag-in");i.value=t("explainLesson",c.t,modOf(c).n);setTimeout(()=>i.focus(),80);return}
   startRun(g.dataset.go,id)});
@@ -399,6 +403,6 @@ if(UPD){const U=UPD;
     await U.next({id:b.id});ready(b.id)}catch(e){}})()}
 
 $("#app-ver").textContent="Kiné Béchar · v"+APP_VERSION;
-netPill();$("#splash").hidden=true;route();
+applyTheme();netPill();$("#splash").hidden=true;route();
 if(st.year)loadBank(st.year).then(()=>{if(curView!=="rev"&&curView!=="annee")rerender()});
 })();
